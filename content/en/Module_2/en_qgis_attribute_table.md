@@ -92,7 +92,7 @@ Opening the attribute table in QGIS 3.36
 | ![](../../../fig/mActionSelectedToTop.png)          | Move selected to top                | Move selected rows to the top of the table   |                                                   |
 | ![](../../../fig/mActionPanToSelected.png)          | Pan map to the selected rows        |                                              | <kbd>Ctrl</kbd> + <kbd>P</kbd>                    |
 | ![](../../../fig/mActionZoomToSelected.png)         | Zoom map to the selected rows       |                                              | <kbd>Ctrl</kbd> + <kbd>J</kbd>                    |
-| ![](../../../fig/mActionNewAttribute.png)           | New field                           | Add a new field to the data source           | <Kbd>Ctrl</kbd> + <kbd>W</kbd>                    |
+| ![](../../../fig/mActionNewAttribute.png)           | New field                           | Add a new field to the data source           | <kbd>Ctrl</kbd> + <kbd>W</kbd>                    |
 | ![](../../../fig/mActionDeleteAttribute.png)        | Delete field                        | Remove a field from the data source          |                                                   |
 | ![](../../../fig/mActionEditTable.png)              | Organize columns                    | Show/hide fields from the attribute table    |                                                   |
 | ![](../../../fig/mActionCalculateField.png)         | __Open field calculator__           | Update field for many features in a row      | <kbd>Ctrl</kbd> + <kbd>I</kbd>                    |
