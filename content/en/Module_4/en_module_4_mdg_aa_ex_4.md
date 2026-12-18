@@ -26,7 +26,7 @@ __Type of trainings exercise:__
 :::{grid-item-card}
 __Exercise Track:__
 
-This exercise is part of the [Madagascar Anticipatory Action Cyclon Analysis Exercise Track](../Exercise_tracks/en_mdg_aa_cyclones.md).
+This exercise is part of the [Madagascar Anticipatory Action Cyclone Analysis Exercise Track](../Exercise_tracks/en_mdg_aa_cyclones.md).
 
 :::
 
