@@ -194,7 +194,7 @@ __Hotkeys__ in the QGIS interface provide convenient shortcuts for various comma
 | Pan map to selection      | ![](../../../fig/qgis_pan_map_selection.png) |                                  | Pans the map to the selected element        |
 | Zoom in                   | ![](../../../fig/qgis_zoom_in.png)     | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>+</kbd> or <kbd>mouse wheel</kbd>   | Zoom into the map                            |
 | Zoom out                  | ![](../../../fig/qgis_zoom_out.png)    | <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>-</kbd> or <kbd>mouse wheel</kbd>   | Zoom out of the map                          |
-| Zoom full                 | ![](../../../fig/qgis_zoom_full.png)   | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd>                  | Zoom to the selected element                |
+| Zoom full                 | ![](../../../fig/qgis_zoom_full.png)   | <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd>                  | Zoom to the full extent                     |
 | Zoom to selection         | ![](../../../fig/qgis_zoom_to_selection.png) | <kbd>Ctrl</kbd> + <kbd>J</kbd>     | Zoom to the selected element                |
 | Zoom to layer             | ![](../../../fig/qgis_zoom_to_layer.png) |                                  | Zoom to the selected layer                   |
 | Zoom to native resolution | ![](../../../fig/qgis_zoom_native_resolution.png) |                             | Zoom to the native resolution (100%)         |
@@ -394,7 +394,7 @@ To open an existing QGIS project click on `Project` → `Open…` -> Navigate to
 ::::{margin}
 
 :::{tip}
-Pressing <kbd>Ctrl</kbd> + <kbd>S</kbd> saves the project, whereas pressing <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> let's you specify a save location on your computer. 
+Pressing <kbd>Ctrl</kbd> + <kbd>S</kbd> saves the project, whereas pressing <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> lets you specify a save location on your computer. 
 
 :::
 
