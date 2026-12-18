@@ -127,7 +127,7 @@ Let's start with the administrative boundaries. We want to show the names and ou
 1. Put the layers for the administrative boundaries in an ascending order with `adm_0` at the bottom, followed by `adm_1` and `adm_2`.
 2. Open the __Symbology Tab__ for the `adm_2`-layer. Set the __Fill color__ to transparent and the __Stroke width__ to 0.16 Millimeters and the __Stroke style__ to a dashed line.
 3. Open the __Symbology Tab__ for the `adm_1`-layer and set the colour as transparent. Leave the stroke width at 0,26 Millimeters and the stroke style as a solid line.
-4.  Open the __Symboloy Tab__ for the `adm_0`-layer and set it to a neutral colour (such as a light gray).
+4.  Open the __Symbology Tab__ for the `adm_0`-layer and set it to a neutral colour (such as a light gray).
 5. We want to display the names of the regions (`adm_1`). Open the __Labels Tab__ for the `adm_1`-layer. Select "Single Labels" and choose the attribute `ADM1_EN` for the values that are to be displayed.
 
 ---
@@ -240,7 +240,9 @@ What can we learn from this map? We can clearly identify areas that are harder t
 
 ### Bonus Exercise! <a id="bonus-exercise"></a>
 
-If you are finished with the main map, click on the map and navigate to the item properties. In the layer section, check the box `Lock Layers` and `Lock styles for layers`. This means that if you change the map in the main QGIS-window, the map you have added to the Now you can start working on an overview map. We will be using a shapefile with the countries of Africa.  
+If you are finished with the main map, click on the map and navigate to the item properties. In the layer section, check the box `Lock Layers` and `Lock styles for layers`. This means that if you change the map in the main QGIS-window, the map you have added to the layout will not change.
+
+Now you can start working on an overview map. We will be using a shapefile with the countries of Africa.  
 
 1. Return to the main QGIS window and load the layers from the `Bonus Exercise`-folder.
 2. In the __Layer__ panel, make the layers for the main map invisible by clicking on the ![Eye Icon](../../../fig/30.30.2_layer_visibility_icon.png) next to the layer name.
