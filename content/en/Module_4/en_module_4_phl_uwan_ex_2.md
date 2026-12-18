@@ -53,7 +53,7 @@ __Relevant Wiki Articles__
 * [Graduated classification](../Wiki/en_qgis_graduated_wiki.md)
 * [Loading a style](en_qgis_working_with_styles.md#loading-a-style-into-a-qgis-project) (Module 4)
 * [Rule-based labelling](en_qgis_labels_vector.md#rule-based-labelling) (Module 4)
-* [Print Layout Composer](en_qgis_understanding_print_layout.md) (Module 4)
+* [Print Layout](en_qgis_understanding_print_layout.md) (Module 4)
 * [The Atlas function](en_qgis_understanding_print_layout.md#the-atlas-function-automatic-map-generation) (Module 4)
 
 :::
