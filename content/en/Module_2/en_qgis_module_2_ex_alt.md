@@ -143,7 +143,7 @@ Make sure to __unzip__ the exercise folder before beginning the tasks. Otherwise
     * Select the coordinate reference system (CRS) "EPSG:4326-WGS 84".
     * Click `Add`.
     :::{Note}
-    When loading vector data in text format like .csv or .txt in QGIS, these data has to have latitude and longitude columns. 
+    When loading vector data in text format like .csv or .txt in QGIS, these data have to have latitude and longitude columns. 
     * `X field` =“LONGITUDE” 
     * `Y field` = “LATITUDE”.
     :::
