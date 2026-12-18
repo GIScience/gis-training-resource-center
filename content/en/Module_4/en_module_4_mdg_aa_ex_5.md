@@ -26,7 +26,7 @@ __Type of trainings exercise:__
 :::{grid-item-card}
 __Exercise Track:__
 
-This exercise is part of the [Madagascar Anticipatory Action Cyclon Analysis Exercise Track](../Exercise_tracks/en_mdg_aa_cyclones.md)
+This exercise is part of the [Madagascar Anticipatory Action Cyclone Analysis Exercise Track](../Exercise_tracks/en_mdg_aa_cyclones.md)
 
 :::
 
@@ -47,8 +47,8 @@ __Relevant Wiki Articles__
 * [Zonal Statistics](../Wiki/en_qgis_raster_basic_wiki.md)
 * [Intersection](../Wiki/en_qgis_spatial_joins_wiki.md#join-attributes-by-location-summary)
 * [Projections](../Wiki/en_qgis_projections_wiki.md)
-* [Buffer](../Wiki/en_qgis_projections_wiki.md)
-* [Clip](../Wiki/en_qgis_projections_wiki.md)
+* [Buffer](../Wiki/en_qgis_geoprocessing_wiki.md#buffer)
+* [Clip](../Wiki/en_qgis_geoprocessing_wiki.md#clip)
 * [Automatisation](../Wiki/en_qgis_automation_wiki.md)
 
 :::
