@@ -206,7 +206,7 @@ __Using GIS__, several measures of spatial central tendency have been applied to
 
 :::{note}
 
-The humanitarian sector tends to use certain types of maps regularly. These areoutlined below. 
+The humanitarian sector tends to use certain types of maps regularly. These are outlined below. 
 
 :::
 
@@ -322,7 +322,7 @@ GIS (Geographic Information System) is a system for capturing, manipulating, ana
 :::{dropdown} Answer
 Spatial analysis is the process of examining geographic (spatial) data to detect patterns, relationships, trends, and spatial structures. It involves operations like overlay, buffering, proximity, clustering, interpolation, and assessing how phenomena vary across space.
 
-In 1854, Dr. John Snow mapped the locations of cholera deaths in London (Soho district) alongside the locations of water pumps. He noticed that the cholera cases clustered around one particular pump (on Broad Street). Because there was a spatial clustering around that pump, he hypothesized that the water from that pump was the source of the outbreak. He then convinced authorities to remove the pump handle, after which the outbreak declined. In effect, he used spatial distribution and clustering of disease incidents to infer a causal relationship. (This is a classic early example of applying spatial analysis in epidemiology.)His map showed that the deaths were not randomly distributed but spatially concentrated around a water source, which is the essence of spatial reasoning.
+In 1854, Dr. John Snow mapped the locations of cholera deaths in London (Soho district) alongside the locations of water pumps. He noticed that the cholera cases clustered around one particular pump (on Broad Street). Because there was a spatial clustering around that pump, he hypothesized that the water from that pump was the source of the outbreak. He then convinced authorities to remove the pump handle, after which the outbreak declined. In effect, he used spatial distribution and clustering of disease incidents to infer a causal relationship. (This is a classic early example of applying spatial analysis in epidemiology.) His map showed that the deaths were not randomly distributed but spatially concentrated around a water source, which is the essence of spatial reasoning.
 
 :::
 
