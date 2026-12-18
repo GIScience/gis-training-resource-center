@@ -312,7 +312,7 @@ In your GIS-career, you will come across geodata in the  format of delimited tex
 #### Open Delimited Text Layer <a id="open-delimited-text-layer"></a>
 
 :::{Tip}
-To load data from spreadsheets such as Comma Separated Value (`.csv`) or Excel (`.xlsx`), the datasets need to have columns containing geometry - this is most often in the form of latitude (Y field) and longitude (X field), but might also be in other formats, such as WKT. In this case, you can also have complex geometries in your delimited text file.  
+To load data from spreadsheets such as Comma Separated Values (`.csv`) or Excel (`.xlsx`), the datasets need to have columns containing geometry - this is most often in the form of latitude (Y field) and longitude (X field), but might also be in other formats, such as WKT. In this case, you can also have complex geometries in your delimited text file.  
 :::
 
 :::{figure} ../../../fig/en_import_delimeted_text.png
