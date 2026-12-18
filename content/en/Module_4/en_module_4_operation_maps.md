@@ -1062,7 +1062,7 @@ If you want to generate a proper map layout of your epidemological overview map 
 
 After we created our multi variable map with information about the development of infections we can transfer the used steps to also create a map providing information about weekly deaths and the current mortality rate of the outbreak. The basic information needed is stored in the `weekX_dc` fields of your polygon layer `Som_outbreak_epi`, which provide weekly death counts for every week of the cholera outbreak.
 
-#### Create circles proportional to weekly infections <a id="create-circles-proportional-to-weekly-infections"></a>
+#### Create circles proportional to weekly deaths <a id="create-circles-proportional-to-weekly-deaths"></a>
 
 - To create a point layer that visualizes weekly death count with proportional circles repeat the same steps that you learned previously when visualizing the new weekly infections. The only change you need to implement is changing the "Value" dropdwon menue in the Symbology panel from `week8_inf_new` to `week8_dc` to link the death count to the point sizes.
 
@@ -1079,7 +1079,7 @@ Alongside the weekly death count, we want to show the **mortality rate** from we
    - In the attribute table open the `Field Calculator` by clicking on the ![](../../../fig/mod_4_fieldcalc_symbol.png) symbol at the top of the window.
 
 
-2. **Create a new field diplaying infection trend**
+2. **Create a new field displaying the mortality rate**
    - In the Field Calculator interface keep "Create a new field" selected and choose "mortality_rate" as "Output field name". As "Output field type" choose **"Decimal number (real)"**
    - In the "Expression panel" enter the following code chunk:
 
@@ -1095,9 +1095,9 @@ Alongside the weekly death count, we want to show the **mortality rate** from we
 :::{figure} ../../../fig/mod_4_mr_calculation.png
 ---
 width: 600px
-name: Trend calculation
+name: Mortality rate calculation
 ---
-Configuration of the Field Calculator interface to generate the infection trend field.
+Configuration of the Field Calculator interface to generate the mortality rate field.
 :::
 ::::
 
