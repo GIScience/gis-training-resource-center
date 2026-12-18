@@ -13,14 +13,14 @@
 __Aim of the exercise:__
 ^^^
 
-This exercise aims to show two ways how to get OpenStreetMap(OSM) as a vector 
+This exercise aims to show three ways to get OpenStreetMap (OSM) data as a vector 
 file into QGIS. We will go through the workflow using Geofabrik, the HOT (Humanitarian OpenStreetMap Team) export tool and the QuickOSM QGIS-plugin.
 
 :::
 
 ::::{grid} 2
 :::{grid-item-card}
-__Type of trainings exercise:__
+__Type of training exercise:__
 ^^^
 
 - This exercise can be used in online and presence training. 
@@ -104,7 +104,7 @@ Instead download the __standard folder structure__ [here](https://nexus.heigit.o
 
 ## Tasks <a id="tasks"></a>
 
-OpenStreetMap (OSM) is a collaborative, open-source project that creates free, editable maps of the world, built by a global community of mappers. There are multiple different ways how to download or export data from OpenStreetMap (OSM), each with it's own advantage. In this exercise, we will go over a few of these methods and discuss their advantages. 
+OpenStreetMap (OSM) is a collaborative, open-source project that creates free, editable maps of the world, built by a global community of mappers. There are multiple different ways how to download or export data from OpenStreetMap (OSM), each with its own advantage. In this exercise, we will go over a few of these methods and discuss their advantages. 
 
 <!-- FIXME: This task needs more information. what is the user trying to achieve 
    and why?
@@ -115,7 +115,7 @@ OpenStreetMap (OSM) is a collaborative, open-source project that creates free, e
 
 The Geofabrik website offers downloads of OSM data by region.
 
-1. Go to __https://download.geofabrik.de/__ and navigate to the Mauritius  
+1. Go to [download.geofabrik.de](https://download.geofabrik.de/) and navigate to the Mauritius  
    dataset by clicking on `Africa` → ` Mauritius`
 2. Under __Commonly Used Formats__ select the option `mauritius-latest-free.shp.zip` 
    and download the file. Place it somewhere on your computer where you can find 
@@ -154,7 +154,7 @@ whole countries or regions.
 
 | Advantages                                                                  | Disadvantages                                                                                   |
 |-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------|
-| + Quick access to complete OSM datasets                                     | - If one is only interested in specific features or regions (other then countries), not optimal |
+| + Quick access to complete OSM datasets                                     | - If one is only interested in specific features or regions (other than countries), not optimal |
 | + Very up-to-date OSM exports                                               | - Large file size                                                                               |
 | + Clear documentation of which OSM features are contained in each shapefile | - Only available as shapefile                                                                   |
 
