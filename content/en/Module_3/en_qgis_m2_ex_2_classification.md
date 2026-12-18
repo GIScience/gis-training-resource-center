@@ -108,8 +108,8 @@ Download all datasets __[here](https://nexus.heigit.org/repository/gis-training-
 - `Sierra_leone_borders.gpkg` (MultiLineString) GeoPackage
     - Sierra_Leone_national_borders (Lines)
     - Sierra_Leone_provinces (Lines)
-- `Sierra_leone_roads.gpd` (Lines) GeoPackage
-- `Sierra_leone_healthsites.gpkg` (Points) Geopackage
+- `Sierra_leone_roads.gpkg` (Lines) GeoPackage
+- `Sierra_leone_healthsites.gpkg` (Points) GeoPackage
 - `sl_airports.gpkg` (Points) GeoPackage
 
 ### Tasks <a id="tasks"></a>
