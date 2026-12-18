@@ -59,6 +59,7 @@ If you are happy with the styles you have set up for your layers, you can save t
 ```
 
 ## Step 2: Starting the Print Layout <a id="step-2-starting-the-print-layout"></a>
+## Step 3: Starting the Print Layout <a id="step-3-starting-the-print-layout"></a>
 
 1. Add your Map to the Print Layout. Make sure to leave some space for the other map elements such as sources, legend, overview map, logo, etc.
 2. Adjust the Scale of the Map in the Item properties (if possible to a round number)
@@ -67,7 +68,7 @@ If you are happy with the styles you have set up for your layers, you can save t
 4. Add a legend. Make sure to remove layers which are not visible on the map and rename the elements accordingly.
 5. Add a compass to show map orientation.
 
-## Step 3: Setting up the Overview Map <a id="step-3-setting-up-the-overview-map"></a>
+## Step 4: Setting up the Overview Map <a id="step-4-setting-up-the-overview-map"></a>
 
 1. Once you are done with the main map, __make sure to lock the layer and the styles for your main map (`Map 1`)__. Otherwise the map will update when setting up the overview map.
 3. Navigate back to the main QGIS-Window.
