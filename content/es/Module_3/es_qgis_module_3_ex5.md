@@ -271,7 +271,7 @@ Ahora tenemos una visión general de la ubicación de los centros de salud. Sin 
 
 2. Importe el conjunto de datos __"VIIRS_20240721_20240803_MinimumFloodExtent_PAK.shp"__ en su proyecto QGIS.
 3. Una vez cargadas las capas en QGIS, podrá comprobar si se muestran correctamente. Sin embargo, al comprobar la información de las capas, puede ver que las nuevas capas tienen un Sistema de Referencia de Coordenadas (SRC) diferente. Tienen el código EPSG 9707, mientras que nuestro proyecto tiene el 4326 ([video en Wiki](../Wiki/es_qgis_projections_wiki.md)).
-    * <kbd>Haga clic derecho</kbd> en la capa y seleccione `Properties`. Se abrirá la ventana de propiedades.
+    * <kbd>Haga clic derecho</kbd> en la capa y seleccione `Propiedades`. Se abrirá la ventana de propiedades.
     -  En la barra de pestañas vertical de la izquierda, vaya hasta `Información`. Aquí encontrará información adicional sobre el conjunto de datos seleccionado.
     * Bajo el título “Sistema de referencia de coordenadas (SRC)", encontrará toda la información sobre el SRC. Los más importantes son:
     - __Nombre:__ aquí encontrará el código EPSG.
@@ -321,7 +321,7 @@ Execution failed after 0.07 seconds
 
 Primero debe usar la herramienta __“Corregir geometría”__ antes de repetir el paso 5 fallido anteriormente de usar la herramienta __“Seleccionar por ubicación”__.
 
-* Para ello, abra el [`Processing Toolbox`](../Wiki/es_qgis_interface_wiki.md) y busque la herramienta __“Arreglar geometrías”__.
+* Para ello, abra el [`Caja de herramientas de Procesos`](../Wiki/es_qgis_interface_wiki.md) y busque la herramienta __“Arreglar geometrías”__.
 * `Capa de entrada` = `2024_MinFloodExtend_reprojected`
 * Guarde el nuevo archivo en su carpeta de `temp` haciendo clic en el ![](../../../fig/Three_points.png) de tres puntos, especifique el nombre del archivo como __“2024_MinFloodExtend_reprojected_fix”__.
 * Haga clic en `Ejecutar`.
@@ -357,7 +357,7 @@ Agregar una nueva columna a la tabla de atributos para la capa de centros de sal
 7. A continuación, queremos editar las filas de la tabla de atributos para las entidades que hemos seleccionado.
     - Busque la opción `Mostrar todos los objetos espaciales` en la esquina inferior izquierda y haga clic en ella.
     - Seleccione la opción `Mostrar objetos espaciales seleccionados` ([video en Wiki](../Wiki/es_qgis_attribute_table_wiki.md#manually-select-features-in-the-attribute-table)). Esto filtrará la tabla para mostrar solo las filas que representan los centros de salud directamente afectados por la inundación.
-    - Escriba `Yes` en la columna __"Flood_affected"__ en cada fila seleccionada.
+    - Escriba `Sí` en la columna __"Flood_affected"__ en cada fila seleccionada.
     - Cuando haya terminado, haga clic en ![](../../../fig/mActionSaveEdits.png) para guardar sus ediciones y desactive el modo de edición haciendo clic de nuevo en ![](../../../fig/mActionToggleEditing.png)([Wiki Video](../Wiki/es_qgis_attribute_table_wiki.md#change-data-in-the-attribute-table)).
     - Haga clic en el icono ![](../../../fig/selection_toolbar_feature_deselection.png) en la barra de herramientas para finalizar la selección de entidades.
 
@@ -485,7 +485,7 @@ Si no puede ver la barra de herramientas, haga clic en la pestaña `Ver` → `Ba
     * Actualmente la nueva capa __“PAK_flood_2024_blocked_road”__ está vacía. Para agregar entidades, podemos usar la barra de herramientas `Digitalización`. ![](../../../fig/Digitizing_Toolbar.png).
     * Active el modo de edición haciendo clic en ![](../../../fig/mActionToggleEditing.png). A continuación, active la opción de agregar nuevos puntos haciendo clic en ![](../../../fig/mActionCapturePoint.png) `Añadir punto`.
     * Esté atento a los lugares donde la capa de inundación cubre las carreteras principales o puentes que salen de Larkana. Una vez que haya encontrado uno, haga clic con el botón izquierdo en la ubicación que desea digitalizar.
-    * Una vez que haga clic en un lugar, aparecerá una ventana. Escriba `Yes` en el `Blocked_road` de campo para indicar que la carretera está bloqueada.
+    * Una vez que haga clic en un lugar, aparecerá una ventana. Escriba `Sí` en el `Blocked_road` de campo para indicar que la carretera está bloqueada.
     * Repita este paso con todas las ubicaciones que encuentre.
 
     :::{figure} ../../../fig/PAK_blocked_road_digitalise.png

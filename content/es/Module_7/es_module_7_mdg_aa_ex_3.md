@@ -141,7 +141,7 @@ Estimate_Exposed_Population_Health_Education
         Centros de salud
         ```
        - Configure **Tipo de geometría** en `Punto`
-     - `Vector Layer`
+     - `Capa vectorial`
        - **Descripción**:
         ```
         Establecimientos educativos
@@ -215,7 +215,7 @@ Configuración de la operación: calcular el número de centros escolares de cad
      - **Capa de entrada**: `Centros de salud` (Entrada del modelo)
      - **Capa superpuesta**: zona de influencia ciclónica (utilice "Reproyectado a EPSG:4326" desde **Salida del algoritmo**)
      - Deje la salida como **Salida del modelo**
-   - Haga clic en `Ok`
+   - Haga clic en `Aceptar`
 :::{figure} ../../../fig/fr_MDG_AA_model_clip_intersect_HF_cyclone_buffer.PNG
 ---
 width: 600px
@@ -233,7 +233,7 @@ Configuración de la operación: interconectar los centros de salud con la zona 
      - **Capa de entrada**: `Establecimientos educativas` (Entrada del modelo)
      - **Capa superpuesta**: zona de influencia ciclónica (utilice "Reproyectado a EPSG:4326" desde **Salida del algoritmo**)
      - Deje la salida como **Salida del modelo**
-   - Haga clic en `Ok`
+   - Haga clic en `Aceptar`
 :::{figure} ../../../fig/fr_MDG_AA_model_clip_intersect_EF_cyclone_buffer.PNG
 ---
 width: 600px

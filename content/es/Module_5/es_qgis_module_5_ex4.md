@@ -257,7 +257,7 @@ Cuente los puntos en el polígono
 5. Abra el atributo de su capa "Pak_num_events_adm3" y desplácese hacia la derecha. Encontrará una columna con el nombre "NUMPOINTS". Aquí encontrará el número de eventos por thesil.
     - Haga clic con el botón derecho en la capa y vaya a `Propriedades` → `Simbología`. En la parte superior cambie Símbolo Único por "Graduado".
     	- En el campo `Valor` elija "NUMPOINTS".
-	- A continuación, haga clic en `Classify`.
+	- A continuación, haga clic en `Clasificar`.
 	- Si lo desea, puede ajustar el modo y el número de clases. También puede elegir la rampa de color. Puede probar diferentes opciones de colores.
 	- Cuando esté satisfecho con el aspecto, haga clic en `Aplicar` y luego en `Aceptar`.
 

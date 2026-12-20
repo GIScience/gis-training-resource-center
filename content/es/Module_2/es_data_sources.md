@@ -249,7 +249,7 @@ La herramienta de exportación HOT.
    3. Acerque el zoom y dibuje un cuadro delimitador haciendo clic en `Box`.
    4. Acerque el zoom y dibuje a mano alzada un polígono haciendo clic en `Draw`.
    5. O puede cargar una capa como extensión (¡solo .geojson en el crs WGS84!).
-         Haga clic en `Import`.
+         Haga clic en `Importar`.
 8. Luego haga clic en `Next`. Se verá algo como esto:
 
 :::{figure} ../../../fig/hot_export_example.png

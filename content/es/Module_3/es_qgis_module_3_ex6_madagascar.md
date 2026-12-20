@@ -236,13 +236,13 @@ Bien, ahora tenemos una buena visión general de la ubicación de los centros de
     - __Name:__     Here you find the EPSG Code.
     - __Unites:__    Here you can find whether it is possible to use meters with this data layer, degrees or latitude and longitude.
 4. This will be a problem as soon as we do something different then just displaying the layers. Since we want to manipulate the layers in the next step we need to reproject them first ([Wiki Video](../Wiki/es_qgis_projections_wiki.md#changing-the-projection-of-a-vector-layer)).
-    * Click on the `Vector` tab -> `Data Management Tools` -> `Reproject Layer` or search for the tool in the `Processing Toolbox`.
-    * As `Input layer` select __"TDX_20240401_FloodExtent_SambavaDistrict_MDG.shp"__
+    * Click on the `Vectorial` tab -> `Data Management Tools` -> `Reproyectar capa` or search for the tool in the `Caja de herramientas de Procesos`.
+    * As `Capa de entrada` select __"TDX_20240401_FloodExtent_SambavaDistrict_MDG.shp"__
     * Select as target CRS/ EPSG-Code __4326__.
     * Save the new file in your `temp` folder by clicking on the three dots ![](../../../fig/Three_points.png) next to `Reprojected`, specify the file name as __"2024_MinFloodExtend_reprojected"__.
-    * Click `Run`
-    * Delete the old layer from the layer panel by right click on the layer -> `Remove layer`.
-    * Adjust the opacity of the flood layer by right-clicking on layer __"TDX_20240401_FloodExtent_SambavaDistrict_MDG"__ in the Layer Panel and click on `Properties`. A new window will open up with a vertical tab section on the left. Navigate to the `Symbology` tab. Adjusted the opacity to around 60 % by moving the  slider.-->
+    * Click `Ejecutar`
+    * Delete the old layer from the layer panel by right click on the layer -> `Eliminar capa`.
+    * Adjust the opacity of the flood layer by right-clicking on layer __"TDX_20240401_FloodExtent_SambavaDistrict_MDG"__ in the Layer Panel and click on `Propiedades`. A new window will open up with a vertical tab section on the left. Navigate to the `Simbología` tab. Adjusted the opacity to around 60 % by moving the  slider.-->
 
 Hemos observado que algunos centros de salud se encuentran dentro de la zona inundada. Para visualizar esta información en el mapa, planeamos incluir un nuevo atributo llamado __“afectado”__ en la tabla de atributos de __“Health_Facilities_Flood_2024_AOI”__.
 Para ello, nuestro primer paso consistirá en seleccionar todos los centros sanitarios afectados. A continuación, se agrega una nueva columna con esta información a la tabla de atributos __“Health_Facilities_Flood_2024_AOI”__.
@@ -293,7 +293,7 @@ Corregir geometría
 
 ::::
 
-4.  Abra la tabla de atributos de __“Health_Facilities_Flood_2024_AOI”__ haciendo clic con el botón derecho en la capa -> `Open Attribute Table`([video en Wiki](../Wiki/es_qgis_attribute_table_wiki.md)) y active el modo de edición haciendo clic en ![](../../../fig/mActionToggleEditing.png) ([video en Wiki](../Wiki/es_qgis_attribute_table_wiki.md#change-data-in-the-attribute-table)). Ahora puede editar los datos directamente en la tabla.
+4.  Abra la tabla de atributos de __“Health_Facilities_Flood_2024_AOI”__ haciendo clic con el botón derecho en la capa -> `Abrir tabla de atributos`([video en Wiki](../Wiki/es_qgis_attribute_table_wiki.md)) y active el modo de edición haciendo clic en ![](../../../fig/mActionToggleEditing.png) ([video en Wiki](../Wiki/es_qgis_attribute_table_wiki.md#change-data-in-the-attribute-table)). Ahora puede editar los datos directamente en la tabla.
 5. En primer lugar, agregamos una nueva columna con el nombre __“Flood_affected”__. Para hacer esto, haga clic en ![](../../../fig/mActionNewAttribute.png). En la ventana `Nuevo campo`, tiene que agregar el nombre y establecer el `Tipo` a `Texto (cadena)`. Haga clic en `Aceptar` ([video en Wiki](../Wiki/es_qgis_attribute_table_wiki.md))
 
 

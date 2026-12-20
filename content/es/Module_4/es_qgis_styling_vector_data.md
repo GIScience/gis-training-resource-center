@@ -301,7 +301,7 @@ La simbología categorizada se utiliza cuando se dispone de variables ***distint
 name: en_30.30.2_categorized_layer_symbology_1
 width: 500px
 ---
-Cambie el tipo de simbología a `Categorized` y elija el valor (variable) que desea visualizar.
+Cambie el tipo de simbología a `Categorizado` y elija el valor (variable) que desea visualizar.
 :::
 
 3. Ahora tenemos que __elegir qué atributos queremos mostrar a través de la simbología__. En este caso, podría ser el número de víctimas o el actor que perpetró el acto. Categoricemos las entidades por `event_type`.

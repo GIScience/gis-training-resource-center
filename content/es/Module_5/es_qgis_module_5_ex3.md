@@ -212,7 +212,7 @@ En el sitio web, tendrá que hacer clic en Somalia para acceder a los datos. Alt
 :::
 
 1. Visite el [Sitio web de FEWSNET](https://fews.net/). Haga clic en `Data` -> `Acute Food Insecurity`.
-2. Desplácese hacia abajo. En `Geographic Area`, escriba "Somalia" y haga clic en `Apply`.
+2. Desplácese hacia abajo. En `Geographic Area`, escriba "Somalia" y haga clic en `Aplicar`.
 3. Elija el conjunto de datos más reciente.
 
 :::{figure} ../../../fig/IPC_Projections_website.png
@@ -278,7 +278,7 @@ __Resultado:__ Proyecto QGIS con todos los datos necesarios listos para ser anal
 __Propósito:__ El objetivo es recibir capas de polígonos que compartan tanto los bordes como los atributos de ambas capas de entrada.
 
 
-__Herramienta:__ [`Intersection`](../Wiki/es_qgis_geoprocessing_wiki.md#intersection)
+__Herramienta:__ [`Intersección`](../Wiki/es_qgis_geoprocessing_wiki.md#intersection)
 
 
 ::::::{list-table}

@@ -141,7 +141,7 @@ Abrir el Georreferenciador en QGIS 3.36.
 :::
 
 4. Se abrirá una nueva ventana. Este es el __georreferenciador__. Para agregar una imagen a la georreferencia, haga clic en ![](../../../fig/3.36_add_raster_georef.png) `Abrir ráster`.
-5. Seleccione la imagen del mapa que desea georreferenciar. Haga clic en `Open` (`Module_3_Exercise_7_Georeferencing/data/input`).
+5. Seleccione la imagen del mapa que desea georreferenciar. Haga clic en `Abrir` (`Module_3_Exercise_7_Georeferencing/data/input`).
 6. La imagen aparecerá en el centro de la ventana del georreferenciador. Haga clic en ![](../../../fig/3.36_georef_transformation_settings.png) `Transformation settings...`.
 7. Se abrirá una nueva ventana. Aquí puede establecer el tipo de transformación y el sistema de referencia de coordenadas (SRC) objetivo. Para nuestro propósito, utilizaremos el tipo de transformación lineal. Como SRC objetivo, queremos utilizar el mismo que en nuestros otros datos. En nuestro caso, podemos usar EPSG:4326. A continuación, puede establecer el nombre y la ubicación de guardado del archivo. Asegúrese de que `Load in project when done` esté marcado.
 

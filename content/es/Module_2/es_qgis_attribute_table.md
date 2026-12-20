@@ -157,7 +157,7 @@ Para interactuar con las entidades de una capa, debe seleccionarlas. Una forma d
 * __Selección múltiple:__ para seleccionar varias entidades, presione <kbd>Ctrl</kbd> y seleccione objetos en la tabla.
 * __Mostrar solo las entidades seleccionadas:__ en la parte inferior izquierda de la tabla de atributos, abra
   el menú desplegable (`Mostrar todos los objetos espaciales`) y seleccione `Mostrar objetos espaciales seleccionados`. Para volver a mostrar todas
-  las entidades, haga clic en `Show all features`.
+  las entidades, haga clic en `Mostrar todos los objetos espaciales`.
 * __Mostrar solo las entidades no seleccionadas:__ seleccione las entidades y haga clic en ![](../../../fig/mActionInvertSelection.png).
 
 :::{dropdown} Video: Seleccionar manualmente entidades en la tabla de atributos

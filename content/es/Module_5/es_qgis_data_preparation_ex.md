@@ -147,8 +147,8 @@ width: 550 px
 :::
 
 5. Ahora vamos a importar el archivo PDF con los tipos de pared en Tabula:
-    1. Haga clic en `Browse` y vaya a la carpeta de datos del ejercicio: `...\data\input` y seleccione el PDF “pakistan_wall_type7.7”. Haga clic en `Open`.
-    2. Haga clic en `Import` y espere a que se cargue el PDF. Una vez cargado, se abrirá automáticamente.
+    1. Haga clic en `Browse` y vaya a la carpeta de datos del ejercicio: `...\data\input` y seleccione el PDF “pakistan_wall_type7.7”. Haga clic en `Abrir`.
+    2. Haga clic en `Importar` y espere a que se cargue el PDF. Una vez cargado, se abrirá automáticamente.
 
 :::{figure} ../../../fig/en_Tabula_main_view.png
 ---
@@ -191,7 +191,7 @@ width: 550 px
 
 :::
 
-12. Haga clic en `Export`; esto guardará el `.csv` en su carpeta de descargas.
+12. Haga clic en `Exportar`; esto guardará el `.csv` en su carpeta de descargas.
 13. Mueva el archivo a la carpeta `/data/interim/`.
 
 
@@ -217,7 +217,7 @@ width: 300 px
 
 :::
 
-2. Excel no reconoce automáticamente el formato delimitado por comas. Para solucionarlo, seleccione la columna A y vaya a `Data` > `Text to Columns`. Se abrirá una nueva ventana. Deje la configuración como está y haga clic en `Ok`.
+2. Excel no reconoce automáticamente el formato delimitado por comas. Para solucionarlo, seleccione la columna A y vaya a `Data` > `Text to Columns`. Se abrirá una nueva ventana. Deje la configuración como está y haga clic en `Aceptar`.
 
 :::{note}
 En la versión web de Excel, puede fijar las columnas seleccionando la columna A y luego yendo a `Data` > `Split Text to Columns`
@@ -243,7 +243,7 @@ La tabla de datos debería tener ahora este aspecto. Todavía faltan los encabez
 Ahora tenemos un archivo .csv utilizable con la información. Sin embargo, todavía hay algunas entradas no deseadas y algunos errores de formato. En primer lugar, eliminemos todas las filas con los datos sobre la distribución rural y urbana. Queremos visualizar la distribución a nivel de distrito, por lo que no es necesario distinguir entre urbano y rural.
 
 6. Haga clic en la flecha pequeña situada junto a la columna “Provincia y distrito”. Se abrirá un menú desplegable.
-7. En el menú desplegable, desmarque la casilla `Select All` y desplácese hacia abajo para marcar todas las entradas con los valores `Urban` y `Rural`. Agregue también las entradas que tengan valores numéricos asociados a `Urban` o `Rural`. Haga clic en `Apply`.
+7. En el menú desplegable, desmarque la casilla `Select All` y desplácese hacia abajo para marcar todas las entradas con los valores `Urban` y `Rural`. Agregue también las entradas que tengan valores numéricos asociados a `Urban` o `Rural`. Haga clic en `Aplicar`.
 
 :::::{grid} 2
 

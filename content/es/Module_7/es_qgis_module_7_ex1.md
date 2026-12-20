@@ -157,15 +157,15 @@ Deberá crear manualmente una zona de amortiguación para la trayectoria del cic
 
 
 
-1. **Abra QGIS** y cree un [Nuevo proyecto](../Wiki/es_qgis_projects_folder_structure_wiki.md#step-by-step-setting-up-a-new-qgis-project-from-scratch) haciendo clic en `Project` -> `New`
+1. **Abra QGIS** y cree un [Nuevo proyecto](../Wiki/es_qgis_projects_folder_structure_wiki.md#step-by-step-setting-up-a-new-qgis-project-from-scratch) haciendo clic en `Proyecto` -> `Nuevo`
 
-2. **Guarde el proyecto** en la carpeta "proyecto". Para ello, haga clic en `Project` -> `Save as` y navegue hasta la carpeta. Asigne el nombre “Cyclon_Harald_Exposure”.
+2. **Guarde el proyecto** en la carpeta "proyecto". Para ello, haga clic en `Proyecto` -> `Guardar como` y navegue hasta la carpeta. Asigne el nombre “Cyclon_Harald_Exposure”.
 
 3. **Cargue el GeoJOSN** archivo "example_Harald_2025_Track.geojson" en su proyecto arrastrando y soltando ([Video de Wiki](../Wiki/es_qgis_import_geodata_wiki.md#open-vector-data-via-drag-and-drop)). Abra la carpeta `data` -> `input`
 
 
 4. **Reproyectar la trayectoria del ciclón** para usar metros en lugar de grados (importante para una amortiguación precisa):
-   - En **Caja de herramientas de procesamiento**busque `Reproject Layer`.
+   - En **Caja de herramientas de procesamiento**busque `Reproyectar capa`.
    - Entrada: `example_Harald_2025_Track`
    - CRS objetivo: `EPSG:29738` u otro SRI basado en medidores apropiado para Madagascar.
    - Guarde el resultado en el archivo `temp` carpeta como: **`Harald_Track_Reprojected`**
@@ -185,7 +185,7 @@ Las distancias de zona de amortiguación deben calcularse en metros. Muchos conj
    - Entrada: `Harald_Track_Reprojected`
    - Distancia del amortiguador: `200000` (metros)
    - Segmentos: Dejar por defecto (5)
-   - Disolver: `Yes`
+   - Disolver: `Sí`
    - Guarde la salida en el archivo `temp` carpeta como: **`Harald_Buffer_200km`**
 ```{figure} ../../../fig/fr_MDG_AA_cyclon_track_buffer.PNG
 ---
@@ -219,12 +219,12 @@ Reprojetter la tamponner trajectoire du cyclone
 
 7. **Carga de los límites administrativos**:
    - Archivo: `mdg_admbnda_adm2_BNGRC_OCHA_20181031.gpkg`
-   - Agregue usando arrastrar y soltar o `Add Vector Layer`.
+   - Agregue usando arrastrar y soltar o `Añadir capa vectorial`.
 8. **Cargar el ráster de población**:
    - Archivo: `MDG_WorldPop_2020_constrained.tif`
-   - Agregue usando `Layer` → `Add Raster Layer`.
+   - Agregue usando `Capa` → `Añadir capa ráster`.
 9. **Recorte el ráster de población** usando la zona de impacto amortiguada:
-   - En **Caja de herramientas de procesamiento**busque `Clip Raster by Mask Layer`.
+   - En **Caja de herramientas de procesamiento**busque `Cortar ráster por capa de máscara`.
    - Ráster de entrada: `MDG_WorldPop_2020_constrained`
    - Capa de máscara: `Harald_Buffer_200km`
    - Guarde la salida en el archivo `temp` carpeta como: **`Harald_Pop_Clip`**
@@ -249,7 +249,7 @@ Résultat intermédiaire du découpage de la couche raster de population à l'é
    - En **Caja de herramientas de procesamiento**busque `Zonal Statistics`.
    - Capa vectorial de entrada: `mdg_admbnda_adm2_BNGRC_OCHA_20181031.gpkg`
    - Capa ráster: `Harald_Pop_Clip`
-   - Estadística por calcular: `Sum`
+   - Estadística por calcular: `Suma`
    - Prefijo de campo: p. ej., `exposed_population_`
    - Guarde la capa vectorial actualizada en la `result` carpeta como: **`Harald_Exposed_Populationg`**
    - El resultado será una nueva columna en la tabla de atributos de la `mdg_admbnda_adm2_BNGRC_OCHA_201810312.gpkg` capa, que muestra la población total dentro de la zona de amortiguación del ciclón por distrito.
@@ -264,14 +264,14 @@ Calcul de la population exposée aux cyclones par district sur la base du raster
 11. **Visualizar la población afectada clasificando los resultados**:
 Ahora que Aina calculó la población expuesta en cada distrito, quiere mostrar claramente las diferencias entre regiones en el mapa.
 Para ello, aplicaremos una **clasificación graduada** a la `Harald_Exposed_Population` capa con el nuevo campo de población creado por la herramienta Estadísticas zonales.
-- En el **panel Capas**, haga clic con el botón derecho en la capa `Harald_Exposed_Population` y seleccione `Properties`.
+- En el **panel Capas**, haga clic con el botón derecho en la capa `Harald_Exposed_Population` y seleccione `Propiedades`.
 - Vaya a la pestaña **Simbología** a la izquierda.
-- En la parte superior de la ventana, cambie el estilo de `Single Symbol` a `Graduated`.
+- En la parte superior de la ventana, cambie el estilo de `Símbolo único` a `Graduado`.
 - En **Valor**, seleccione el campo que contiene la suma de la población. Por lo general, comienza con el prefijo que definió anteriormente, p. ej. `exposed_population_sum`.
 - Configure el parámetro **Rampa de color** en uno que se adapte a su mapa (p. ej. `Reds`).
-- Elija un **Modo de clasificación** (p. ej. `Quantile`, `Natural Breaks`o `Equal Interval`) y seleccione el número de clases (p. ej., 5).
-- Haga clic en`Classify` para generar la clasificación.
-- Haga clic en `Apply` y luego en `OK` para mostrar el mapa clasificado.
+- Elija un **Modo de clasificación** (p. ej. `Conteo igual (cuantil)`, `Natural Breaks`o `Intervalo igual`) y seleccione el número de clases (p. ej., 5).
+- Haga clic en`Clasificar` para generar la clasificación.
+- Haga clic en `Aplicar` y luego en `Aceptar` para mostrar el mapa clasificado.
 
 ```{tip}
 Puede ajustar los límites o las etiquetas de clase haciendo doble clic en cada entrada de clase.
@@ -312,17 +312,17 @@ En esta tarea, ayudarás a Aina a construir una versión sencilla de ese modelo 
 
 1. **Configuración de la estructura del modelo**:
    - Abra el **Modelador gráfico** desde el menú superior: 
-     `Processing` → `Graphical Modeler…`
+     `Procesos` → `Graphical Modeler…`
 
 2. **Denominación del modelo**:
-   - Se abrirá una nueva ventana de modelo. En la **parte izquierda**, haga clic en **`Model Properties`** para definir la información básica sobre el modelo:
+   - Se abrirá una nueva ventana de modelo. En la **parte izquierda**, haga clic en **`Propiedades del modelo`** para definir la información básica sobre el modelo:
      - **Nombre del modelo**: `Estimate_Exposed_Population`
      - **Grupo**: `Cyclone Trigger Tools`
      - Deje el campo de la descripción en blanco o escriba: _“Modelo automatizado para estimar la población expuesta en función de la zona de influencia del ciclón”._
 
 3. **Guarde el modelo**
    - Para guardar el modelo:
-     - Haga clic en el icono **Guardar** (💾) o vaya a `Model` → `Save`.
+     - Haga clic en el icono **Guardar** (💾) o vaya a `Modelo` → `Guardar`.
      - Navegue hasta la **`models`carpeta** de su estructura de capacitación.
      - Guarde el modelo como: 
        **`Estimate_Exposed_Population`**
@@ -337,7 +337,7 @@ En esta tarea, ayudarás a Aina a construir una versión sencilla de ese modelo 
        - **Etiqueta**: `Population Raster`
      - `+ Vector Layer`
        - **Etiqueta**: `Admin Boundaries`
-       - En el **panel avanzado**, configure el **tipo de geometría** en `Polygon`
+       - En el **panel avanzado**, configure el **tipo de geometría** en `Polígono`
    - Aparecerán en la parte superior del lienzo del modelo y servirán como datos de entrada cuando se ejecute el modelo.
 
      ```{tip}
@@ -1216,7 +1216,7 @@ Uniremos las siguientes capas paso a paso:
   Estimate_Exposed_Population_Health_Education_Spreadsheet_Export
   ```
 2. Una los datos de salud y educación en una sola capa
-- En los **Algoritmos**, busque `Join Attributes by Field Value`.
+- En los **Algoritmos**, busque `Unir atributos por valor de campo`.
 - Añada una descripción: `Joindre santé et éducation dans une seule couche par ADM2`
 - Configure el algoritmo de la siguiente manera:
   - **Capa de entrada**: `admin2_health_affected` (seleccionar de **Salida de algoritmo**)
@@ -1243,7 +1243,7 @@ Configuration de l’opération : joindre les données de santé et d’éducati
 ```
 3. Una el resultado con los datos de población
 Ahora, una el resultado del paso anterior (salud + educación) a los datos de **población expuestos**.
-- Añada un segundo algoritmo `Join Attributes by Field Value` al modelo
+- Añada un segundo algoritmo `Unir atributos por valor de campo` al modelo
 - Añada una descripción: `Joindre les données de population avec les indicateurs santé et éducation`
 - Configure el algoritmo de la siguiente manera:
   - **Capa de entrada**: `exposed_population` (seleccionar de **Salida de algoritmo** del paso Estadísticas zonales)
@@ -1283,7 +1283,7 @@ Copie siempre los nombres de los campos **directamente de la tabla** de atributo
 
 
 4. Exporte resultados a una hoja de cálculo
-- En la **caja de herramientas**, busque `Export to spreadsheet` y haga doble clic para abrir.
+- En la **caja de herramientas**, busque `Exportar a hoja de cálculo` y haga doble clic para abrir.
 - Añada una descripción: `Exporter les données de population, d'éducation et de santé dans un seul tableau`
 - Configure la herramienta de la siguiente manera:
   - **Capa de entrada**: Seleccione la salida del Paso 3 de **Salida de algoritmo**
@@ -1292,7 +1292,7 @@ Copie siempre los nombres de los campos **directamente de la tabla** de atributo
     exposure_indicators_spreadsheet
     ```
 
-  - Haga clic en `Ok` para agregarlo al modelo.
+  - Haga clic en `Aceptar` para agregarlo al modelo.
 Una vez que ejecute el modelo, este paso generará automáticamente una hoja de cálculo con todos los indicadores relevantes listos para el equipo de operaciones.
 
 ```{figure} ../../../fig/fr_MDG_AA_model_export_as_table.PNG
@@ -1311,7 +1311,7 @@ Exportador tous les indicaurs (población, sanidad, educación) vers un tableau 
    - Guarde de nuevo en: 
      **`Estimate_Exposed_Population_Health_Education.model3`**
 6. **Ejecute el modelo**
-   - Haga clic en el botón ▶️ `Run` en la esquina superior derecha de la ventana del modelador gráfico.
+   - Haga clic en el botón ▶️ `Ejecutar` en la esquina superior derecha de la ventana del modelador gráfico.
    - **Entrada:**
      - Haga clic en los tres puntos de cada conjunto de datos de entrada y seleccione la entrada correcta:
        - `Cyclone Track` → seleccione el GeoJSON de la trayectoria de la tormenta (por ejemplo, `Harald_2025_Track.geojson`).
@@ -1341,7 +1341,7 @@ Exportador tous les indicaurs (población, sanidad, educación) vers un tableau 
         ```
         exposure_indicators_harald
         ```
-   - Haga clic en `Run` para ejecutar el modelo completo.
+   - Haga clic en `Ejecutar` para ejecutar el modelo completo.
 
 ::::{tab-set}
 
@@ -1398,22 +1398,22 @@ Antes de verificar qué instalaciones son accesibles, Aina necesita aislar los *
 
 1. **Cargue el conjunto de datos de centros de salud**
    - Archivo: `hotosm_mdg_health_facilities_points.gpkg` (o el GeoPackage respectivo que esté utilizando)
-   - Cárguelo arrastrando y soltando o a través de `Layer` → `Add Vector Layer`.
+   - Cárguelo arrastrando y soltando o a través de `Capa` → `Añadir capa vectorial`.
 2. **Abra la tabla de atributos** y compruebe la columna llamada `amenity`.
 3. **Filtre por expresión** para mantener solo las publicaciones de salud:
-   - Haga clic con el botón derecho en la capa → `Filter…`
+   - Haga clic con el botón derecho en la capa → `Filtro…`
    - Utilice la siguiente expresión:
      ```qgis
      "amenity" = 'health_post'
      ```
 4. **Exporte la capa filtrada**
-   - Haga clic con el botón derecho en la capa filtrada en el panel Capas → `Export` → `Save Features As…`
+   - Haga clic con el botón derecho en la capa filtrada en el panel Capas → `Exportar` → `Save Features As…`
    - Formato: `GeoPackage`
    - Guarde en su `project` carpeta como:
      ```
      health_posts_only.gpkg
      ```
-   - Haga clic en `OK` para confirmar la exportación.
+   - Haga clic en `Aceptar` para confirmar la exportación.
 5. **Quite el filtro** o capa original del proyecto para evitar confusiones.
  💡 **Sugerencia**: El filtrado directo en QGIS le permite trabajar con un subconjunto específico de características sin modificar el conjunto de datos original.
 
@@ -1427,13 +1427,13 @@ Aina sabe que únicamente**tres almacenes** guardan los suministros médicos nec
    - `CRM_warehouse_Isochrones_Maroantsetra.gpkg`
    - `CRM_warehouse_Isochrones_Tolanaro.gpkg`
 
-  Puede arrastrar y soltar cada archivo en QGIS o ir a `Layer` → `Add Layer` → `Add Vector Layer`.
+  Puede arrastrar y soltar cada archivo en QGIS o ir a `Capa` → `Añadir capa` → `Añadir capa vectorial`.
 
 2. **Inspeccione la tabla de atributos** de cada capa isócrona 
    Confirme que cada registro tiene un campo `traveltime_h` que muestra el tiempo de viaje estimado en **horas**.
 
 3. **Elimine todas las características en las que el tiempo de viaje sea superior a 10 horas**:
-   - Haga clic con el botón derecho en cada capa → `Filter…`
+   - Haga clic con el botón derecho en cada capa → `Filtro…`
    - Aplique la expresión:
      ```qgis
      "traveltime_h" <= 10
@@ -1450,16 +1450,16 @@ Aina sabe que únicamente**tres almacenes** guardan los suministros médicos nec
 
 5. **Estilice las isócronas para mayor claridad**
    Aina puede aplicar un archivo de estilo predefinido para colorear la capa en función de `traveltime_h` para visualizar diferentes franjas horarias (4h, 6h, 8h, 10h) más adelante en el Paso 5.
-   - Haga clic con el botón derecho en cada capa filtrada → `Properties` → `Symbology`
-   - Haga clic en `Style` en la parte inferior → `Load Style…`
+   - Haga clic con el botón derecho en cada capa filtrada → `Propiedades` → `Simbología`
+   - Haga clic en `Estilo` en la parte inferior → `Cargar estilo…`
    - Seleccione el archivo: 
      `CRM_warehouse_isochrones_style.qml`
-   - Haga clic en `Open`, luego en `Apply` y `OK`
+   - Haga clic en `Abrir`, luego en `Aplicar` y `Aceptar`
 
 ### 3. Visualización de la accesibilidad de los puestos de salud desde los almacenes de CRM
 Aina necesita identificar a qué puestos de salud se puede llegar por carretera desde tres almacenes clave de CRM (Antananarivo, Maroantsetra y Tolanaro) **dentro de las 10 horas de tiempo de viaje**. Lo hará manualmente combinando las isócronas de 10 horas de estos almacenes y comparándolas con el conjunto de datos del puesto nacional de salud.
 1. **Fusión de las capas isócronas de los tres almacenes**
-   - En **Caja de herramientas de procesamiento**busque `Merge Vector Layers`.
+   - En **Caja de herramientas de procesamiento**busque `Unir capas vectoriales`.
    - **Capas de entrada**:
      - `CRM_isochrones_Antananarivo_upto10h.gpkg`
      - `CRM_isochrones_Maroantsetra_upto10h.gpkg`
@@ -1471,10 +1471,10 @@ Aina necesita identificar a qué puestos de salud se puede llegar por carretera 
      ```
    - Haga clic en **Ejecutar**.
 2. **Seleccione puestos de salud accesibles en 10 horas**
-   - En **Caja de herramientas de procesamiento**busque `Select by Location`.
+   - En **Caja de herramientas de procesamiento**busque `Seleccionar por localización`.
    - Configure los siguientes parámetros:
      - **Capa de entrada**: `health_posts_only.gpkg`
-     - **Predicado**: `intersects`
+     - **Predicado**: `intersecan`
      - **Capa de intersección**: `merged_isochrones_10h.gpkg`
    - Haga clic en **Ejecutar**.
    💡 Los puntos seleccionados son aquellos que se encuentran dentro de las áreas de servicio de 10 horas de los almacenes.
@@ -1482,7 +1482,7 @@ Aina necesita identificar a qué puestos de salud se puede llegar por carretera 
    - Abra la **Calculadora de campo** ![](../../../fig/mActionCalculateField.png) en la capa `health_posts_only`.
    - Confirme ✅ `Only update selected features`
    - **Nombre del campo de salida**: `Reachability_time`
-   - **Tipo de campo de salida**: `Text (string)`
+   - **Tipo de campo de salida**: `Texto (cadena)`
    - **Expresión**:
      ```qgis
      'reachable in 10 hours'
@@ -1490,8 +1490,8 @@ Aina necesita identificar a qué puestos de salud se puede llegar por carretera 
    - Haga clic en ``Ok`` para crear y completar el nuevo campo para las características seleccionadas.
 4. **Marque las publicaciones de salud restantes como no accesibles**
    - Invierta la selección: 
-        Vaya a `Edit` → `Invert Feature Selection` ![](../../../fig/mActionInvertSelection.png) 
-        o haga clic con el botón derecho en la capa y seleccione `Invert Selection`.
+        Vaya a `Editar` → `Invert Feature Selection` ![](../../../fig/mActionInvertSelection.png) 
+        o haga clic con el botón derecho en la capa y seleccione `Invertir selección`.
    - Abra la **Calculadora de campo** otra vez.
    - Confirme ✅ `Only update selected features`
    - Utilice el mismo campo: `Reachability_time`
@@ -1499,7 +1499,7 @@ Aina necesita identificar a qué puestos de salud se puede llegar por carretera 
      ```qgis
      'not reachable in 10 hours'
      ``` 
-   - Haga clic en `Ok` para aplicar la actualización.
+   - Haga clic en `Aceptar` para aplicar la actualización.
 
 ✅ Ahora todos los puestos de salud están etiquetados como **accesibles** o **no accesibles** en `Reachability_time` columna.
 

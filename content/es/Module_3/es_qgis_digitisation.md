@@ -274,7 +274,7 @@ La creación de capas de polígonos funciona del mismo modo que para los datos d
 4.	Para digitalizar entidades poligonales, haga clic izquierdo alrededor del área que desea digitalizar. Cuando haya terminado, haga clic derecho en el último punto del área para finalizar la entidad.
 5.	Aparecerá una ventana `[Nombre de la capa] - Atributos del objeto espacial`. Aquí puede añadir la información sobre esta entidad a las diferentes columnas, sobre la base de la tabla de atributos de la capa.
 6.	Una vez que haya terminado la digitalización, ![](../../../fig/mActionSaveEdits.png) para guardar los cambios.
-7.	Vuelva a hacer clic en ![](../../../fig/mActionToggleEditing.png) `Toggle Editing` para salir del modo de edición.
+7.	Vuelva a hacer clic en ![](../../../fig/mActionToggleEditing.png) `Conmutar edición` para salir del modo de edición.
 
 <video width="100%" controls src="https://nexus.heigit.org/repository/gis-training-resource-center/videos/qgis_digitize_add_feature.mp4"></video>
 
@@ -446,7 +446,7 @@ Es útil porque nos permite realizar análisis espaciales y obtener información
     - **Tipo de geometría**: punto, línea o polígono (una capa solo admite un tipo de geometría).
     - **Sistema de referencia de coordenadas (SRC)**
     - Defina los __campos de atributo__ (columnas) que desea en la tabla de atributos de la capa.
-3. Haga clic en `Ok` para crear la capa.
+3. Haga clic en `Aceptar` para crear la capa.
 :::
 
 

@@ -58,7 +58,6 @@ If you need inspiration on how to style certain elements of your map, make sure 
 If you are happy with the styles you have set up for your layers, you can save the style and add it to your style library.
 ```
 
-## Step 2: Starting the Print Layout <a id="step-2-starting-the-print-layout"></a>
 ## Step 3: Starting the Print Layout <a id="step-3-starting-the-print-layout"></a>
 
 1. Add your Map to the Print Layout. Make sure to leave some space for the other map elements such as sources, legend, overview map, logo, etc.

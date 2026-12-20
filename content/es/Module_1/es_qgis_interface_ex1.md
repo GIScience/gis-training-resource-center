@@ -98,7 +98,7 @@ Tómese un momento para familiarizarse con las distintas formas de organizar la 
 
 6. Ahora guardemos el proyecto. Haga clic en el icono de guardar de la barra de herramientas o abra el menú `Proyecto` y elija `Guardar como...`
     1. Elija una ubicación para el archivo del proyecto. Un lugar ideal sería en la subcarpeta del proyecto en la estructura de carpetas modelo. Vaya a la carpeta llamada `Modulo_1_Ejercicio_1`. Asigne un nombre al proyecto de QGIS (por ejemplo: `QGIS_Training_Exercise_1`). El proyecto se guardará como un archivo `.qqz`.
-    2. Haga clic en `Save`
+    2. Haga clic en `Guardar`
     3. Cierre la aplicación QGIS y vuelva a abrirla.
 7.  Cierre la aplicación QGIS y vuelva a abrirla. Cuando QGIS se reinicie, el proyecto que acabamos de guardar aparecerá en el panel `Proyectos recientes`. Puede hacer doble clic para abrirlo. También puede navegar hasta el archivo `.qgz` en su explorador de archivos y hacer doble clic sobre él.
 Esto también iniciará QGIS y cargará el proyecto.

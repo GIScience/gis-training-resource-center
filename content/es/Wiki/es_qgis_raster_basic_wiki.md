@@ -30,9 +30,9 @@ Calcule las estadísticas de cada entidad vectorial sobre la base de la capa de 
 
 
 
-1.	Haga clic en `Processing` -> `Toolbox` -> Buscar `Zonal Statistics`
-2.	`Input Layer`: Seleccione su capa vectorial
-3.	`Raster Layer`: Seleccione su capa ráster
+1.	Haga clic en `Procesos` -> `Toolbox` -> Buscar `Zonal Statistics`
+2.	`Capa de entrada`: Seleccione su capa vectorial
+3.	`Capa ráster`: Seleccione su capa ráster
 4.	`Statistics to calculate`: Aquí puede seleccionar la estadística que desea calcular. Por ejemplo, la temperatura media del SPI.
 5.	`Zonal Statistics`: Especifique dónde quiere guardar los resultados y dele un buen nombre.
 

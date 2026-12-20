@@ -164,7 +164,7 @@ align: center
 Clasificación de la inseguridad alimentaria en Sierra Leona.
 :::
 
-1. Para dar a los hospitales y aeropuertos una visualización más distintiva, abra de nuevo la pestaña `Symbology` para las capas respectivas y elegir “Topología” en el menú desplegable situado encima del panel superior del panel inferior. Busque el símbolo del aeropuerto/hospital y selecciónelo al hacer clic en este. Una vez más, aplique los cambios al hacer clic en `Aplicar` y `Aceptar`.
+1. Para dar a los hospitales y aeropuertos una visualización más distintiva, abra de nuevo la pestaña `Simbología` para las capas respectivas y elegir “Topología” en el menú desplegable situado encima del panel superior del panel inferior. Busque el símbolo del aeropuerto/hospital y selecciónelo al hacer clic en este. Una vez más, aplique los cambios al hacer clic en `Aplicar` y `Aceptar`.
 
 :::{figure} ../../../fig/mod3_classification_ex_Topology.png
 ---

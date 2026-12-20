@@ -129,7 +129,7 @@ Para ello, tendremos que crear una nueva capa de puntos:
     - En `Nuevo campo` puede añadir columnas a la nueva capa. Añada la columna “Name”.
         * `Nombre` = “Name”
         * `Tipo`: Seleccione `Texto (cadena)`.
-        * Haga clic en `Añadir a la lista de campos` ![](../../../fig/mActionNewAttribute.png) para añadir la nueva columna a `Fields List`.
+        * Haga clic en `Añadir a la lista de campos` ![](../../../fig/mActionNewAttribute.png) para añadir la nueva columna a `Lista de campos`.
         * Haga clic en `Aceptar`.
     * La nueva capa aparecerá en `Panel de capas`.
 

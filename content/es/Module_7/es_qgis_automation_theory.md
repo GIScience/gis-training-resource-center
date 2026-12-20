@@ -55,7 +55,7 @@ Para añadir nuevas entradas:
 2. A continuación, seleccione la página `Capa vectorial` haciendo doble clic o arrastrándola y soltándola en el lienzo del modelo ({numref}`es_vector_layer_modeler`). Se abrirá la ventana de definición de parámetros de entrada ({numref}`es_input_vector_modeler`).
 3. En esta ventana podemos personalizar algunos parámetros de entrada vectorial como `Descripción`, `Tipo de geometría` (Punto, Línea, Polígono) y también podemos definir nuestra entrada como obligatoria para su modelo marcando la casilla `Mandatory`.
 
-<!---It is also possible to select the `Advanced` checkbox to set the input to be within the Advanced section. This is particularly useful when the model has many parameters and some of them are not trivial, but you still want to be able to select them.-->
+<!---It is also possible to select the `Avanzado` checkbox to set the input to be within the Advanced section. This is particularly useful when the model has many parameters and some of them are not trivial, but you still want to be able to select them.-->
 
 :::{figure} ../../../fig/en_vector_layer_modeler.PNG
 ---
@@ -139,7 +139,7 @@ Para facilitar la comprensión, puede añadir cuadros de comentarios a los pasos
 
 - <kbd>Haga doble clic</kbd> en un algoritmo para abrir el parámetro del algoritmo.
 - En la parte superior de la ventana del algoritmo, vaya a la pestaña `Comments`. Aquí puede introducir un comentario que describa lo que hace el paso de procesamiento y lo que debe tenerse en cuenta. También puede especificar un color para el cuadro de comentarios.
-- Haga clic en `Ok`. Aparecerá un nuevo cuadro conectado al algoritmo en el lienzo del modelo.
+- Haga clic en `Aceptar`. Aparecerá un nuevo cuadro conectado al algoritmo en el lienzo del modelo.
 
 :::
 

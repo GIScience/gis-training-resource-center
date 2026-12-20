@@ -126,7 +126,7 @@ Antes de comprobar qué instalaciones son alcanzables, Aina necesita aislar los 
      ```
      health_posts_only.gpkg
      ```
-   - Hacer clic en `OK` para confirmar la exportación.
+   - Hacer clic en `Aceptar` para confirmar la exportación.
 5. **Eliminar el filtro** o la capa original del proyecto para evitar confusiones.
 
 > 💡 **Consejo**: Filtrar directamente en QGIS le permite trabajar con un subconjunto específico sin modificar el conjunto de datos original.
@@ -189,7 +189,7 @@ Aina necesita identificar qué puestos de salud pueden ser alcanzados por carret
    - En la **Caja de herramientas de procesos**, busque `Seleccionar por ubicación (Select by Location)`.  
    - Configure los parámetros:  
      - **Capa de entrada**: centros de salud  
-     - **Predicado**: `intersects`  
+     - **Predicado**: `intersecan`  
      - **Capa de intersección**: `merged_isochrones_10h.gpkg`  
    - Clic en **Ejecutar**.
    > 💡 Los puntos seleccionados son aquellos dentro de las áreas de servicio de 10 horas de los almacenes.

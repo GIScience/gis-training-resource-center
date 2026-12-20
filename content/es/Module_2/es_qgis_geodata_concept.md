@@ -341,7 +341,7 @@ name: es_delimited_text_fileformat
 Ajuste de los parámetros de formato de archivo al importar una capa de texto delimitado en QGIS.
 :::
 
-4. `Definición de geometría`: En esta sección se especifica qué columnas del archivo contienen la información espacial para georreferenciar los datos en el mapa. Si el archivo tiene una columna con datos de __latitud__ y otra con datos de __longitud__, puede utilizarlas para georreferenciar los datos. Compruebe `Coordenades del punto` si el archivo `.csv` contiene datos de puntos. Seleccione para `X field` “LONGITUD” y para `Y field` “LATITUD”.
+4. `Definición de geometría`: En esta sección se especifica qué columnas del archivo contienen la información espacial para georreferenciar los datos en el mapa. Si el archivo tiene una columna con datos de __latitud__ y otra con datos de __longitud__, puede utilizarlas para georreferenciar los datos. Compruebe `Coordenades del punto` si el archivo `.csv` contiene datos de puntos. Seleccione para `Campo X` “LONGITUD” y para `Campo Y` “LATITUD”.
 5. Debajo de `SRC de la geometría` seleccione el sistema de referencia de coordenadas (SRC). Por defecto, QGIS seleccionará el SRC del proyecto. Si el archivo no contiene información espacial, elija la opción `Ninguna geometría (tabla solo de atributos)`.
 6. Haga clic en `Añadir`.
 

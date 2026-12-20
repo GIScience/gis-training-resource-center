@@ -53,7 +53,7 @@ Error al abrir QGIS en Mac por primera vez.
 
 Para solucionarlo, presione el botón control del teclado y haga clic derecho del mouse en abrir.
 
-Si este problema persiste, puede cambiar la configuración de su dispositivo. Vaya a `Settings` > `Security & Privacy` y desplácese hacia abajo, haga clic en `Open Anyway`
+Si este problema persiste, puede cambiar la configuración de su dispositivo. Vaya a `Configuración` > `Security & Privacy` y desplácese hacia abajo, haga clic en `Open Anyway`
 
 :::{figure} ../../../fig/opening_qgis_mac.png
 ---
@@ -229,10 +229,10 @@ Guarde la capa en su directorio.
 
 __Solución:__
 
-  1. Active `Processing` en `Complementos` >
+  1. Active `Procesos` en `Complementos` >
   `Administrar e instalar complementos`.
   2. Seleccione `Todos`.
-  3. Vuelva a marcar la función `Processing` en la lista correspondiente.
+  3. Vuelva a marcar la función `Procesos` en la lista correspondiente.
 
 :::{figure} ../../../fig/en_missing_processing_tools.png
 ---
@@ -359,7 +359,7 @@ __Solución:__
 
 2. Acceda a `Propriedades`: vaya a `Project menu` en la parte superior de la ventana de QGIS y seleccione `Propriedades`. También puede presionar `Ctrl + Shift + P` como un atajo.
 
-3. Pestaña Sistema de coordenadas: en la ventana `Project Properties`, seleccione la pestaña Sistema de coordenadas.
+3. Pestaña Sistema de coordenadas: en la ventana `Propiedades del proyecto`, seleccione la pestaña Sistema de coordenadas.
 
 4. Cambie el sistema de coordenadas: aquí puede seleccionar un nuevo sistema de coordenadas para su proyecto. Puede buscar un sistema de coordenadas específico utilizando la barra de búsqueda, o puede navegar por la lista de los sistemas de coordenadas disponibles.
 

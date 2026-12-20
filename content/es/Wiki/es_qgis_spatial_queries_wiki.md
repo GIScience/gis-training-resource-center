@@ -27,7 +27,7 @@ __🔙[Volver a la página de inicio](../es_intro.md)__
 - QGIS utiliza las siguientes relaciones espaciales: Intersecar, contiene, no interseca, igual, toca, superpuesta, dentro de y cruza.
 - Consulte la [documentación de QGIS sobre relaciones espaciales](https://docs.qgis.org/3.40/en/docs/user_manual/processing_algs/qgis/vectorselection.html#exploring-spatial-relations) para conocer las diferencias entre cada relación espacial.
 
-:::{dropdown} Ejemplo: Seleccionar todas las ciudades de China (`intersect`)
+:::{dropdown} Ejemplo: Seleccionar todas las ciudades de China (`intersecan`)
 :open:
 <video width="90%" controls src="https://nexus.heigit.org/repository/gis-training-resource-center/videos/en_qgis_select_by_location_intersect_wiki.mp4"></video>
 :::

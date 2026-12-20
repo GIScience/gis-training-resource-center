@@ -25,7 +25,7 @@ __Añadir un mapa de OpenStreetMap estándar como mapa base__
 ### Añadir mapas base de Google y Bing
 
 Para añadir mapas base adicionales sin utilizar complementos, se deben configurar las `Teselas XYZ`.
-En panel `Navegador`, haga clic con el botón derecho en `XYZ Tiles` → `Conexión nueva...`.
+En panel `Navegador`, haga clic con el botón derecho en `Teselas XYZ` → `Conexión nueva...`.
 
 `Nombre` = El nombre del nuevo mapa base.
 
@@ -64,7 +64,7 @@ __Funcionalidad del complemento QuickMapServices__
 ### Configuración de QuickMapServices
 Después de instalar el complemento (complementos en Wiki), necesita configurarlo para acceder a todos los mapas base.
 
-`Web` → `QuickMapServices` → `Settings` → Use las flechas horizontales para navegar a `More Services` → `Get Contributed Pack`
+`Web` → `QuickMapServices` → `Configuración` → Use las flechas horizontales para navegar a `More Services` → `Get Contributed Pack`
 
 ## Navegación en mapa base con el complemento OSM Place Search
 

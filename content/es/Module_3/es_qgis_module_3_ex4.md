@@ -194,7 +194,7 @@ align: center
 ---
 :::
 
-11. Actualmente el nuevo “Borno_affected_communities_point” está vacío. Para añadir entidades podemos utilizar la `Digitizing Toolbar`. Si no puede ver la barra de herramientas, utilice `Ver` → `Barras de herramientas` y compruebe la barra de herramientas `digitalización` ([video en Wiki](../Wiki/es_qgis_digitisation_wiki.md)). ![](../../../fig/Digitizing_Toolbar.png)
+11. Actualmente el nuevo “Borno_affected_communities_point” está vacío. Para añadir entidades podemos utilizar la `Digitalización`. Si no puede ver la barra de herramientas, utilice `Ver` → `Barras de herramientas` y compruebe la barra de herramientas `digitalización` ([video en Wiki](../Wiki/es_qgis_digitisation_wiki.md)). ![](../../../fig/Digitizing_Toolbar.png)
     * Seleccione la capa de puntos “Borno_affected_communities_point” en el panel de capas. Vaya a la barra de herramientas de digitalización y haga clic en ![](../../../fig/mActionToggleEditing.png). Ahora la capa está en el modo de edición.
     * Buscar una comunidad afectada según la tabla “Nigeria_flood_2022_affacted_population”. Una vez que haya encontrado uno, haga clic en ![](../../../fig/mActionCapturePoint.png). Haga clic izquierdo en la entidad que desea digitalizar.
     * Al hacer clic, aparecerá una ventana `Borno_affected_communities_point Feature Attribute`. Aquí puede añadir el nombre de la ubicación.
@@ -236,9 +236,9 @@ align: center
 
 15. Para visualizar “Borno_admin2_pop” (que muestra las LGA afectadas) y “Borno_admin2_pop_copy” (que muestra los datos de población) juntos, tenemos que cambiar la simbología de “Borno_admin2_pop”.
 En primer lugar, haga clic derecho en la capa “Borno_admin2_pop” en `Pandel de capas` → `Propriedades`. Se abrirá una nueva ventana con una sección de pestañas verticales a la izquierda. Vaya a la pestaña `Simbología`.
-Actualmente, utilizamos la clasificación `Categorizado`. Debemos mantenerlo. Sin embargo, solo queremos mostrar las LGA afectadas. Por lo tanto, desmarcamos la fila que corresponde a las LGA sin `Affected` = `Yes`.
+Actualmente, utilizamos la clasificación `Categorizado`. Debemos mantenerlo. Sin embargo, solo queremos mostrar las LGA afectadas. Por lo tanto, desmarcamos la fila que corresponde a las LGA sin `Affected` = `Sí`.
     * Haga clic derecho en la capa "Borno_admin2_pop" en `Panel de capas` → `Propriedades`. Se abrirá una nueva ventana con una sección de pestañas verticales a la izquierda. Vaya a la pestaña `Simbología`.
-    * A continuación, haga doble clic en la fila `Yes`. Aquí tenemos dos opciones. Podemos utilizar una cuadrícula o solo los bordes.
+    * A continuación, haga doble clic en la fila `Sí`. Aquí tenemos dos opciones. Podemos utilizar una cuadrícula o solo los bordes.
     * Para utilizar una cuadrícula, desplácese hacia abajo y seleccione la que más le convenga. A continuación, haga clic en `Aceptar`.
 
 :::{figure} ../../../fig/en_qgis_grid_flood_exercise.png
