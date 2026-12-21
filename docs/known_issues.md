@@ -127,6 +127,13 @@ automated checks. Worth checking by hand:
 - **Translated menus (not committed yet):** `scripts/localisation/update-translated-toc.py` and a
   new Download and Merge step that rebuilds `fr_toc.yml` / `es_toc.yml` from the English menu,
   with only translated pages, are in the working tree but not on `main` yet.
+- **QGIS labels in inline code stay English in Crowdin.** Download and Merge puts the translated
+  labels back from `localisation/terminology/ui_terms.csv` (Spanish only so far, 132 Spanish terms
+  still to check). See [localisation_ui_terms.md](localisation_ui_terms.md).
+- **Spanish terminology isn't settled** for feature (`objeto espacial` / `entidad`) and location
+  (`ubicación` / `localización`): the pages, the UI term list and the ClearGlobal TM differ.
+  Manual review planned for January 2027, see
+  [localisation_ui_terms.md](localisation_ui_terms.md#open-spanish-terminology-questions-review-in-january-2027).
 - **`crowdin-sync-and-merge.yml` isn't configured properly.** Use upload-sources and
   download-merge instead.
 
