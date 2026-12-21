@@ -1,0 +1,307 @@
+﻿en,es,fr,note
+`OK`,`Aceptar`,,
+`Layer`,`Capa`,,
+`Apply`,`Aplicar`,,
+`Symbology`,`Simbología`,,
+`Run`,`Ejecutar`,,
+`Project`,`Proyecto`,,published typo Projecto (5x)
+`Save`,`Guardar`,,
+`Properties`,`Propiedades`,,published typo Propriedades (29x)
+`Add Layer`,`Añadir capa`,,
+`Add`,`Añadir`,,
+`Value`,`Valor`,,
+`Classify`,`Clasificar`,,
+`Open`,`Abrir`,,
+`View`,`Ver`,,
+`Type`,`Tipo`,,published typo Typo
+`Input Layer`,`Capa de entrada`,,other forms are misaligned noise
+`Toolbars`,`Barras de herramientas`,,
+`Layer Panel`,`Panel de capas`,,published typo Pandel/Penel; lowercase variants normalised
+`Export`,`Exportar`,,
+`Add Vector Layer`,`Añadir capa vectorial`,,
+`Ok`,`Aceptar`,,
+`Field Calculator`,`Calculadora de campos`,,QGIS es UI; published Calculadora de campo / Calculador de campo
+`Graduated`,`Graduado`,,
+`Digitizing Toolbar`,`Digitalización`,,"QGIS es toolbar name is ""Digitalización"""
+`Panels`,`Paneles`,,
+`Categorized`,`Categorizado`,,
+`Create Layer`,`Crear capa`,,sentence case
+`Name`,`Nombre`,,
+`Input layer`,`Capa de entrada`,,
+`Save as`,`Guardar como`,,no ellipsis (English has none)
+`Vector`,`Vectorial`,,Vector menu
+`Open Attribute Table`,`Abrir tabla de atributos`,,
+`New GeoPackage Layer`,`Nueva capa GeoPackage`,,
+`New Field`,`Nuevo campo`,,
+`Processing`,`Procesos`,,QGIS es menu name
+`New`,`Nuevo`,,"Project > New is ""Nuevo"" in QGIS es; published often wrote Nuevo proyecto"
+`Database`,`Base de datos`,,
+`Processing Toolbox`,`Caja de herramientas de Procesos`,,published typo herramientos
+`Yes`,`Sí`,,published Si (no accent) / untranslated Yes
+`Settings`,`Configuración`,,
+`Manage and Install Plugins…`,`Administrar e instalar complementos…`,,published typo Administrat/Aministrar; ellipsis kept as in English
+`Install Plugin`,`Instalar complemento`,,
+`Plugins`,`Complementos`,,
+`Single Symbol`,`Símbolo único`,,sentence case; published Símbolo Único/ùnico
+`Geometry type`,`Tipo de geometría`,,published typo geométria
+`Fields List`,`Lista de campos`,,
+`Clip`,`Cortar`,,algorithm also shown as Cortar (Superposición vectorial)
+`Style`,`Estilo`,,
+`XYZ Tiles`,`Teselas XYZ`,,published typo Taselas
+`X field`,`Campo X`,,
+`Y field`,`Campo Y`,,
+`Symbol`,`Símbolo`,,
+`Color ramp`,`Rampa de color`,,published typo Rama de color
+`Select Feature(s)`,`Seleccionar objeto(s) espacial(es)`,,
+`Text (string)`,`Texto (cadena)`,,
+`Add to Fields List`,`Añadir a la lista de campos`,,
+`Toggle Editing`,`Conmutar edición`,,
+`Expression`,`Expresión`,,
+`Geometric predicate`,`Donde los objetos (predicado geométrico)`,,
+`New Print Layout`,`Nueva composición de impresión`,,
+`Labels`,`Etiquetas`,,
+`Load Style`,`Cargar estilo`,,
+`Add XYZ Layer…`,`Añadir capa XYZ…`,,published typos Añadair/SYZ; ellipsis as in English
+`Reproject Layer`,`Reproyectar capa`,,
+`By comparing to the features from`,`Comparando con los objetos de`,,
+`Text(string)`,`Texto (cadena)`,,
+`Item Properties`,`Propiedades del elemento`,,published typo Propriedades
+`Model`,`Modelo`,,
+`Import`,`Importar`,,published half untranslated
+`File name`,`Nombre de archivo`,,
+`Add Raster Layer`,`Añadir capa ráster`,,
+`Add delimited text layer`,`Añadir capa de texto delimitado`,,
+`Layer Rendering`,`Representación de capas`,,
+`Mode`,`Modo`,,
+`Edit`,`Editar`,,
+`Select by Location`,`Seleccionar por localización`,,QGIS es; published mixed localización/ubicación
+`Point`,`Punto`,,
+`Save Selected Features as`,`Guardar objetos seleccionados como`,,
+`Format`,`Formato`,,
+`Extract by Expression`,`Extraer por expresión`,,
+`Save to GeoPackage`,`Guardar en GeoPackage`,,
+`intersect`,`intersecan`,,geometric predicate
+`Add text`,`Añadir etiqueta`,,"layout text item is ""etiqueta"" in QGIS es"
+`Export as PDF`,`Exportar como PDF`,,
+`Simple Fill`,`Relleno simple`,,
+`Fill Colour`,`Color de relleno`,,
+`Transparent Fill`,`Relleno transparente`,,
+`Centroids`,`Centroides`,,
+`Intersection`,`Intersección`,,
+`Output field name`,`Nombre del campo de salida`,,
+`Graphical Modeler`,`Diseñador de modelos`,,
+`New Project`,`Nuevo proyecto`,,sentence case
+`Browser`,`Navegador`,,
+`Add XYZ layer...`,`Añadir capa XYZ...`,,
+`Raster`,`Ráster`,,
+`File Format`,`Formato de archivo`,,
+`Geometry definition`,`Definición de geometría`,,
+`Point Coordinates`,`Coordenadas del punto`,,published typo Coordenades
+`Project Properties`,`Propiedades del proyecto`,,published typo Propriedades
+`Warp (Reproject)`,`Combar (reproyectar)`,,
+`Polygon`,`Polígono`,,
+`Select`,`Seleccionar`,,
+`Save Layer Edits`,`Guardar cambios de la capa`,,
+`are within`,`están dentro`,,geometric predicate
+`Attribute Table`,`Tabla de atributos`,,
+`Add field`,`Añadir campo`,,
+`Overlay layer`,`Capa de superposición`,,
+`Show selected features`,`Mostrar objetos espaciales seleccionados`,,published typo Mostrat
+`Colour`,`Color`,,
+`Size`,`Tamaño`,,
+`Add Map`,`Añadir mapa`,,sentence case
+`Add legend`,`Añadir leyenda`,,sentence case
+`Lock styles for layers`,`Bloquear estilos para las capas`,,
+`Main Properties`,`Propiedades principales`,,published typo Propriedades
+`Layout`,`Diseño`,,print layout menu
+`Style manager`,`Administrador de estilos`,,
+`Join attributes by location`,`Unir atributos por localización`,,published Unir objetos por ubicación/localizaciòn
+`Create new field`,`Crear un campo nuevo`,,
+`Sum`,`Suma`,,
+`Select by location`,`Seleccionar por localización`,,aligned with QGIS es; published used ubicación here
+`Algorithms`,`Algoritmos`,,
+`Open…`,`Abrir…`,,ellipsis as in English
+`Save as…`,`Guardar como…`,,ellipsis as in English
+`QuickOSM`,`QuickOSM`,,"plugin name, not translated"
+`Advanced`,`Avanzado`,,
+`Run query`,`Ejecutar consulta`,,
+`Custom delimiters`,`Delimitadores personalizados`,,
+`Geometry CRS`,`SRC de la geometría`,,
+`Coordinate Reference System (CRS)`,`Sistema de referencia de coordenadas (SRC)`,,
+`Open Raster`,`Abrir ráster`,,
+`Mean error`,`Error medio`,,
+`Start Georeferencing`,`Comenzar georreferenciado`,,sentence case
+`Single symbol`,`Símbolo único`,,
+`Histogram`,`Histograma`,,
+`Load Values`,`Cargar valores`,,
+`All Color Ramps`,`Todas las rampas de color`,,
+`Fields and Values`,`Campos y valores`,,sentence case
+`Select Features`,`Seleccionar objetos espaciales`,,
+`Capture Polygon`,`Añadir polígono`,,QGIS es name for Capture Polygon
+`New Shapefile Layer`,`Nueva capa de archivo Shape`,,ellipsis removed (English has none)
+`Remove layer`,`Eliminar capa`,,
+`Select features from`,`Seleccionar objetos de`,,
+`Show all Features`,`Mostrar todos los objetos espaciales`,,
+`Equal Interval`,`Intervalo igual`,,
+`Style Manager`,`Administrador de estilos`,,
+`Import Items`,`Importar elementos`,,
+`Page Properties`,`Propiedades de la página`,,published typo Propriedades
+`Simple Marker`,`Marcador simple`,,
+`Add Scale bar`,`Añadir barra de escala`,,sentence case
+`Add North Arrow`,`Añadir flecha de norte`,,sentence case; published Añadir Flecha del Norte
+`Add picture`,`Añadir imagen`,,sentence case
+`Lock Layers`,`Bloquear capas`,,
+`Move item content`,`Mover contenido del elemento`,,
+`Item properties`,`Propiedades del elemento`,,published typo Propriedades
+`Export as Image`,`Exportar como imagen`,,
+`Fill Color`,`Color de relleno`,,
+`Symbol layer type`,`Tipo de capa de símbolo`,,
+`Import items`,`Importar elementos`,,
+`Singleband Gray`,`Gris monobanda`,,
+`Invert Colour Ramp`,`Invertir rampa de color`,,
+`Add image`,`Añadir imagen`,,
+`Resize Mode`,`Modo de redimensionado`,,
+`Columns`,`Columnas`,,
+`Controlled by Atlas`,`Controlado por atlas`,,
+`All Style Categories`,`Todas las categorías de estilo`,,published grammar error Todo las
+`Geometry Definition`,`Definición de geometría`,,one form is noise
+`Reproject layer`,`Reproyectar capa`,,
+`Create a new field`,`Crear un campo nuevo`,,
+`intersects`,`intersecan`,,geometric predicate
+`Join attributes by field value`,`Unir atributos por valor de campo`,,
+`Legend items`,`Elementos de la leyenda`,,capitalised
+`Raster Layer`,`Capa ráster`,,
+`Join attribute by location (summary)`,`Unir atributos por localización (resumen)`,,one form is noise
+`Overlay Layer`,`Capa de superposición`,,
+`Create points layer from table`,`Crear capa de puntos a partir de tabla`,,
+`Table field`,`Campo de la tabla`,,published typo Campo de table
+`Table field 2`,`Campo de la tabla 2`,,aligned with Campo de la tabla
+`Run Model`,`Ejecutar modelo`,,sentence case
+`Join Attributes by Field Value`,`Unir atributos por valor de campo`,,
+`Description`,`Descripción`,,
+`Filter…`,`Filtro…`,,
+`Assign Projection`,`Asignar proyección`,,
+`Color Ramp`,`Rampa de color`,,
+`Select by Expression`,`Seleccionar por expresión`,,
+`New Empty Project`,`Nuevo proyecto vacío`,,word order; published Proyecto nuevo vacío
+`Save As...`,`Guardar como...`,,
+`Recent Projects`,`Proyectos recientes`,,
+`Canvas Extent`,`Extensión del lienzo`,,published forms of Canvas/Layer Extent were swapped
+`Layer Extent`,`Extensión de capa`,,published forms of Canvas/Layer Extent were swapped
+`Zoom to Selection`,`Zoom a la selección`,,sentence case
+`Save Selected Features as...`,`Guardar objetos seleccionados como...`,,
+`Identify Features`,`Identificar objetos espaciales`,,
+`Add Vector Layer...`,`Añadir capa vectorial...`,,
+`Add vector layer`,`Añadir capa vectorial`,,
+`Add Delimited text Layer`,`Añadir capa de texto delimitado`,,
+`Tab`,`Tabulador`,,
+`Point coordinates`,`Coordenadas del punto`,,
+`Current CRS`,`SRC actual`,,
+`File Name`,`Nombre de archivo`,,
+`Geometry Type`,`Tipo de geometría`,,
+`New field`,`Nuevo campo`,,
+`Add to field list`,`Añadir a la lista de campos`,,
+`Select Feature by Polygon`,`Seleccionar objetos espaciales por polígono`,,
+`Select Feature by Freehand`,`Seleccionar objetos espaciales a mano alzada`,,published typo especiales
+`Select Feature by Radius`,`Seleccionar objetos espaciales por radio`,,
+`Select Feature(s) by Polygon`,`Seleccionar objetos espaciales por polígono`,,
+`Show Values`,`Mostrar valores`,,
+`Digitizing`,`Digitalización`,,
+`Advanced Digitizing`,`Digitalización avanzada`,,
+`File encoding`,`Codificación de archivo`,,
+`Date`,`Fecha`,,
+`Georeferencer`,`Georreferenciador`,,published typo Georrefernciador
+`Field and values`,`Campos y valores`,,
+`Extract by attribute`,`Extraer por atributo`,,
+`Selection attribute`,`Atributo de selección`,,published typo seleccíon
+`Operator`,`Operador`,,
+`Extracted (attribute)`,`Extraído (atributo)`,,default output layer name
+`Duplicate Layer`,`Duplicar capa`,,
+`simple fill`,`Relleno simple`,,
+`Fill style`,`Estilo de relleno`,,
+`Clipped`,`Cortado`,,default output layer name
+`Save to Geopackage`,`Guardar en GeoPackage`,,
+`Favourites`,`Favoritos`,,
+`All Symbols`,`Todos los símbolos`,,published grammar error Todo los
+`Classes`,`Clases`,,
+`Save Style…`,`Guardar estilo…`,,ellipsis added to match English
+`Attributes…`,`Atributos…`,,
+`Clear`,`Limpiar`,,
+`Rule-based Labeling`,`Etiquetado basado en reglas`,,
+`Filter`,`Filtro`,,
+`Add XYZ-Layer...`,`Añadir capa XYZ...`,,
+`Digitising Toolbar`,`Digitalización`,,
+`Single-Symbol`,`Símbolo único`,,
+`Singleband Pseudocolour`,`Pseudocolor monobanda`,,
+`Singleband Pseudocolor`,`Pseudocolor monobanda`,,word order fixed
+`Create New Color Ramp`,`Crear nueva rampa de color`,,
+`Add map`,`Añadir mapa`,,
+`Add Label`,`Añadir etiqueta`,,singular as in English
+`Scale`,`Escala`,,
+`Add scale bar`,`Añadir barra de escala`,,
+`Lock layers`,`Bloquear capas`,,
+`Save as template`,`Guardar como plantilla`,,
+`Generate an Atlas`,`Generar un atlas`,,
+`Coverage Layer`,`Capa de cobertura`,,published Capa cobertura
+`Page Name`,`Nombre de página`,,
+`Copy Style`,`Copiar estilo`,,singular
+`Paste Style`,`Pegar estilo`,,
+`Save Style`,`Guardar estilo`,,
+`Join Type`,`Tipo de unión`,,
+`Save file as`,`Guardar archivo como`,,
+`join type`,`Tipo de unión`,,
+`Decimal Number(real)`,`Número decimal (real)`,,
+`Joins`,`Uniones`,,
+`Toggle editing mode `,`Conmutar edición`,,
+`Delete field`,`Borrar campo`,,
+`Summaries to calculate`,`Resúmenes a calcular`,,
+`Distance`,`Distancia`,,
+`Merge vector layer`,`Unir capas vectoriales`,,
+`Symmetrical difference`,`Diferencia simétrica`,,
+`Symmetrical Difference`,`Diferencia simétrica`,,
+`X Field`,`Campo X`,,
+`Y Field`,`Campo Y`,,
+`Count points in polygon`,`Contar puntos en polígono`,,QGIS es algorithm name
+`Polygons`,`Polígonos`,,
+`File Fromat`,`Formato de archivo`,,English typo Fromat
+`Custom delimters`,`Delimitadores personalizados`,,English typo delimters
+`Semicolon`,`Punto y coma`,,
+`Input layer 2`,`Capa de entrada 2`,,
+`Graduate`,`Graduado`,,
+`Aggregate`,`Agregar`,,algorithm name
+`Group by Expression`,`Agrupar por expresión`,,
+`Add delimited text layer...`,`Añadir capa de texto delimitado...`,,
+`Aggregated`,`Agregado`,,default output layer name
+`Joined Layer`,`Capa unida`,,
+`Clip Raster by Mask Layer`,`Cortar ráster por capa de máscara`,,
+`Quantile`,`Conteo igual (cuantil)`,,QGIS es classification name
+`Dissolve`,`Disolver`,,
+`Discard records that could not be joined`,`Descartar registros que no se pudieron unir`,,
+`Save Selected Features As...`,`Guardar objetos seleccionados como...`,,
+`Fix geometries`,`Corregir geometrías`,,
+`Model Properties`,`Propiedades del modelo`,,published typo Propriedades
+`Export to spreadsheet`,`Exportar a hoja de cálculo`,,
+`Vector Layer`,`Capa vectorial`,,
+`Algorithm output`,`Salida del algoritmo`,,
+`Load Style…`,`Cargar estilo…`,,
+`Merge Vector Layers`,`Unir capas vectoriales`,,removed English gloss
+`Invert Selection`,`Invertir selección`,,
+`Show all features`,`Mostrar todos los objetos espaciales`,,
+`Save model as`,`Guardar modelo como`,,
+`Open Model`,`Abrir modelo`,,
+`Algorithm Output`,`Salida del algoritmo`,,
+`Run model`,`Ejecutar modelo`,,
+`Manage and install Plugins`,`Administrar e instalar complementos`,,
+`Fix Geometries`,`Corregir geometrías`,,
+`Options`,`Opciones`,,
+`CRS Handling`,`Manejo de SRC`,,
+`CRS for projects`,`SRC para proyectos`,,
+`Use CRS from first layer added`,`Usar SRC de la primera capa añadida`,,
+`CRS for layers`,`SRC para capas`,,
+`Prompt for CRS`,`Preguntar SRC`,,
+`Digitisation Toolbar`,`Digitalización`,,
+`Advanced Digitisation Toolbar`,`Digitalización avanzada`,,
+`Record and Fields Options`,`Opciones de registros y campos`,,
+`Manage and Install Plugins`,`Administrar e instalar complementos`,,
+`Rule-based Labelling`,`Etiquetado basado en reglas`,,published Etiquetas basado
+`Singleband pseudocolour`,`Pseudocolor monobanda`,,

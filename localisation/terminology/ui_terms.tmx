@@ -1,0 +1,1230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tmx version="1.4">
+<header creationtool="export_ui_terms.py" creationtoolversion="1" datatype="plaintext" segtype="phrase" adminlang="en" srclang="en" o-tmf="csv" creationdate="20261219T112213Z"/>
+<body>
+<tu>
+<tuv xml:lang="en"><seg>OK</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Aceptar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Capa</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Apply</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Aplicar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Symbology</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Simbología</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Run</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Ejecutar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Project</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Proyecto</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Properties</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Propiedades</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir capa</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Value</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Valor</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Classify</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Clasificar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Open</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Abrir</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>View</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Ver</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Type</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Tipo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Input Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Capa de entrada</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Toolbars</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Barras de herramientas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Layer Panel</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Panel de capas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Export</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Exportar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add Vector Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir capa vectorial</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Ok</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Aceptar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Field Calculator</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Calculadora de campos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Graduated</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Graduado</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Digitizing Toolbar</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Digitalización</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Panels</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Paneles</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Categorized</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Categorizado</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Create Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Crear capa</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Name</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nombre</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Input layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Capa de entrada</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save as</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar como</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Vector</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Vectorial</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Open Attribute Table</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Abrir tabla de atributos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>New GeoPackage Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nueva capa GeoPackage</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>New Field</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nuevo campo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Processing</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Procesos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>New</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nuevo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Database</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Base de datos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Processing Toolbox</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Caja de herramientas de Procesos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Yes</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Sí</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Settings</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Configuración</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Manage and Install Plugins…</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Administrar e instalar complementos…</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Install Plugin</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Instalar complemento</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Plugins</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Complementos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Single Symbol</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Símbolo único</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Geometry type</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Tipo de geometría</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Fields List</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Lista de campos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Clip</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Cortar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Style</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Estilo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>XYZ Tiles</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Teselas XYZ</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>X field</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Campo X</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Y field</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Campo Y</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Symbol</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Símbolo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Color ramp</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Rampa de color</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Select Feature(s)</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Seleccionar objeto(s) espacial(es)</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Text (string)</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Texto (cadena)</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add to Fields List</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir a la lista de campos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Toggle Editing</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Conmutar edición</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Expression</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Expresión</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Geometric predicate</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Donde los objetos (predicado geométrico)</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>New Print Layout</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nueva composición de impresión</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Labels</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Etiquetas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Load Style</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Cargar estilo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add XYZ Layer…</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir capa XYZ…</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Reproject Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Reproyectar capa</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>By comparing to the features from</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Comparando con los objetos de</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Text(string)</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Texto (cadena)</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Item Properties</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Propiedades del elemento</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Model</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Modelo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Import</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Importar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>File name</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nombre de archivo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add Raster Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir capa ráster</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add delimited text layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir capa de texto delimitado</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Layer Rendering</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Representación de capas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Mode</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Modo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Edit</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Editar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Select by Location</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Seleccionar por localización</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Point</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Punto</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save Selected Features as</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar objetos seleccionados como</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Format</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Formato</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Extract by Expression</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Extraer por expresión</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save to GeoPackage</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar en GeoPackage</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>intersect</seg></tuv>
+<tuv xml:lang="es-ES"><seg>intersecan</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add text</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir etiqueta</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Export as PDF</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Exportar como PDF</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Simple Fill</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Relleno simple</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Fill Colour</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Color de relleno</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Transparent Fill</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Relleno transparente</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Centroids</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Centroides</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Intersection</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Intersección</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Output field name</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nombre del campo de salida</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Graphical Modeler</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Diseñador de modelos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>New Project</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nuevo proyecto</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Browser</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Navegador</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add XYZ layer...</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir capa XYZ...</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Raster</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Ráster</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>File Format</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Formato de archivo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Geometry definition</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Definición de geometría</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Point Coordinates</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Coordenadas del punto</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Project Properties</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Propiedades del proyecto</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Warp (Reproject)</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Combar (reproyectar)</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Polygon</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Polígono</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Select</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Seleccionar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save Layer Edits</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar cambios de la capa</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>are within</seg></tuv>
+<tuv xml:lang="es-ES"><seg>están dentro</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Attribute Table</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Tabla de atributos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add field</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir campo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Overlay layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Capa de superposición</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Show selected features</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Mostrar objetos espaciales seleccionados</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Colour</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Color</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Size</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Tamaño</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add Map</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir mapa</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add legend</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir leyenda</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Lock styles for layers</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Bloquear estilos para las capas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Main Properties</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Propiedades principales</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Layout</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Diseño</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Style manager</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Administrador de estilos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Join attributes by location</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Unir atributos por localización</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Create new field</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Crear un campo nuevo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Sum</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Suma</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Select by location</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Seleccionar por localización</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Algorithms</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Algoritmos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Open…</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Abrir…</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save as…</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar como…</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>QuickOSM</seg></tuv>
+<tuv xml:lang="es-ES"><seg>QuickOSM</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Advanced</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Avanzado</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Run query</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Ejecutar consulta</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Custom delimiters</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Delimitadores personalizados</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Geometry CRS</seg></tuv>
+<tuv xml:lang="es-ES"><seg>SRC de la geometría</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Coordinate Reference System (CRS)</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Sistema de referencia de coordenadas (SRC)</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Open Raster</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Abrir ráster</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Mean error</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Error medio</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Start Georeferencing</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Comenzar georreferenciado</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Single symbol</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Símbolo único</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Histogram</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Histograma</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Load Values</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Cargar valores</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>All Color Ramps</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Todas las rampas de color</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Fields and Values</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Campos y valores</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Select Features</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Seleccionar objetos espaciales</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Capture Polygon</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir polígono</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>New Shapefile Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nueva capa de archivo Shape</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Remove layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Eliminar capa</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Select features from</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Seleccionar objetos de</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Show all Features</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Mostrar todos los objetos espaciales</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Equal Interval</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Intervalo igual</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Style Manager</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Administrador de estilos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Import Items</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Importar elementos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Page Properties</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Propiedades de la página</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Simple Marker</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Marcador simple</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add Scale bar</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir barra de escala</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add North Arrow</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir flecha de norte</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add picture</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir imagen</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Lock Layers</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Bloquear capas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Move item content</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Mover contenido del elemento</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Item properties</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Propiedades del elemento</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Export as Image</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Exportar como imagen</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Fill Color</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Color de relleno</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Symbol layer type</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Tipo de capa de símbolo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Import items</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Importar elementos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Singleband Gray</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Gris monobanda</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Invert Colour Ramp</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Invertir rampa de color</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add image</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir imagen</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Resize Mode</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Modo de redimensionado</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Columns</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Columnas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Controlled by Atlas</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Controlado por atlas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>All Style Categories</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Todas las categorías de estilo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Geometry Definition</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Definición de geometría</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Reproject layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Reproyectar capa</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Create a new field</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Crear un campo nuevo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>intersects</seg></tuv>
+<tuv xml:lang="es-ES"><seg>intersecan</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Join attributes by field value</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Unir atributos por valor de campo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Legend items</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Elementos de la leyenda</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Raster Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Capa ráster</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Join attribute by location (summary)</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Unir atributos por localización (resumen)</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Overlay Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Capa de superposición</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Create points layer from table</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Crear capa de puntos a partir de tabla</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Table field</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Campo de la tabla</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Table field 2</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Campo de la tabla 2</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Run Model</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Ejecutar modelo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Join Attributes by Field Value</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Unir atributos por valor de campo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Description</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Descripción</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Filter…</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Filtro…</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Assign Projection</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Asignar proyección</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Color Ramp</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Rampa de color</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Select by Expression</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Seleccionar por expresión</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>New Empty Project</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nuevo proyecto vacío</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save As...</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar como...</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Recent Projects</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Proyectos recientes</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Canvas Extent</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Extensión del lienzo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Layer Extent</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Extensión de capa</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Zoom to Selection</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Zoom a la selección</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save Selected Features as...</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar objetos seleccionados como...</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Identify Features</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Identificar objetos espaciales</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add Vector Layer...</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir capa vectorial...</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add vector layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir capa vectorial</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add Delimited text Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir capa de texto delimitado</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Tab</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Tabulador</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Point coordinates</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Coordenadas del punto</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Current CRS</seg></tuv>
+<tuv xml:lang="es-ES"><seg>SRC actual</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>File Name</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nombre de archivo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Geometry Type</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Tipo de geometría</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>New field</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nuevo campo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add to field list</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir a la lista de campos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Select Feature by Polygon</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Seleccionar objetos espaciales por polígono</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Select Feature by Freehand</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Seleccionar objetos espaciales a mano alzada</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Select Feature by Radius</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Seleccionar objetos espaciales por radio</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Select Feature(s) by Polygon</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Seleccionar objetos espaciales por polígono</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Show Values</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Mostrar valores</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Digitizing</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Digitalización</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Advanced Digitizing</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Digitalización avanzada</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>File encoding</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Codificación de archivo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Date</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Fecha</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Georeferencer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Georreferenciador</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Field and values</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Campos y valores</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Extract by attribute</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Extraer por atributo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Selection attribute</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Atributo de selección</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Operator</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Operador</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Extracted (attribute)</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Extraído (atributo)</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Duplicate Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Duplicar capa</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>simple fill</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Relleno simple</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Fill style</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Estilo de relleno</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Clipped</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Cortado</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save to Geopackage</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar en GeoPackage</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Favourites</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Favoritos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>All Symbols</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Todos los símbolos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Classes</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Clases</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save Style…</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar estilo…</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Attributes…</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Atributos…</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Clear</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Limpiar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Rule-based Labeling</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Etiquetado basado en reglas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Filter</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Filtro</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add XYZ-Layer...</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir capa XYZ...</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Digitising Toolbar</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Digitalización</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Single-Symbol</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Símbolo único</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Singleband Pseudocolour</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Pseudocolor monobanda</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Singleband Pseudocolor</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Pseudocolor monobanda</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Create New Color Ramp</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Crear nueva rampa de color</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add map</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir mapa</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add Label</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir etiqueta</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Scale</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Escala</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add scale bar</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir barra de escala</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Lock layers</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Bloquear capas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save as template</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar como plantilla</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Generate an Atlas</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Generar un atlas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Coverage Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Capa de cobertura</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Page Name</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Nombre de página</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Copy Style</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Copiar estilo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Paste Style</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Pegar estilo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save Style</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar estilo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Join Type</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Tipo de unión</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save file as</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar archivo como</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>join type</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Tipo de unión</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Decimal Number(real)</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Número decimal (real)</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Joins</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Uniones</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Toggle editing mode</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Conmutar edición</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Delete field</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Borrar campo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Summaries to calculate</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Resúmenes a calcular</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Distance</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Distancia</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Merge vector layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Unir capas vectoriales</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Symmetrical difference</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Diferencia simétrica</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Symmetrical Difference</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Diferencia simétrica</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>X Field</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Campo X</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Y Field</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Campo Y</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Count points in polygon</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Contar puntos en polígono</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Polygons</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Polígonos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>File Fromat</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Formato de archivo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Custom delimters</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Delimitadores personalizados</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Semicolon</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Punto y coma</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Input layer 2</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Capa de entrada 2</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Graduate</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Graduado</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Aggregate</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Agregar</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Group by Expression</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Agrupar por expresión</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Add delimited text layer...</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Añadir capa de texto delimitado...</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Aggregated</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Agregado</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Joined Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Capa unida</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Clip Raster by Mask Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Cortar ráster por capa de máscara</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Quantile</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Conteo igual (cuantil)</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Dissolve</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Disolver</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Discard records that could not be joined</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Descartar registros que no se pudieron unir</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save Selected Features As...</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar objetos seleccionados como...</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Fix geometries</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Corregir geometrías</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Model Properties</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Propiedades del modelo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Export to spreadsheet</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Exportar a hoja de cálculo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Vector Layer</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Capa vectorial</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Algorithm output</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Salida del algoritmo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Load Style…</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Cargar estilo…</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Merge Vector Layers</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Unir capas vectoriales</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Invert Selection</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Invertir selección</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Show all features</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Mostrar todos los objetos espaciales</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Save model as</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Guardar modelo como</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Open Model</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Abrir modelo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Algorithm Output</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Salida del algoritmo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Run model</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Ejecutar modelo</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Manage and install Plugins</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Administrar e instalar complementos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Fix Geometries</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Corregir geometrías</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Options</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Opciones</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>CRS Handling</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Manejo de SRC</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>CRS for projects</seg></tuv>
+<tuv xml:lang="es-ES"><seg>SRC para proyectos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Use CRS from first layer added</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Usar SRC de la primera capa añadida</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>CRS for layers</seg></tuv>
+<tuv xml:lang="es-ES"><seg>SRC para capas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Prompt for CRS</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Preguntar SRC</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Digitisation Toolbar</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Digitalización</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Advanced Digitisation Toolbar</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Digitalización avanzada</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Record and Fields Options</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Opciones de registros y campos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Manage and Install Plugins</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Administrar e instalar complementos</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Rule-based Labelling</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Etiquetado basado en reglas</seg></tuv>
+</tu>
+<tu>
+<tuv xml:lang="en"><seg>Singleband pseudocolour</seg></tuv>
+<tuv xml:lang="es-ES"><seg>Pseudocolor monobanda</seg></tuv>
+</tu>
+</body>
+</tmx>

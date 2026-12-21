@@ -1,0 +1,1229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<martif type="TBX" xml:lang="en"><martifHeader><fileDesc><sourceDesc><p>QGIS UI labels used in the IFRC GIS training platform</p></sourceDesc></fileDesc></martifHeader>
+<text><body>
+<termEntry id="ui1">
+<langSet xml:lang="en"><tig><term>OK</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Aceptar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui2">
+<langSet xml:lang="en"><tig><term>Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Capa</term></tig></langSet>
+</termEntry>
+<termEntry id="ui3">
+<langSet xml:lang="en"><tig><term>Apply</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Aplicar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui4">
+<langSet xml:lang="en"><tig><term>Symbology</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Simbología</term></tig></langSet>
+</termEntry>
+<termEntry id="ui5">
+<langSet xml:lang="en"><tig><term>Run</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Ejecutar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui6">
+<langSet xml:lang="en"><tig><term>Project</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Proyecto</term></tig></langSet>
+</termEntry>
+<termEntry id="ui7">
+<langSet xml:lang="en"><tig><term>Save</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui8">
+<langSet xml:lang="en"><tig><term>Properties</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Propiedades</term></tig></langSet>
+</termEntry>
+<termEntry id="ui9">
+<langSet xml:lang="en"><tig><term>Add Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir capa</term></tig></langSet>
+</termEntry>
+<termEntry id="ui10">
+<langSet xml:lang="en"><tig><term>Add</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir</term></tig></langSet>
+</termEntry>
+<termEntry id="ui11">
+<langSet xml:lang="en"><tig><term>Value</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Valor</term></tig></langSet>
+</termEntry>
+<termEntry id="ui12">
+<langSet xml:lang="en"><tig><term>Classify</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Clasificar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui13">
+<langSet xml:lang="en"><tig><term>Open</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Abrir</term></tig></langSet>
+</termEntry>
+<termEntry id="ui14">
+<langSet xml:lang="en"><tig><term>View</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Ver</term></tig></langSet>
+</termEntry>
+<termEntry id="ui15">
+<langSet xml:lang="en"><tig><term>Type</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Tipo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui16">
+<langSet xml:lang="en"><tig><term>Input Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Capa de entrada</term></tig></langSet>
+</termEntry>
+<termEntry id="ui17">
+<langSet xml:lang="en"><tig><term>Toolbars</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Barras de herramientas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui18">
+<langSet xml:lang="en"><tig><term>Layer Panel</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Panel de capas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui19">
+<langSet xml:lang="en"><tig><term>Export</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Exportar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui20">
+<langSet xml:lang="en"><tig><term>Add Vector Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir capa vectorial</term></tig></langSet>
+</termEntry>
+<termEntry id="ui21">
+<langSet xml:lang="en"><tig><term>Ok</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Aceptar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui22">
+<langSet xml:lang="en"><tig><term>Field Calculator</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Calculadora de campos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui23">
+<langSet xml:lang="en"><tig><term>Graduated</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Graduado</term></tig></langSet>
+</termEntry>
+<termEntry id="ui24">
+<langSet xml:lang="en"><tig><term>Digitizing Toolbar</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Digitalización</term></tig></langSet>
+</termEntry>
+<termEntry id="ui25">
+<langSet xml:lang="en"><tig><term>Panels</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Paneles</term></tig></langSet>
+</termEntry>
+<termEntry id="ui26">
+<langSet xml:lang="en"><tig><term>Categorized</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Categorizado</term></tig></langSet>
+</termEntry>
+<termEntry id="ui27">
+<langSet xml:lang="en"><tig><term>Create Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Crear capa</term></tig></langSet>
+</termEntry>
+<termEntry id="ui28">
+<langSet xml:lang="en"><tig><term>Name</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nombre</term></tig></langSet>
+</termEntry>
+<termEntry id="ui29">
+<langSet xml:lang="en"><tig><term>Input layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Capa de entrada</term></tig></langSet>
+</termEntry>
+<termEntry id="ui30">
+<langSet xml:lang="en"><tig><term>Save as</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar como</term></tig></langSet>
+</termEntry>
+<termEntry id="ui31">
+<langSet xml:lang="en"><tig><term>Vector</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Vectorial</term></tig></langSet>
+</termEntry>
+<termEntry id="ui32">
+<langSet xml:lang="en"><tig><term>Open Attribute Table</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Abrir tabla de atributos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui33">
+<langSet xml:lang="en"><tig><term>New GeoPackage Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nueva capa GeoPackage</term></tig></langSet>
+</termEntry>
+<termEntry id="ui34">
+<langSet xml:lang="en"><tig><term>New Field</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nuevo campo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui35">
+<langSet xml:lang="en"><tig><term>Processing</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Procesos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui36">
+<langSet xml:lang="en"><tig><term>New</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nuevo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui37">
+<langSet xml:lang="en"><tig><term>Database</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Base de datos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui38">
+<langSet xml:lang="en"><tig><term>Processing Toolbox</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Caja de herramientas de Procesos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui39">
+<langSet xml:lang="en"><tig><term>Yes</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Sí</term></tig></langSet>
+</termEntry>
+<termEntry id="ui40">
+<langSet xml:lang="en"><tig><term>Settings</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Configuración</term></tig></langSet>
+</termEntry>
+<termEntry id="ui41">
+<langSet xml:lang="en"><tig><term>Manage and Install Plugins…</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Administrar e instalar complementos…</term></tig></langSet>
+</termEntry>
+<termEntry id="ui42">
+<langSet xml:lang="en"><tig><term>Install Plugin</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Instalar complemento</term></tig></langSet>
+</termEntry>
+<termEntry id="ui43">
+<langSet xml:lang="en"><tig><term>Plugins</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Complementos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui44">
+<langSet xml:lang="en"><tig><term>Single Symbol</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Símbolo único</term></tig></langSet>
+</termEntry>
+<termEntry id="ui45">
+<langSet xml:lang="en"><tig><term>Geometry type</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Tipo de geometría</term></tig></langSet>
+</termEntry>
+<termEntry id="ui46">
+<langSet xml:lang="en"><tig><term>Fields List</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Lista de campos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui47">
+<langSet xml:lang="en"><tig><term>Clip</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Cortar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui48">
+<langSet xml:lang="en"><tig><term>Style</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Estilo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui49">
+<langSet xml:lang="en"><tig><term>XYZ Tiles</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Teselas XYZ</term></tig></langSet>
+</termEntry>
+<termEntry id="ui50">
+<langSet xml:lang="en"><tig><term>X field</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Campo X</term></tig></langSet>
+</termEntry>
+<termEntry id="ui51">
+<langSet xml:lang="en"><tig><term>Y field</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Campo Y</term></tig></langSet>
+</termEntry>
+<termEntry id="ui52">
+<langSet xml:lang="en"><tig><term>Symbol</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Símbolo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui53">
+<langSet xml:lang="en"><tig><term>Color ramp</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Rampa de color</term></tig></langSet>
+</termEntry>
+<termEntry id="ui54">
+<langSet xml:lang="en"><tig><term>Select Feature(s)</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Seleccionar objeto(s) espacial(es)</term></tig></langSet>
+</termEntry>
+<termEntry id="ui55">
+<langSet xml:lang="en"><tig><term>Text (string)</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Texto (cadena)</term></tig></langSet>
+</termEntry>
+<termEntry id="ui56">
+<langSet xml:lang="en"><tig><term>Add to Fields List</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir a la lista de campos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui57">
+<langSet xml:lang="en"><tig><term>Toggle Editing</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Conmutar edición</term></tig></langSet>
+</termEntry>
+<termEntry id="ui58">
+<langSet xml:lang="en"><tig><term>Expression</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Expresión</term></tig></langSet>
+</termEntry>
+<termEntry id="ui59">
+<langSet xml:lang="en"><tig><term>Geometric predicate</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Donde los objetos (predicado geométrico)</term></tig></langSet>
+</termEntry>
+<termEntry id="ui60">
+<langSet xml:lang="en"><tig><term>New Print Layout</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nueva composición de impresión</term></tig></langSet>
+</termEntry>
+<termEntry id="ui61">
+<langSet xml:lang="en"><tig><term>Labels</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Etiquetas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui62">
+<langSet xml:lang="en"><tig><term>Load Style</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Cargar estilo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui63">
+<langSet xml:lang="en"><tig><term>Add XYZ Layer…</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir capa XYZ…</term></tig></langSet>
+</termEntry>
+<termEntry id="ui64">
+<langSet xml:lang="en"><tig><term>Reproject Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Reproyectar capa</term></tig></langSet>
+</termEntry>
+<termEntry id="ui65">
+<langSet xml:lang="en"><tig><term>By comparing to the features from</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Comparando con los objetos de</term></tig></langSet>
+</termEntry>
+<termEntry id="ui66">
+<langSet xml:lang="en"><tig><term>Text(string)</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Texto (cadena)</term></tig></langSet>
+</termEntry>
+<termEntry id="ui67">
+<langSet xml:lang="en"><tig><term>Item Properties</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Propiedades del elemento</term></tig></langSet>
+</termEntry>
+<termEntry id="ui68">
+<langSet xml:lang="en"><tig><term>Model</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Modelo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui69">
+<langSet xml:lang="en"><tig><term>Import</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Importar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui70">
+<langSet xml:lang="en"><tig><term>File name</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nombre de archivo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui71">
+<langSet xml:lang="en"><tig><term>Add Raster Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir capa ráster</term></tig></langSet>
+</termEntry>
+<termEntry id="ui72">
+<langSet xml:lang="en"><tig><term>Add delimited text layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir capa de texto delimitado</term></tig></langSet>
+</termEntry>
+<termEntry id="ui73">
+<langSet xml:lang="en"><tig><term>Layer Rendering</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Representación de capas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui74">
+<langSet xml:lang="en"><tig><term>Mode</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Modo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui75">
+<langSet xml:lang="en"><tig><term>Edit</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Editar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui76">
+<langSet xml:lang="en"><tig><term>Select by Location</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Seleccionar por localización</term></tig></langSet>
+</termEntry>
+<termEntry id="ui77">
+<langSet xml:lang="en"><tig><term>Point</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Punto</term></tig></langSet>
+</termEntry>
+<termEntry id="ui78">
+<langSet xml:lang="en"><tig><term>Save Selected Features as</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar objetos seleccionados como</term></tig></langSet>
+</termEntry>
+<termEntry id="ui79">
+<langSet xml:lang="en"><tig><term>Format</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Formato</term></tig></langSet>
+</termEntry>
+<termEntry id="ui80">
+<langSet xml:lang="en"><tig><term>Extract by Expression</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Extraer por expresión</term></tig></langSet>
+</termEntry>
+<termEntry id="ui81">
+<langSet xml:lang="en"><tig><term>Save to GeoPackage</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar en GeoPackage</term></tig></langSet>
+</termEntry>
+<termEntry id="ui82">
+<langSet xml:lang="en"><tig><term>intersect</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>intersecan</term></tig></langSet>
+</termEntry>
+<termEntry id="ui83">
+<langSet xml:lang="en"><tig><term>Add text</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir etiqueta</term></tig></langSet>
+</termEntry>
+<termEntry id="ui84">
+<langSet xml:lang="en"><tig><term>Export as PDF</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Exportar como PDF</term></tig></langSet>
+</termEntry>
+<termEntry id="ui85">
+<langSet xml:lang="en"><tig><term>Simple Fill</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Relleno simple</term></tig></langSet>
+</termEntry>
+<termEntry id="ui86">
+<langSet xml:lang="en"><tig><term>Fill Colour</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Color de relleno</term></tig></langSet>
+</termEntry>
+<termEntry id="ui87">
+<langSet xml:lang="en"><tig><term>Transparent Fill</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Relleno transparente</term></tig></langSet>
+</termEntry>
+<termEntry id="ui88">
+<langSet xml:lang="en"><tig><term>Centroids</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Centroides</term></tig></langSet>
+</termEntry>
+<termEntry id="ui89">
+<langSet xml:lang="en"><tig><term>Intersection</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Intersección</term></tig></langSet>
+</termEntry>
+<termEntry id="ui90">
+<langSet xml:lang="en"><tig><term>Output field name</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nombre del campo de salida</term></tig></langSet>
+</termEntry>
+<termEntry id="ui91">
+<langSet xml:lang="en"><tig><term>Graphical Modeler</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Diseñador de modelos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui92">
+<langSet xml:lang="en"><tig><term>New Project</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nuevo proyecto</term></tig></langSet>
+</termEntry>
+<termEntry id="ui93">
+<langSet xml:lang="en"><tig><term>Browser</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Navegador</term></tig></langSet>
+</termEntry>
+<termEntry id="ui94">
+<langSet xml:lang="en"><tig><term>Add XYZ layer...</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir capa XYZ...</term></tig></langSet>
+</termEntry>
+<termEntry id="ui95">
+<langSet xml:lang="en"><tig><term>Raster</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Ráster</term></tig></langSet>
+</termEntry>
+<termEntry id="ui96">
+<langSet xml:lang="en"><tig><term>File Format</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Formato de archivo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui97">
+<langSet xml:lang="en"><tig><term>Geometry definition</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Definición de geometría</term></tig></langSet>
+</termEntry>
+<termEntry id="ui98">
+<langSet xml:lang="en"><tig><term>Point Coordinates</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Coordenadas del punto</term></tig></langSet>
+</termEntry>
+<termEntry id="ui99">
+<langSet xml:lang="en"><tig><term>Project Properties</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Propiedades del proyecto</term></tig></langSet>
+</termEntry>
+<termEntry id="ui100">
+<langSet xml:lang="en"><tig><term>Warp (Reproject)</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Combar (reproyectar)</term></tig></langSet>
+</termEntry>
+<termEntry id="ui101">
+<langSet xml:lang="en"><tig><term>Polygon</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Polígono</term></tig></langSet>
+</termEntry>
+<termEntry id="ui102">
+<langSet xml:lang="en"><tig><term>Select</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Seleccionar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui103">
+<langSet xml:lang="en"><tig><term>Save Layer Edits</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar cambios de la capa</term></tig></langSet>
+</termEntry>
+<termEntry id="ui104">
+<langSet xml:lang="en"><tig><term>are within</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>están dentro</term></tig></langSet>
+</termEntry>
+<termEntry id="ui105">
+<langSet xml:lang="en"><tig><term>Attribute Table</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Tabla de atributos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui106">
+<langSet xml:lang="en"><tig><term>Add field</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir campo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui107">
+<langSet xml:lang="en"><tig><term>Overlay layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Capa de superposición</term></tig></langSet>
+</termEntry>
+<termEntry id="ui108">
+<langSet xml:lang="en"><tig><term>Show selected features</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Mostrar objetos espaciales seleccionados</term></tig></langSet>
+</termEntry>
+<termEntry id="ui109">
+<langSet xml:lang="en"><tig><term>Colour</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Color</term></tig></langSet>
+</termEntry>
+<termEntry id="ui110">
+<langSet xml:lang="en"><tig><term>Size</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Tamaño</term></tig></langSet>
+</termEntry>
+<termEntry id="ui111">
+<langSet xml:lang="en"><tig><term>Add Map</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir mapa</term></tig></langSet>
+</termEntry>
+<termEntry id="ui112">
+<langSet xml:lang="en"><tig><term>Add legend</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir leyenda</term></tig></langSet>
+</termEntry>
+<termEntry id="ui113">
+<langSet xml:lang="en"><tig><term>Lock styles for layers</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Bloquear estilos para las capas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui114">
+<langSet xml:lang="en"><tig><term>Main Properties</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Propiedades principales</term></tig></langSet>
+</termEntry>
+<termEntry id="ui115">
+<langSet xml:lang="en"><tig><term>Layout</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Diseño</term></tig></langSet>
+</termEntry>
+<termEntry id="ui116">
+<langSet xml:lang="en"><tig><term>Style manager</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Administrador de estilos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui117">
+<langSet xml:lang="en"><tig><term>Join attributes by location</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Unir atributos por localización</term></tig></langSet>
+</termEntry>
+<termEntry id="ui118">
+<langSet xml:lang="en"><tig><term>Create new field</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Crear un campo nuevo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui119">
+<langSet xml:lang="en"><tig><term>Sum</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Suma</term></tig></langSet>
+</termEntry>
+<termEntry id="ui120">
+<langSet xml:lang="en"><tig><term>Select by location</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Seleccionar por localización</term></tig></langSet>
+</termEntry>
+<termEntry id="ui121">
+<langSet xml:lang="en"><tig><term>Algorithms</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Algoritmos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui122">
+<langSet xml:lang="en"><tig><term>Open…</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Abrir…</term></tig></langSet>
+</termEntry>
+<termEntry id="ui123">
+<langSet xml:lang="en"><tig><term>Save as…</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar como…</term></tig></langSet>
+</termEntry>
+<termEntry id="ui124">
+<langSet xml:lang="en"><tig><term>QuickOSM</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>QuickOSM</term></tig></langSet>
+</termEntry>
+<termEntry id="ui125">
+<langSet xml:lang="en"><tig><term>Advanced</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Avanzado</term></tig></langSet>
+</termEntry>
+<termEntry id="ui126">
+<langSet xml:lang="en"><tig><term>Run query</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Ejecutar consulta</term></tig></langSet>
+</termEntry>
+<termEntry id="ui127">
+<langSet xml:lang="en"><tig><term>Custom delimiters</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Delimitadores personalizados</term></tig></langSet>
+</termEntry>
+<termEntry id="ui128">
+<langSet xml:lang="en"><tig><term>Geometry CRS</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>SRC de la geometría</term></tig></langSet>
+</termEntry>
+<termEntry id="ui129">
+<langSet xml:lang="en"><tig><term>Coordinate Reference System (CRS)</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Sistema de referencia de coordenadas (SRC)</term></tig></langSet>
+</termEntry>
+<termEntry id="ui130">
+<langSet xml:lang="en"><tig><term>Open Raster</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Abrir ráster</term></tig></langSet>
+</termEntry>
+<termEntry id="ui131">
+<langSet xml:lang="en"><tig><term>Mean error</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Error medio</term></tig></langSet>
+</termEntry>
+<termEntry id="ui132">
+<langSet xml:lang="en"><tig><term>Start Georeferencing</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Comenzar georreferenciado</term></tig></langSet>
+</termEntry>
+<termEntry id="ui133">
+<langSet xml:lang="en"><tig><term>Single symbol</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Símbolo único</term></tig></langSet>
+</termEntry>
+<termEntry id="ui134">
+<langSet xml:lang="en"><tig><term>Histogram</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Histograma</term></tig></langSet>
+</termEntry>
+<termEntry id="ui135">
+<langSet xml:lang="en"><tig><term>Load Values</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Cargar valores</term></tig></langSet>
+</termEntry>
+<termEntry id="ui136">
+<langSet xml:lang="en"><tig><term>All Color Ramps</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Todas las rampas de color</term></tig></langSet>
+</termEntry>
+<termEntry id="ui137">
+<langSet xml:lang="en"><tig><term>Fields and Values</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Campos y valores</term></tig></langSet>
+</termEntry>
+<termEntry id="ui138">
+<langSet xml:lang="en"><tig><term>Select Features</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Seleccionar objetos espaciales</term></tig></langSet>
+</termEntry>
+<termEntry id="ui139">
+<langSet xml:lang="en"><tig><term>Capture Polygon</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir polígono</term></tig></langSet>
+</termEntry>
+<termEntry id="ui140">
+<langSet xml:lang="en"><tig><term>New Shapefile Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nueva capa de archivo Shape</term></tig></langSet>
+</termEntry>
+<termEntry id="ui141">
+<langSet xml:lang="en"><tig><term>Remove layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Eliminar capa</term></tig></langSet>
+</termEntry>
+<termEntry id="ui142">
+<langSet xml:lang="en"><tig><term>Select features from</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Seleccionar objetos de</term></tig></langSet>
+</termEntry>
+<termEntry id="ui143">
+<langSet xml:lang="en"><tig><term>Show all Features</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Mostrar todos los objetos espaciales</term></tig></langSet>
+</termEntry>
+<termEntry id="ui144">
+<langSet xml:lang="en"><tig><term>Equal Interval</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Intervalo igual</term></tig></langSet>
+</termEntry>
+<termEntry id="ui145">
+<langSet xml:lang="en"><tig><term>Style Manager</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Administrador de estilos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui146">
+<langSet xml:lang="en"><tig><term>Import Items</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Importar elementos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui147">
+<langSet xml:lang="en"><tig><term>Page Properties</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Propiedades de la página</term></tig></langSet>
+</termEntry>
+<termEntry id="ui148">
+<langSet xml:lang="en"><tig><term>Simple Marker</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Marcador simple</term></tig></langSet>
+</termEntry>
+<termEntry id="ui149">
+<langSet xml:lang="en"><tig><term>Add Scale bar</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir barra de escala</term></tig></langSet>
+</termEntry>
+<termEntry id="ui150">
+<langSet xml:lang="en"><tig><term>Add North Arrow</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir flecha de norte</term></tig></langSet>
+</termEntry>
+<termEntry id="ui151">
+<langSet xml:lang="en"><tig><term>Add picture</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir imagen</term></tig></langSet>
+</termEntry>
+<termEntry id="ui152">
+<langSet xml:lang="en"><tig><term>Lock Layers</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Bloquear capas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui153">
+<langSet xml:lang="en"><tig><term>Move item content</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Mover contenido del elemento</term></tig></langSet>
+</termEntry>
+<termEntry id="ui154">
+<langSet xml:lang="en"><tig><term>Item properties</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Propiedades del elemento</term></tig></langSet>
+</termEntry>
+<termEntry id="ui155">
+<langSet xml:lang="en"><tig><term>Export as Image</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Exportar como imagen</term></tig></langSet>
+</termEntry>
+<termEntry id="ui156">
+<langSet xml:lang="en"><tig><term>Fill Color</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Color de relleno</term></tig></langSet>
+</termEntry>
+<termEntry id="ui157">
+<langSet xml:lang="en"><tig><term>Symbol layer type</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Tipo de capa de símbolo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui158">
+<langSet xml:lang="en"><tig><term>Import items</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Importar elementos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui159">
+<langSet xml:lang="en"><tig><term>Singleband Gray</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Gris monobanda</term></tig></langSet>
+</termEntry>
+<termEntry id="ui160">
+<langSet xml:lang="en"><tig><term>Invert Colour Ramp</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Invertir rampa de color</term></tig></langSet>
+</termEntry>
+<termEntry id="ui161">
+<langSet xml:lang="en"><tig><term>Add image</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir imagen</term></tig></langSet>
+</termEntry>
+<termEntry id="ui162">
+<langSet xml:lang="en"><tig><term>Resize Mode</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Modo de redimensionado</term></tig></langSet>
+</termEntry>
+<termEntry id="ui163">
+<langSet xml:lang="en"><tig><term>Columns</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Columnas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui164">
+<langSet xml:lang="en"><tig><term>Controlled by Atlas</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Controlado por atlas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui165">
+<langSet xml:lang="en"><tig><term>All Style Categories</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Todas las categorías de estilo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui166">
+<langSet xml:lang="en"><tig><term>Geometry Definition</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Definición de geometría</term></tig></langSet>
+</termEntry>
+<termEntry id="ui167">
+<langSet xml:lang="en"><tig><term>Reproject layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Reproyectar capa</term></tig></langSet>
+</termEntry>
+<termEntry id="ui168">
+<langSet xml:lang="en"><tig><term>Create a new field</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Crear un campo nuevo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui169">
+<langSet xml:lang="en"><tig><term>intersects</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>intersecan</term></tig></langSet>
+</termEntry>
+<termEntry id="ui170">
+<langSet xml:lang="en"><tig><term>Join attributes by field value</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Unir atributos por valor de campo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui171">
+<langSet xml:lang="en"><tig><term>Legend items</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Elementos de la leyenda</term></tig></langSet>
+</termEntry>
+<termEntry id="ui172">
+<langSet xml:lang="en"><tig><term>Raster Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Capa ráster</term></tig></langSet>
+</termEntry>
+<termEntry id="ui173">
+<langSet xml:lang="en"><tig><term>Join attribute by location (summary)</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Unir atributos por localización (resumen)</term></tig></langSet>
+</termEntry>
+<termEntry id="ui174">
+<langSet xml:lang="en"><tig><term>Overlay Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Capa de superposición</term></tig></langSet>
+</termEntry>
+<termEntry id="ui175">
+<langSet xml:lang="en"><tig><term>Create points layer from table</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Crear capa de puntos a partir de tabla</term></tig></langSet>
+</termEntry>
+<termEntry id="ui176">
+<langSet xml:lang="en"><tig><term>Table field</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Campo de la tabla</term></tig></langSet>
+</termEntry>
+<termEntry id="ui177">
+<langSet xml:lang="en"><tig><term>Table field 2</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Campo de la tabla 2</term></tig></langSet>
+</termEntry>
+<termEntry id="ui178">
+<langSet xml:lang="en"><tig><term>Run Model</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Ejecutar modelo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui179">
+<langSet xml:lang="en"><tig><term>Join Attributes by Field Value</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Unir atributos por valor de campo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui180">
+<langSet xml:lang="en"><tig><term>Description</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Descripción</term></tig></langSet>
+</termEntry>
+<termEntry id="ui181">
+<langSet xml:lang="en"><tig><term>Filter…</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Filtro…</term></tig></langSet>
+</termEntry>
+<termEntry id="ui182">
+<langSet xml:lang="en"><tig><term>Assign Projection</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Asignar proyección</term></tig></langSet>
+</termEntry>
+<termEntry id="ui183">
+<langSet xml:lang="en"><tig><term>Color Ramp</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Rampa de color</term></tig></langSet>
+</termEntry>
+<termEntry id="ui184">
+<langSet xml:lang="en"><tig><term>Select by Expression</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Seleccionar por expresión</term></tig></langSet>
+</termEntry>
+<termEntry id="ui185">
+<langSet xml:lang="en"><tig><term>New Empty Project</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nuevo proyecto vacío</term></tig></langSet>
+</termEntry>
+<termEntry id="ui186">
+<langSet xml:lang="en"><tig><term>Save As...</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar como...</term></tig></langSet>
+</termEntry>
+<termEntry id="ui187">
+<langSet xml:lang="en"><tig><term>Recent Projects</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Proyectos recientes</term></tig></langSet>
+</termEntry>
+<termEntry id="ui188">
+<langSet xml:lang="en"><tig><term>Canvas Extent</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Extensión del lienzo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui189">
+<langSet xml:lang="en"><tig><term>Layer Extent</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Extensión de capa</term></tig></langSet>
+</termEntry>
+<termEntry id="ui190">
+<langSet xml:lang="en"><tig><term>Zoom to Selection</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Zoom a la selección</term></tig></langSet>
+</termEntry>
+<termEntry id="ui191">
+<langSet xml:lang="en"><tig><term>Save Selected Features as...</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar objetos seleccionados como...</term></tig></langSet>
+</termEntry>
+<termEntry id="ui192">
+<langSet xml:lang="en"><tig><term>Identify Features</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Identificar objetos espaciales</term></tig></langSet>
+</termEntry>
+<termEntry id="ui193">
+<langSet xml:lang="en"><tig><term>Add Vector Layer...</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir capa vectorial...</term></tig></langSet>
+</termEntry>
+<termEntry id="ui194">
+<langSet xml:lang="en"><tig><term>Add vector layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir capa vectorial</term></tig></langSet>
+</termEntry>
+<termEntry id="ui195">
+<langSet xml:lang="en"><tig><term>Add Delimited text Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir capa de texto delimitado</term></tig></langSet>
+</termEntry>
+<termEntry id="ui196">
+<langSet xml:lang="en"><tig><term>Tab</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Tabulador</term></tig></langSet>
+</termEntry>
+<termEntry id="ui197">
+<langSet xml:lang="en"><tig><term>Point coordinates</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Coordenadas del punto</term></tig></langSet>
+</termEntry>
+<termEntry id="ui198">
+<langSet xml:lang="en"><tig><term>Current CRS</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>SRC actual</term></tig></langSet>
+</termEntry>
+<termEntry id="ui199">
+<langSet xml:lang="en"><tig><term>File Name</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nombre de archivo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui200">
+<langSet xml:lang="en"><tig><term>Geometry Type</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Tipo de geometría</term></tig></langSet>
+</termEntry>
+<termEntry id="ui201">
+<langSet xml:lang="en"><tig><term>New field</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nuevo campo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui202">
+<langSet xml:lang="en"><tig><term>Add to field list</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir a la lista de campos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui203">
+<langSet xml:lang="en"><tig><term>Select Feature by Polygon</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Seleccionar objetos espaciales por polígono</term></tig></langSet>
+</termEntry>
+<termEntry id="ui204">
+<langSet xml:lang="en"><tig><term>Select Feature by Freehand</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Seleccionar objetos espaciales a mano alzada</term></tig></langSet>
+</termEntry>
+<termEntry id="ui205">
+<langSet xml:lang="en"><tig><term>Select Feature by Radius</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Seleccionar objetos espaciales por radio</term></tig></langSet>
+</termEntry>
+<termEntry id="ui206">
+<langSet xml:lang="en"><tig><term>Select Feature(s) by Polygon</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Seleccionar objetos espaciales por polígono</term></tig></langSet>
+</termEntry>
+<termEntry id="ui207">
+<langSet xml:lang="en"><tig><term>Show Values</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Mostrar valores</term></tig></langSet>
+</termEntry>
+<termEntry id="ui208">
+<langSet xml:lang="en"><tig><term>Digitizing</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Digitalización</term></tig></langSet>
+</termEntry>
+<termEntry id="ui209">
+<langSet xml:lang="en"><tig><term>Advanced Digitizing</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Digitalización avanzada</term></tig></langSet>
+</termEntry>
+<termEntry id="ui210">
+<langSet xml:lang="en"><tig><term>File encoding</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Codificación de archivo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui211">
+<langSet xml:lang="en"><tig><term>Date</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Fecha</term></tig></langSet>
+</termEntry>
+<termEntry id="ui212">
+<langSet xml:lang="en"><tig><term>Georeferencer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Georreferenciador</term></tig></langSet>
+</termEntry>
+<termEntry id="ui213">
+<langSet xml:lang="en"><tig><term>Field and values</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Campos y valores</term></tig></langSet>
+</termEntry>
+<termEntry id="ui214">
+<langSet xml:lang="en"><tig><term>Extract by attribute</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Extraer por atributo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui215">
+<langSet xml:lang="en"><tig><term>Selection attribute</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Atributo de selección</term></tig></langSet>
+</termEntry>
+<termEntry id="ui216">
+<langSet xml:lang="en"><tig><term>Operator</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Operador</term></tig></langSet>
+</termEntry>
+<termEntry id="ui217">
+<langSet xml:lang="en"><tig><term>Extracted (attribute)</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Extraído (atributo)</term></tig></langSet>
+</termEntry>
+<termEntry id="ui218">
+<langSet xml:lang="en"><tig><term>Duplicate Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Duplicar capa</term></tig></langSet>
+</termEntry>
+<termEntry id="ui219">
+<langSet xml:lang="en"><tig><term>simple fill</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Relleno simple</term></tig></langSet>
+</termEntry>
+<termEntry id="ui220">
+<langSet xml:lang="en"><tig><term>Fill style</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Estilo de relleno</term></tig></langSet>
+</termEntry>
+<termEntry id="ui221">
+<langSet xml:lang="en"><tig><term>Clipped</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Cortado</term></tig></langSet>
+</termEntry>
+<termEntry id="ui222">
+<langSet xml:lang="en"><tig><term>Save to Geopackage</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar en GeoPackage</term></tig></langSet>
+</termEntry>
+<termEntry id="ui223">
+<langSet xml:lang="en"><tig><term>Favourites</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Favoritos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui224">
+<langSet xml:lang="en"><tig><term>All Symbols</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Todos los símbolos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui225">
+<langSet xml:lang="en"><tig><term>Classes</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Clases</term></tig></langSet>
+</termEntry>
+<termEntry id="ui226">
+<langSet xml:lang="en"><tig><term>Save Style…</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar estilo…</term></tig></langSet>
+</termEntry>
+<termEntry id="ui227">
+<langSet xml:lang="en"><tig><term>Attributes…</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Atributos…</term></tig></langSet>
+</termEntry>
+<termEntry id="ui228">
+<langSet xml:lang="en"><tig><term>Clear</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Limpiar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui229">
+<langSet xml:lang="en"><tig><term>Rule-based Labeling</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Etiquetado basado en reglas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui230">
+<langSet xml:lang="en"><tig><term>Filter</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Filtro</term></tig></langSet>
+</termEntry>
+<termEntry id="ui231">
+<langSet xml:lang="en"><tig><term>Add XYZ-Layer...</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir capa XYZ...</term></tig></langSet>
+</termEntry>
+<termEntry id="ui232">
+<langSet xml:lang="en"><tig><term>Digitising Toolbar</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Digitalización</term></tig></langSet>
+</termEntry>
+<termEntry id="ui233">
+<langSet xml:lang="en"><tig><term>Single-Symbol</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Símbolo único</term></tig></langSet>
+</termEntry>
+<termEntry id="ui234">
+<langSet xml:lang="en"><tig><term>Singleband Pseudocolour</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Pseudocolor monobanda</term></tig></langSet>
+</termEntry>
+<termEntry id="ui235">
+<langSet xml:lang="en"><tig><term>Singleband Pseudocolor</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Pseudocolor monobanda</term></tig></langSet>
+</termEntry>
+<termEntry id="ui236">
+<langSet xml:lang="en"><tig><term>Create New Color Ramp</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Crear nueva rampa de color</term></tig></langSet>
+</termEntry>
+<termEntry id="ui237">
+<langSet xml:lang="en"><tig><term>Add map</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir mapa</term></tig></langSet>
+</termEntry>
+<termEntry id="ui238">
+<langSet xml:lang="en"><tig><term>Add Label</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir etiqueta</term></tig></langSet>
+</termEntry>
+<termEntry id="ui239">
+<langSet xml:lang="en"><tig><term>Scale</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Escala</term></tig></langSet>
+</termEntry>
+<termEntry id="ui240">
+<langSet xml:lang="en"><tig><term>Add scale bar</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir barra de escala</term></tig></langSet>
+</termEntry>
+<termEntry id="ui241">
+<langSet xml:lang="en"><tig><term>Lock layers</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Bloquear capas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui242">
+<langSet xml:lang="en"><tig><term>Save as template</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar como plantilla</term></tig></langSet>
+</termEntry>
+<termEntry id="ui243">
+<langSet xml:lang="en"><tig><term>Generate an Atlas</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Generar un atlas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui244">
+<langSet xml:lang="en"><tig><term>Coverage Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Capa de cobertura</term></tig></langSet>
+</termEntry>
+<termEntry id="ui245">
+<langSet xml:lang="en"><tig><term>Page Name</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Nombre de página</term></tig></langSet>
+</termEntry>
+<termEntry id="ui246">
+<langSet xml:lang="en"><tig><term>Copy Style</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Copiar estilo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui247">
+<langSet xml:lang="en"><tig><term>Paste Style</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Pegar estilo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui248">
+<langSet xml:lang="en"><tig><term>Save Style</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar estilo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui249">
+<langSet xml:lang="en"><tig><term>Join Type</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Tipo de unión</term></tig></langSet>
+</termEntry>
+<termEntry id="ui250">
+<langSet xml:lang="en"><tig><term>Save file as</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar archivo como</term></tig></langSet>
+</termEntry>
+<termEntry id="ui251">
+<langSet xml:lang="en"><tig><term>join type</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Tipo de unión</term></tig></langSet>
+</termEntry>
+<termEntry id="ui252">
+<langSet xml:lang="en"><tig><term>Decimal Number(real)</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Número decimal (real)</term></tig></langSet>
+</termEntry>
+<termEntry id="ui253">
+<langSet xml:lang="en"><tig><term>Joins</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Uniones</term></tig></langSet>
+</termEntry>
+<termEntry id="ui254">
+<langSet xml:lang="en"><tig><term>Toggle editing mode</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Conmutar edición</term></tig></langSet>
+</termEntry>
+<termEntry id="ui255">
+<langSet xml:lang="en"><tig><term>Delete field</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Borrar campo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui256">
+<langSet xml:lang="en"><tig><term>Summaries to calculate</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Resúmenes a calcular</term></tig></langSet>
+</termEntry>
+<termEntry id="ui257">
+<langSet xml:lang="en"><tig><term>Distance</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Distancia</term></tig></langSet>
+</termEntry>
+<termEntry id="ui258">
+<langSet xml:lang="en"><tig><term>Merge vector layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Unir capas vectoriales</term></tig></langSet>
+</termEntry>
+<termEntry id="ui259">
+<langSet xml:lang="en"><tig><term>Symmetrical difference</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Diferencia simétrica</term></tig></langSet>
+</termEntry>
+<termEntry id="ui260">
+<langSet xml:lang="en"><tig><term>Symmetrical Difference</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Diferencia simétrica</term></tig></langSet>
+</termEntry>
+<termEntry id="ui261">
+<langSet xml:lang="en"><tig><term>X Field</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Campo X</term></tig></langSet>
+</termEntry>
+<termEntry id="ui262">
+<langSet xml:lang="en"><tig><term>Y Field</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Campo Y</term></tig></langSet>
+</termEntry>
+<termEntry id="ui263">
+<langSet xml:lang="en"><tig><term>Count points in polygon</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Contar puntos en polígono</term></tig></langSet>
+</termEntry>
+<termEntry id="ui264">
+<langSet xml:lang="en"><tig><term>Polygons</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Polígonos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui265">
+<langSet xml:lang="en"><tig><term>File Fromat</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Formato de archivo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui266">
+<langSet xml:lang="en"><tig><term>Custom delimters</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Delimitadores personalizados</term></tig></langSet>
+</termEntry>
+<termEntry id="ui267">
+<langSet xml:lang="en"><tig><term>Semicolon</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Punto y coma</term></tig></langSet>
+</termEntry>
+<termEntry id="ui268">
+<langSet xml:lang="en"><tig><term>Input layer 2</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Capa de entrada 2</term></tig></langSet>
+</termEntry>
+<termEntry id="ui269">
+<langSet xml:lang="en"><tig><term>Graduate</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Graduado</term></tig></langSet>
+</termEntry>
+<termEntry id="ui270">
+<langSet xml:lang="en"><tig><term>Aggregate</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Agregar</term></tig></langSet>
+</termEntry>
+<termEntry id="ui271">
+<langSet xml:lang="en"><tig><term>Group by Expression</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Agrupar por expresión</term></tig></langSet>
+</termEntry>
+<termEntry id="ui272">
+<langSet xml:lang="en"><tig><term>Add delimited text layer...</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Añadir capa de texto delimitado...</term></tig></langSet>
+</termEntry>
+<termEntry id="ui273">
+<langSet xml:lang="en"><tig><term>Aggregated</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Agregado</term></tig></langSet>
+</termEntry>
+<termEntry id="ui274">
+<langSet xml:lang="en"><tig><term>Joined Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Capa unida</term></tig></langSet>
+</termEntry>
+<termEntry id="ui275">
+<langSet xml:lang="en"><tig><term>Clip Raster by Mask Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Cortar ráster por capa de máscara</term></tig></langSet>
+</termEntry>
+<termEntry id="ui276">
+<langSet xml:lang="en"><tig><term>Quantile</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Conteo igual (cuantil)</term></tig></langSet>
+</termEntry>
+<termEntry id="ui277">
+<langSet xml:lang="en"><tig><term>Dissolve</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Disolver</term></tig></langSet>
+</termEntry>
+<termEntry id="ui278">
+<langSet xml:lang="en"><tig><term>Discard records that could not be joined</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Descartar registros que no se pudieron unir</term></tig></langSet>
+</termEntry>
+<termEntry id="ui279">
+<langSet xml:lang="en"><tig><term>Save Selected Features As...</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar objetos seleccionados como...</term></tig></langSet>
+</termEntry>
+<termEntry id="ui280">
+<langSet xml:lang="en"><tig><term>Fix geometries</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Corregir geometrías</term></tig></langSet>
+</termEntry>
+<termEntry id="ui281">
+<langSet xml:lang="en"><tig><term>Model Properties</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Propiedades del modelo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui282">
+<langSet xml:lang="en"><tig><term>Export to spreadsheet</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Exportar a hoja de cálculo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui283">
+<langSet xml:lang="en"><tig><term>Vector Layer</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Capa vectorial</term></tig></langSet>
+</termEntry>
+<termEntry id="ui284">
+<langSet xml:lang="en"><tig><term>Algorithm output</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Salida del algoritmo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui285">
+<langSet xml:lang="en"><tig><term>Load Style…</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Cargar estilo…</term></tig></langSet>
+</termEntry>
+<termEntry id="ui286">
+<langSet xml:lang="en"><tig><term>Merge Vector Layers</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Unir capas vectoriales</term></tig></langSet>
+</termEntry>
+<termEntry id="ui287">
+<langSet xml:lang="en"><tig><term>Invert Selection</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Invertir selección</term></tig></langSet>
+</termEntry>
+<termEntry id="ui288">
+<langSet xml:lang="en"><tig><term>Show all features</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Mostrar todos los objetos espaciales</term></tig></langSet>
+</termEntry>
+<termEntry id="ui289">
+<langSet xml:lang="en"><tig><term>Save model as</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Guardar modelo como</term></tig></langSet>
+</termEntry>
+<termEntry id="ui290">
+<langSet xml:lang="en"><tig><term>Open Model</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Abrir modelo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui291">
+<langSet xml:lang="en"><tig><term>Algorithm Output</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Salida del algoritmo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui292">
+<langSet xml:lang="en"><tig><term>Run model</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Ejecutar modelo</term></tig></langSet>
+</termEntry>
+<termEntry id="ui293">
+<langSet xml:lang="en"><tig><term>Manage and install Plugins</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Administrar e instalar complementos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui294">
+<langSet xml:lang="en"><tig><term>Fix Geometries</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Corregir geometrías</term></tig></langSet>
+</termEntry>
+<termEntry id="ui295">
+<langSet xml:lang="en"><tig><term>Options</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Opciones</term></tig></langSet>
+</termEntry>
+<termEntry id="ui296">
+<langSet xml:lang="en"><tig><term>CRS Handling</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Manejo de SRC</term></tig></langSet>
+</termEntry>
+<termEntry id="ui297">
+<langSet xml:lang="en"><tig><term>CRS for projects</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>SRC para proyectos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui298">
+<langSet xml:lang="en"><tig><term>Use CRS from first layer added</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Usar SRC de la primera capa añadida</term></tig></langSet>
+</termEntry>
+<termEntry id="ui299">
+<langSet xml:lang="en"><tig><term>CRS for layers</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>SRC para capas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui300">
+<langSet xml:lang="en"><tig><term>Prompt for CRS</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Preguntar SRC</term></tig></langSet>
+</termEntry>
+<termEntry id="ui301">
+<langSet xml:lang="en"><tig><term>Digitisation Toolbar</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Digitalización</term></tig></langSet>
+</termEntry>
+<termEntry id="ui302">
+<langSet xml:lang="en"><tig><term>Advanced Digitisation Toolbar</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Digitalización avanzada</term></tig></langSet>
+</termEntry>
+<termEntry id="ui303">
+<langSet xml:lang="en"><tig><term>Record and Fields Options</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Opciones de registros y campos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui304">
+<langSet xml:lang="en"><tig><term>Manage and Install Plugins</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Administrar e instalar complementos</term></tig></langSet>
+</termEntry>
+<termEntry id="ui305">
+<langSet xml:lang="en"><tig><term>Rule-based Labelling</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Etiquetado basado en reglas</term></tig></langSet>
+</termEntry>
+<termEntry id="ui306">
+<langSet xml:lang="en"><tig><term>Singleband pseudocolour</term></tig></langSet>
+<langSet xml:lang="es-ES"><tig><term>Pseudocolor monobanda</term></tig></langSet>
+</termEntry>
+</body></text>
+</martif>

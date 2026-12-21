@@ -1,0 +1,477 @@
+﻿en,es,status,occurrences,published_forms,note
+`OK`,`Aceptar`,ok,70,`Aceptar` (65); `Ok` (2); `Crear...` (1); `Aplicar` (1); `OK` (1),
+`Layer`,`Capa`,ok,46,`Capa` (44); `Diseño` (2),
+`Apply`,`Aplicar`,ok,39,`Aplicar` (37); `Apliquar` (1); `Apply` (1),
+`Symbology`,`Simbología`,ok,37,`Simbología` (34); `Propriedades` (2); `Symbology` (1),
+`Run`,`Ejecutar`,ok,36,`Ejecutar` (36),
+`Project`,`Proyecto`,ok,35,`Proyecto` (30); `Projecto` (5),published typo Projecto (5x)
+`Save`,`Guardar`,ok,35,`Guardar` (33); `Save` (1); `Guardar modelos` (1),
+`Properties`,`Propiedades`,ok,32,`Propriedades` (29); `Properties` (1); `Propiedades` (1); `Reproyectado` (1),published typo Propriedades (29x)
+`Add Layer`,`Añadir capa`,ok,31,`Añadir capa` (27); `Añadir Capa` (4),
+`Add`,`Añadir`,ok,24,`Añadir` (22); `.../module_5_ex_7_data_cleansing/data/input/` (1); `Add` (1),
+`Value`,`Valor`,ok,24,`Valor` (23); `Categorized` (1),
+`Classify`,`Clasificar`,ok,24,`Clasificar` (22); `Classificar` (1); `Classify` (1),
+`Open`,`Abrir`,ok,23,`Abrir` (20); `Open` (2); `Crear` (1),
+`View`,`Ver`,ok,22,`Ver` (22),
+`Type`,`Tipo`,ok,19,`Tipo` (15); `Typo` (2); `Tipo del campo de salida` (1); `Longitud` (1),published typo Typo
+`Input Layer`,`Capa de entrada`,ok,15,`Capa de entrada` (9); `Unirse a las funciones en` (2); `Unirse a las funciones de` (2); `Extraer objetos de` (1); `Input Layer` (1),other forms are misaligned noise
+`Toolbars`,`Barras de herramientas`,ok,14,`Barras de herramientas` (9); `Barra de herramientas` (4); `Paneles` (1),
+`Layer Panel`,`Panel de capas`,ok,14,`Panel de capas` (9); `panel de capas` (3); `Pandel de capas` (1); `Penel de capas` (1),published typo Pandel/Penel; lowercase variants normalised
+`Export`,`Exportar`,ok,13,`Exportar` (12); `Export` (1),
+`Add Vector Layer`,`Añadir capa vectorial`,ok,13,`Añadir capa vectorial` (13),
+`Ok`,`Aceptar`,ok,12,`Aceptar` (11); `Ok` (1),
+`Field Calculator`,`Calculadora de campos`,ok,12,`Calculadora de campo` (7); `Calculador de campo` (4); `Calculador de campos` (1),QGIS es UI; published Calculadora de campo / Calculador de campo
+`Graduated`,`Graduado`,ok,11,`Graduado` (11),
+`Digitizing Toolbar`,`Digitalización`,ok,11,`Digitalización` (9); `Digitizing Toolbar` (1); `digitalización` (1),"QGIS es toolbar name is ""Digitalización"""
+`Panels`,`Paneles`,ok,10,`Paneles` (10),
+`Categorized`,`Categorizado`,ok,10,`Categorizado` (10),
+`Create Layer`,`Crear capa`,ok,10,`Crear capa` (6); `Crear Capa` (4),sentence case
+`Name`,`Nombre`,ok,10,`Nombre` (8); `Valor` (1); `Comment` (1),
+`Input layer`,`Capa de entrada`,ok,10,`Capa de entrada` (10),
+`Save as`,`Guardar como`,ok,9,`Guardar como` (4); `Guardar como...` (4); `Guardar Como` (1),no ellipsis (English has none)
+`Vector`,`Vectorial`,ok,9,`Vectorial` (8); `es_Vector` (1),Vector menu
+`Open Attribute Table`,`Abrir tabla de atributos`,ok,9,"`Abrir tabla de atributos` (7); `Abrir tabla de atributos
+ ` (1); `Open Attribute Table` (1)",
+`New GeoPackage Layer`,`Nueva capa GeoPackage`,ok,9,`Nueva capa GeoPackage` (9),
+`New Field`,`Nuevo campo`,ok,9,`Nuevo campo` (9),
+`Processing`,`Procesos`,ok,8,`Procesos` (6); `Processing` (2),QGIS es menu name
+`All`,`Todos`,check,8,`Todos` (8),context-dependent (Todos/Todo/Todas)
+`New`,`Nuevo`,ok,8,`Nuevo proyecto` (5); `Nuevo` (2); `Nuevo Proyecto` (1),"Project > New is ""Nuevo"" in QGIS es; published often wrote Nuevo proyecto"
+`Database`,`Base de datos`,ok,8,`Base de datos` (8),
+`Processing Toolbox`,`Caja de herramientas de Procesos`,ok,8,`Caja de herramientas de Procesos` (5); `Caja de herramientos de Procesos` (2); `Processing Toolbox` (1),published typo herramientos
+`Yes`,`Sí`,ok,8,`Yes` (4); `Si` (4),published Si (no accent) / untranslated Yes
+`Settings`,`Configuración`,ok,8,`Configuración` (6); `Settings` (2),
+`Toolbox`,`Caja de herramientas`,check,7,`Caja de herramientas de Procesos` (3); `Caja de herramientas` (2); `Procesos` (1); `Toolbox` (1),published often expanded to Caja de herramientas de Procesos
+`Manage and Install Plugins…`,`Administrar e instalar complementos…`,ok,7,`Administrar e instalar complementos` (3); `Administrar e instalar complementos...` (2); `Administrat e instalar complementos` (1); `Aministrar e instalar complementos` (1),published typo Administrat/Aministrar; ellipsis kept as in English
+`Install Plugin`,`Instalar complemento`,ok,7,`Instalar complemento` (5); `Instalar complementos` (2),
+`Plugins`,`Complementos`,ok,7,`Complementos` (7),
+`Single Symbol`,`Símbolo único`,ok,7,`Símbolo Único` (4); `Símbolo único` (2); `Símbolo ùnico` (1),sentence case; published Símbolo Único/ùnico
+`Geometry type`,`Tipo de geometría`,ok,7,`Tipo de geometría` (5); `tipo de geometría` (1); `Tipo de geométria` (1),published typo geométria
+`Fields List`,`Lista de campos`,ok,7,`Lista de campos` (5); `Fields List` (1); `lista de campos` (1),
+`Clip`,`Cortar`,ok,7,`Cortar` (5); `Cortar (Superposición vectorial)` (2),algorithm also shown as Cortar (Superposición vectorial)
+`Style`,`Estilo`,ok,7,`Estilo` (7),
+`XYZ Tiles`,`Teselas XYZ`,ok,6,`Teselas XYZ` (3); `Taselas XYZ` (1); `Navegador` (1); `XYZ Tiles` (1),published typo Taselas
+`X field`,`Campo X`,ok,6,`Campo X` (5); `X field` (1),
+`Y field`,`Campo Y`,ok,6,`Campo Y` (5); `Y field` (1),
+`Reprojected`,`Reproyectado`,check,6,`Reproyectada` (3); `Reproyectado` (3),default output layer name; published split Reproyectada/Reproyectado
+`Symbol`,`Símbolo`,ok,6,`Símbolo` (5); `Simbolo` (1),
+`Color ramp`,`Rampa de color`,ok,6,`Rampa de color` (4); `Rama de color` (1); `rampa de color` (1),published typo Rama de color
+`Select Feature(s)`,`Seleccionar objeto(s) espacial(es)`,ok,6,`Seleccionar objeto(s) espacial(es)` (5); `Seleccionar objetos...` (1),
+`Text (string)`,`Texto (cadena)`,ok,6,`Texto (cadena)` (5); `Texto (string)` (1),
+`Add to Fields List`,`Añadir a la lista de campos`,ok,6,`Añadir a la lista de campos` (5); `Añadir a la lista de campo` (1),
+`Toggle Editing`,`Conmutar edición`,ok,6,`Conmutar edición` (4); `Toggle Editing` (1); `Conmutar Edición` (1),
+`Expression`,`Expresión`,ok,6,`Expresión` (5); `Expression` (1),
+`Geometric predicate`,`Donde los objetos (predicado geométrico)`,ok,6,`Donde los objetos (predicado geométrico)` (5); `Donde los objetos` (1),
+`New Print Layout`,`Nueva composición de impresión`,ok,6,`Nueva composición de impresión` (5); `Aministrador de composiciones` (1),
+`Labels`,`Etiquetas`,ok,6,`Etiquetas` (6),
+`Load Style`,`Cargar estilo`,ok,6,`Cargar estilo` (6),
+`Admin Boundaries`,`Límites administrativos`,drop,6,`Limites administrativas` (3); `límites administrativos` (1); `limites administrativas` (1); `Limites administrativos` (1),"layer/data name, not a UI label"
+`Add XYZ Layer…`,`Añadir capa XYZ…`,ok,5,`Añadir Capa XYZ...` (1); `Añadair capa XYZ...` (1); `Añadir capa SYZ...` (1); `Añadir capa XYZ...` (1); `Añadir capa XYZ` (1),published typos Añadair/SYZ; ellipsis as in English
+`Information`,`Información`,check,5,`Información` (4); `Ejecutar` (1),context-dependent
+`Reproject Layer`,`Reproyectar capa`,ok,5,`Reproyectar capa` (5),
+`[Your Layer Name]- Feature Attribute`,`[Nombre de la capa]- Atributos del objeto espacial`,check,5,`[Nombre de la capa]- Añadir atributos` (1); `[Nombre de capa]- Atributos del objeto espacial` (1); `[Nombre de la capa] - Atributos del objeto espacial` (1); `[Nombre de la capa]- Atributos del objeto espacial` (1); `[Nombre de la capa]- Atributos de objeto espacial` (1),dialog title with placeholder
+`Layer name`,`Nombre de capa`,check,5,`Layer name` (2); `Nombre de capa` (2); `Nombre de la capa` (1),published split Nombre de capa / Nombre de la capa / untranslated
+`By comparing to the features from`,`Comparando con los objetos de`,ok,5,`Comparando con los objetos de` (5),
+`Text(string)`,`Texto (cadena)`,ok,5,`Texto (cadena)` (5),
+`Item Properties`,`Propiedades del elemento`,ok,5,`Propriedades del elemento` (5),published typo Propriedades
+`Zonal Statistics`,`Estadísticas de zona`,check,5,`Zonal Statistics` (2); `Estadísticas zonal` (1); `Estadísticas de zona` (1); `Estadísticas zonales` (1),QGIS es algorithm name; published inconsistent/untranslated
+`Model`,`Modelo`,ok,5,`Modelo` (5),
+`Import`,`Importar`,ok,4,`Import` (2); `Importar` (2),published half untranslated
+`name`,`nombre`,drop,4,`name` (2); `nombre` (2),field name
+`File name`,`Nombre de archivo`,ok,4,`Nombre de archivo` (4),
+`Add Raster Layer`,`Añadir capa ráster`,ok,4,`Añadir capa ráster` (4),
+`Add delimited text layer`,`Añadir capa de texto delimitado`,ok,4,`Añadir capa de texto delimitado` (4),
+`Layer Rendering`,`Representación de capas`,ok,4,`Representación de capas` (2); `Representación de capa` (1); `Representación de la capa` (1),
+`Mode`,`Modo`,ok,4,`Modo` (4),
+`Edit`,`Editar`,ok,4,`Editar` (4),
+`Select by Location`,`Seleccionar por localización`,ok,4,`Seleccionar por localización` (2); `Seleccionar por ubicación` (1); `Seleccionar por ubicación (Select by Location)` (1),QGIS es; published mixed localización/ubicación
+`Point`,`Punto`,ok,4,`Punto` (4),
+`Additional dimension`,`Dimensiones adicionales`,check,4,`Tipo de geometría` (3); `Dimensiones adicionales ` (1),published mostly misaligned (Tipo de geometría)
+`None`,`Ninguno`,check,4,`Punto` (3); `Nada` (1),published forms are noise; gender depends on context
+`Text`,`Texto`,check,4,`Texto (cadena)` (3); `Texto` (1),could be field type Texto (cadena)
+`Zoom to Feature`,`Zoom al objeto espacial`,check,4,`Zoom a la selección` (1); `Acercar mapa el mapa a las filas seleccionadas` (1); `Acercar el mapa a las filas seleccionadas` (1); `Zoom to Feature` (1),published forms inconsistent
+`Save Selected Features as`,`Guardar objetos seleccionados como`,ok,4,`Guardar objetos seleccionados como` (4),
+`Format`,`Formato`,ok,4,`Formato` (4),
+`Extract by Location`,`Extraer por localización`,check,4,`Extraer por ubicación` (3); `Extraer por ubicacion` (1),QGIS es algorithm name; published Extraer por ubicación
+`Extract by Expression`,`Extraer por expresión`,ok,4,`Extraer por expresión` (3); `Extract by Expression` (1),
+`Save to GeoPackage`,`Guardar en GeoPackage`,ok,4,`Guardar en GeoPackage` (4),
+`intersect`,`intersecan`,ok,4,`intersecan` (3); `intersect` (1),geometric predicate
+`Add text`,`Añadir etiqueta`,ok,4,`Añadir Etiqueta` (2); `Añadir etiqueta` (2),"layout text item is ""etiqueta"" in QGIS es"
+`Export as PDF`,`Exportar como PDF`,ok,4,`Exportar como PDF` (4),
+`Simple Fill`,`Relleno simple`,ok,4,`Relleno simple` (4),
+`Fill Colour`,`Color de relleno`,ok,4,`Color de relleno` (4),
+`Transparent Fill`,`Relleno transparente`,ok,4,`Relleno transparente` (4),
+`Centroids`,`Centroides`,ok,4,`Centroides` (4),
+`Intersection`,`Intersección`,ok,4,`Intersección` (3); `Intersection` (1),
+`Output field name`,`Nombre del campo de salida`,ok,4,`Nombre del campo de salida` (3); `Nombre del campo de salida ` (1),
+`Result field type`,`Tipo del campo de salida`,check,4,`Tipo del campo de salida` (4),"QGIS es may be ""Tipo de campo resultante"""
+`Cyclone Track`,`Trayectoria del ciclón`,drop,4,`Trayectoria del ciclón` (3); `Cyclone Track` (1),layer name
+`Population Raster`,`Ráster de población`,drop,4,`Raster de población` (2); `Ráster de población` (2),layer name
+`Health Facilities`,`Centros de salud`,drop,4,`Centros de salud` (4),layer name
+`Education Facilities`,`Establecimientos educativos`,drop,4,`Establecimientos educativos` (2); `Establecimientos educativas` (2),layer name; published also educativas
+`Graphical Modeler`,`Diseñador de modelos`,ok,4,`Diseñador de modelos` (3); `Diseñador de Modelos` (1),
+`New Project`,`Nuevo proyecto`,ok,3,`Nuevo Proyecto` (2); `Abrir` (1),sentence case
+`OR`,`OR`,drop,3,`OR` (2); `Or` (1),"expression operator, not translated"
+`Browser`,`Navegador`,ok,3,`Navegador` (2); `Teselas XYZ` (1),
+`Add XYZ layer...`,`Añadir capa XYZ...`,ok,3,`Añadir capa XYZ...` (3),
+`Raster`,`Ráster`,ok,3,`Ráster` (2); `es_Raster` (1),
+`File Format`,`Formato de archivo`,ok,3,`Formato de archivo` (3),
+`Geometry definition`,`Definición de geometría`,ok,3,`Definición de geometría` (3),
+`Point Coordinates`,`Coordenadas del punto`,ok,3,`Coordenadas del punto` (2); `Coordenades del punto` (1),published typo Coordenades
+`No geometry (attribute only table)`,`Sin geometría (tabla solo de atributos)`,check,3,`Ninguna geometría (tabla solo de atributos)` (2); `tabula-pakistan_wall_type7.7` (1),published Ninguna geometría; QGIS es wording uncertain
+`Project Properties`,`Propiedades del proyecto`,ok,3,`Propriedades del proyecto` (2); `Propriedades` (1),published typo Propriedades
+`Projections`,`Proyecciones`,check,3,`Projections` (2); `Proyecciones` (1),published mostly untranslated
+`Warp (Reproject)`,`Combar (reproyectar)`,ok,3,`Combar (Reproyectar)` (2); `Combar (reproyectar)` (1),
+`Polygon`,`Polígono`,ok,3,`Polígono` (3),
+`Select`,`Seleccionar`,ok,3,`Seleccionar` (2); `Seleccionar por expresión` (1),
+`Save Layer Edits`,`Guardar cambios de la capa`,ok,3,`Guardar cambios de la capa` (2); `Guardar modificaciones de la capa` (1),
+`are within`,`están dentro`,ok,3,`están dentro` (3),geometric predicate
+`Attribute Table`,`Tabla de atributos`,ok,3,`Tabla de atributos` (2); `Abrir tabla de atributos` (1),
+`value`,`valor`,check,3,`valor` (3),lowercase; may be a field name
+`Add field`,`Añadir campo`,ok,3,`Añadir campo` (2); `Nuevo campo` (1),
+`Overlay layer`,`Capa de superposición`,ok,3,`Capa de superposición` (3),
+`Show selected features`,`Mostrar objetos espaciales seleccionados`,ok,3,`Mostrar objetos espaciales seleccionados` (2); `Mostrat objetos espaciales seleccionados` (1),published typo Mostrat
+`Colour`,`Color`,ok,3,`Color` (3),
+`Size`,`Tamaño`,ok,3,`Tamaño` (3),
+`Add Map`,`Añadir mapa`,ok,3,`Añadir Mapa` (2); `Añadir mapa` (1),sentence case
+`Add legend`,`Añadir leyenda`,ok,3,`Añadir Leyenda` (3),sentence case
+`Lock styles for layers`,`Bloquear estilos para las capas`,ok,3,`Bloquear estilos para las capas` (2); `Bloquear estilo para las capas` (1),
+`Main Properties`,`Propiedades principales`,ok,3,`Propriedades principales` (3),published typo Propriedades
+`Raster image`,`Imagen ráster`,check,3,`imagen ráster` (2); `Imagen ráster` (1),could be a format/data description
+`Layout`,`Diseño`,ok,3,`Diseño` (3),print layout menu
+`Styling panel`,`Estilo de capas`,check,3,`Panel de Estilo` (1); `Propriedades` (1); `Estilo de capas` (1),"QGIS es panel title ""Estilo de capas""; published inconsistent"
+`Layout Manager`,`Administrador de composiciones`,check,3,`Layout Manager` (2); `Administrador de composiciones` (1),published mostly untranslated
+`Styles`,`Estilos`,check,3,`Estilo` (2); `Estilos` (1),published Estilo/Estilos
+`Style manager`,`Administrador de estilos`,ok,3,`Administrador de estilos` (3),
+`Join attributes by location`,`Unir atributos por localización`,ok,3,`Unir atributos por localización` (1); `Unir objetos por localizaciòn` (1); `Unir objetos por ubicación` (1),published Unir objetos por ubicación/localizaciòn
+`Save to File`,`Guardar a archivo`,check,3,`Guardar a archivo` (3),"QGIS es may be ""Guardar en archivo"""
+`Create new field`,`Crear un campo nuevo`,ok,3,`Crear un campo nuevo` (2); `Crear un nuevo campo` (1),
+`Sum`,`Suma`,ok,3,`Suma` (3),
+`Select by location`,`Seleccionar por localización`,ok,3,`Seleccionar por ubicación` (3),aligned with QGIS es; published used ubicación here
+`project`,`proyecto`,check,3,`project` (2); `proyecto` (1),lowercase; may be prose/file name
+`Inputs`,`Entradas`,check,3,`Entrada` (2); `Entradas` (1),published Entrada/Entradas
+`Algorithms`,`Algoritmos`,ok,3,`Algoritmos` (3),
+`Project Templates`,`Plantillas de proyecto`,check,2,`Project Templates` (1); `Plantillas de proyectos` (1),published half untranslated
+`Open…`,`Abrir…`,ok,2,`Abrir...` (2),ellipsis as in English
+`Save as…`,`Guardar como…`,ok,2,`Guardar como...` (2),ellipsis as in English
+`QuickOSM`,`QuickOSM`,ok,2,`QuickOSM` (1); `QuickOSM...` (1),"plugin name, not translated"
+`Advanced`,`Avanzado`,ok,2,`Avanzado` (2),
+`Run query`,`Ejecutar consulta`,ok,2,`Ejecutar consulta` (2),
+`AND`,`AND`,drop,2,`And` (1); `AND` (1),"expression operator, not translated"
+`Custom delimiters`,`Delimitadores personalizados`,ok,2,`Delimitadores personalizados` (2),
+`Geometry CRS`,`SRC de la geometría`,ok,2,`SRC de la geometría` (2),
+`Coordinate Reference System (CRS)`,`Sistema de referencia de coordenadas (SRC)`,ok,2,`Sistema de referencia de coordenadas (SRC)` (2),
+`Open Raster`,`Abrir ráster`,ok,2,`Abrir ráster` (2),
+`Add Point`,`Añadir punto`,check,2,`Add GCP Point` (1); `Add GCP point` (1),published left untranslated (Add GCP Point)
+`Mean error`,`Error medio`,ok,2,`Error medio` (2),
+`Start Georeferencing`,`Comenzar georreferenciado`,ok,2,`Comenzar georreferenciado` (1); `Comenzar Georreferenciado` (1),sentence case
+`Single symbol`,`Símbolo único`,ok,2,`Símbolo Único` (1); `Símbolo único` (1),
+`Choose Color`,`Seleccionar color`,check,2,`Seleccionar Color` (1); `Color` (1),published forms inconsistent
+`Histogram`,`Histograma`,ok,2,`Histograma` (2),
+`Load Values`,`Cargar valores`,ok,2,`Cargar valores` (2),
+`All Color Ramps`,`Todas las rampas de color`,ok,2,`Todas las rampas de color` (2),
+`Legend Format`,`Formato de leyenda`,check,2,`Tamaño de leyenda definido por datos` (1); `Leyendo` (1),published forms are misaligned noise
+`Fields and Values`,`Campos y valores`,ok,2,`Campos y Valores` (2),sentence case
+`All Unique`,`Todos únicos`,check,2,`Todos Únicos` (1); `Saint_Louis_flooded_areas` (1),one form is noise; QGIS es wording uncertain
+`Select Features`,`Seleccionar objetos espaciales`,ok,2,`Seleccionar objetos` (1); `Seleccionar objetos espaciales` (1),
+`Capture Polygon`,`Añadir polígono`,ok,2,`Añadir Polígono` (1); `Añadir polígono` (1),QGIS es name for Capture Polygon
+`Edit mode`,`Conmutar edición`,check,2,`Conmutar edición` (2),"English is prose ""Edit mode""; published used the button name"
+`Line`,`Línea`,check,2,`Cadena de líneas` (1); `Línea` (1),published Línea / Cadena de líneas
+`Whole number`,`Número entero`,check,2,`Entero (32 bit)` (1); `numero entero` (1),field type; published Entero (32 bit)/numero entero
+`New Shapefile Layer`,`Nueva capa de archivo Shape`,ok,2,`Nueva capa de archivo Shape...` (2),ellipsis removed (English has none)
+`All unique`,`Todos únicos`,check,2,`Todos únicos` (1); `All unique` (1),QGIS es wording uncertain
+`Matching Features`,`Objetos coincidentes`,check,2,`Objetos coincidentes` (2),
+`Extract (location)`,`Extraído (localización)`,check,2,`Extraído (localización)` (1); `Extraido (localización)` (1),default output layer name; published also Extraído (ubicación)
+`Remove layer`,`Eliminar capa`,ok,2,`Eliminar capa` (2),
+`Select features from`,`Seleccionar objetos de`,ok,2,`Seleccionar objetos de` (2),
+`Show all Features`,`Mostrar todos los objetos espaciales`,ok,2,`Mostrar todos los objetos espaciales` (2),
+`Equal Interval`,`Intervalo igual`,ok,2,`Intervalo igual` (1); `intervalo igual` (1),
+`Style Manager`,`Administrador de estilos`,ok,2,`Administrador de estilos` (1); `Administrador de estilos...` (1),
+`Import Items`,`Importar elementos`,ok,2,`Importar elementos` (1); `importar elementos` (1),
+`Page Properties`,`Propiedades de la página`,ok,2,`Propriedades des elemento` (1); `Propriedades de la página` (1),published typo Propriedades
+`Single labels`,`Etiquetas sencillas`,check,2,`Etiquetas sencillas` (2),"QGIS es may be ""Etiquetas individuales"""
+`Draw text buffer`,`Dibujar buffer de texto`,check,2,`Dibujar buffer de texto` (2),"QGIS es may use ""margen"" for buffer"
+`Expression string builder`,`Constructor de cadenas de expresión`,check,2,`Expression builder` (2),published left English (Expression builder)
+"`Move a Label, Diagram, or Callout`","`Mover una etiqueta, diagrama o llamada`",check,2,"`Mover una etiqueta, diagrama o leyenda` (2)","published ""leyenda"" for Callout; QGIS es likely ""llamada"""
+`Simple Marker`,`Marcador simple`,ok,2,`Marcador simple` (2),
+`Auto Update`,`Actualizar automáticamente`,check,2,`Auto actualizar` (2),published Auto actualizar
+`Add Scale bar`,`Añadir barra de escala`,ok,2,`Añadir Barra de escala` (2),sentence case
+`Add North Arrow`,`Añadir flecha de norte`,ok,2,`Añadir Flecha del Norte` (2),sentence case; published Añadir Flecha del Norte
+`Add picture`,`Añadir imagen`,ok,2,`Añadir Imagen` (2),sentence case
+`Lock Layers`,`Bloquear capas`,ok,2,`Bloquear capas` (2),
+`Move item content`,`Mover contenido del elemento`,ok,2,`Mover contenido del elemento` (2),
+`Item properties`,`Propiedades del elemento`,ok,2,`Propriedades del elemento` (2),published typo Propriedades
+`Export as Image`,`Exportar como imagen`,ok,2,`Exportar como imagen` (2),
+`Stroke Colour`,`Color de trazo`,check,2,`Color der marca` (1); `Color de marca` (1),"published Color de marca/der marca; QGIS es uses ""trazo"""
+`Stroke Width`,`Ancho de trazo`,check,2,`Anchura de marca` (2),"published Anchura de marca; QGIS es uses ""trazo"""
+`Fill Color`,`Color de relleno`,ok,2,`Color de relleno` (1); `Color de Relleno` (1),
+`Single marker`,`Marcador simple`,check,2,`single marker` (1); `Marcador simple` (1),"English ""Single marker"" may be a different label"
+`Symbol layer type`,`Tipo de capa de símbolo`,ok,2,`Tipo de capa del símbolo` (2),
+`Import items`,`Importar elementos`,ok,2,`Importar elemento(s)` (1); `Importar elementos` (1),
+`Symbology tab`,`Simbología`,check,2,`Simbología` (2),"English span includes ""tab""; Spanish only the tab name"
+`Singleband Gray`,`Gris monobanda`,ok,2,`Gris monobanda` (2),
+`Invert Colour Ramp`,`Invertir rampa de color`,ok,2,`Invertir rampa de color` (2),
+`Add image`,`Añadir imagen`,ok,2,`Añadir Imagen` (1); `Añadir imagen` (1),
+`Resize Mode`,`Modo de redimensionado`,ok,2,`Modo de redimensionado` (2),
+`Columns`,`Columnas`,ok,2,`Columna` (1); `Columnas` (1),
+`Count`,`Recuento`,check,2,`Número` (1); `Numéro` (1),statistic name; published Número/Numéro
+`Specific`,`Específico`,check,2,`Específico` (1); `Especifico` (1),published typo Especifico; context-dependent
+`Controlled by Atlas`,`Controlado por atlas`,ok,2,`Controlado por Atlas` (2),
+`All Style Categories`,`Todas las categorías de estilo`,ok,2,`Todo las categorías de estilo` (2),published grammar error Todo las
+`Geometry Definition`,`Definición de geometría`,ok,2,`.../module_5_ex_7_data_cleansing/data/input/` (1); `Definición de geometría` (1),one form is noise
+`Reproject layer`,`Reproyectar capa`,ok,2,`Reproyectar capa` (2),
+`Create a new field`,`Crear un campo nuevo`,ok,2,`Crear un campo nuevo` (2),
+`Join Layer`,`Capa a unir`,check,2,`Comparando con` (1); `Capa unida` (1),published forms noisy (Comparando con / Capa unida)
+`intersects`,`intersecan`,ok,2,`intersecan` (1); `intersects` (1),geometric predicate
+`Join attributes by field value`,`Unir atributos por valor de campo`,ok,2,`Unir atributos por valor de campo` (2),
+`Legend items`,`Elementos de la leyenda`,ok,2,`elementos de la leyenda` (2),capitalised
+`Auto update`,`Actualizar automáticamente`,check,2,`Auto actualizar` (2),published Auto actualizar
+`Raster Layer`,`Capa ráster`,ok,2,`Capa ráster` (1); `Raster Layer` (1),
+`Join attribute by location (summary)`,`Unir atributos por localización (resumen)`,ok,2,`Unir atributos por localización (resumen)` (1); `caja de herramientas` (1),one form is noise
+`Overlay Layer`,`Capa de superposición`,ok,2,`Capa de superposición` (2),
+`Create points layer from table`,`Crear capa de puntos a partir de tabla`,ok,2,`Crear capa de puntos a partir de tabla` (2),
+`Table field`,`Campo de la tabla`,ok,2,`Campo de la tabla` (1); `Campo de table` (1),published typo Campo de table
+`Table field 2`,`Campo de la tabla 2`,ok,2,`Campo de tabla 2` (2),aligned with Campo de la tabla
+`Run Model`,`Ejecutar modelo`,ok,2,`Ejecutar Modelo` (2),sentence case
+`Join Attributes by Field Value`,`Unir atributos por valor de campo`,ok,2,`Unir atributos por valor de campo` (2),
+`Description`,`Descripción`,ok,2,`Descripción` (2),
+`Filter…`,`Filtro…`,ok,2,`Filtro…` (2),
+`Only update selected features`,`Actualizar solo los objetos seleccionados`,check,2,`Actualizar solo las entidades seleccionadas` (2),"published ""entidades""; course otherwise uses objetos"
+`Assign Projection`,`Asignar proyección`,ok,2,`Asignar proyección` (2),
+`Color Ramp`,`Rampa de color`,ok,2,`Rampa de color` (2),
+`Add Layers`,`Añadir capa`,check,2,`Añadir capa` (1); `Añadir capa(s)` (1),English plural; published Añadir capa / Añadir capa(s)
+`Select by Expression`,`Seleccionar por expresión`,ok,2,`Seleccionar por expresión` (2),
+`Join layer`,`Capa a unir`,check,2,`Comparando con` (2),published form is noise (Comparando con)
+`New Empty Project`,`Nuevo proyecto vacío`,ok,1,`Proyecto nuevo vacío` (1),word order; published Proyecto nuevo vacío
+`Save As...`,`Guardar como...`,ok,1,`Guardar como...` (1),
+`Recent Projects`,`Proyectos recientes`,ok,1,`Proyectos recientes` (1),
+`Project Template`,`Plantilla de proyecto`,check,1,`Proyecto Nuevo` (1),published form is noise
+`Plugin`,`Complemento`,check,1,`Complementos` (1),singular; published Complementos
+`Canvas Extent`,`Extensión del lienzo`,ok,1,`Extensión de capa` (1),published forms of Canvas/Layer Extent were swapped
+`Layer Extent`,`Extensión de capa`,ok,1,`Extensión del lienzo ` (1),published forms of Canvas/Layer Extent were swapped
+`Zoom To Feature`,`Zoom al objeto espacial`,check,1,`Zoom a objeto` (1),published Zoom a objeto
+`Zoom to Selection`,`Zoom a la selección`,ok,1,`Zoom a la Selección` (1),sentence case
+`Save only selected features`,`Guardar solo los objetos seleccionados`,check,1,`Guardar objetos seleccionados como...` (1),published form is a different label
+`Move selected features to the top`,`Mover la selección arriba del todo`,check,1,`Mover la selección arriba del todo` (1),
+`Save Selected Features as...`,`Guardar objetos seleccionados como...`,ok,1,`Guardar objetos seleccionados como...` (1),
+`Search QMS`,`Search QMS`,check,1,`Search NextGIS QMS` (1),"plugin label, likely untranslated"
+`Identify Features`,`Identificar objetos espaciales`,ok,1,`Identificar objetos espaciales` (1),
+`Add Vector Layer...`,`Añadir capa vectorial...`,ok,1,`Añadir capa vectorial...` (1),
+`Add vector layer`,`Añadir capa vectorial`,ok,1,`Añadir capa vectorial` (1),
+`Save Features As..`,`Guardar objetos como...`,check,1,`Guardar objetos seleccionados como...` (1),"English "".."" typo; published used the Selected Features label"
+`Add Delimited text Layer`,`Añadir capa de texto delimitado`,ok,1,`Añadir capa de texto delimitado` (1),
+`Custom delimiter`,`Delimitadores personalizados`,check,1,`Delimitadores personalizados` (1),English singular
+`Tab`,`Tabulador`,ok,1,`Tabulador` (1),
+`Point coordinates`,`Coordenadas del punto`,ok,1,`Coordenadas del punto` (1),
+`Current CRS`,`SRC actual`,ok,1,`SRC actual` (1),
+`linear`,`Lineal`,check,1,`lineal` (1),transformation type; capitalisation as in UI
+`polynomial`,`Polinomial`,check,1,`polinomial` (1),transformation type; capitalisation as in UI
+`Create new Shapefile Layer`,`Nueva capa de archivo Shape`,check,1,`Nueva capa de archivo Shape...` (1),ellipsis removed; English wording differs from menu
+`File Name`,`Nombre de archivo`,ok,1,`Nombre de archivo` (1),
+`Geometry Type`,`Tipo de geometría`,ok,1,`Tipo de geometría` (1),
+`New field`,`Nuevo campo`,ok,1,`Nuevo campo` (1),
+`Add to field list`,`Añadir a la lista de campos`,ok,1,`Añadir a la lista de campos` (1),
+`Select Feature by Polygon`,`Seleccionar objetos espaciales por polígono`,ok,1,`Seleccionar objetos espaciales por polígono` (1),
+`Select Feature by Freehand`,`Seleccionar objetos espaciales a mano alzada`,ok,1,`Seleccionar objetos especiales a mano alzada` (1),published typo especiales
+`Select Feature by Radius`,`Seleccionar objetos espaciales por radio`,ok,1,`Seleccionar objetos espaciales por radio` (1),
+`Select Feature(s) by Polygon`,`Seleccionar objetos espaciales por polígono`,ok,1,`Seleccionar objetos espaciales por polígono` (1),
+`Select Features by Expression`,`Seleccionar objetos espaciales por expresión`,check,1,`Seleccionar por expresión` (1),published shortened to Seleccionar por expresión
+`Show Values`,`Mostrar valores`,ok,1,`Mostrar valores` (1),
+`10 Samples`,`10 muestras`,check,1,`10 Muestras` (1),sentence case
+`edit mode`,`Conmutar edición`,check,1,`Conmutar edición` (1),"English is prose ""edit mode"""
+`Digitizing`,`Digitalización`,ok,1,`Digitalización` (1),
+`Advanced Digitizing`,`Digitalización avanzada`,ok,1,`Digitalización avanzada` (1),
+`File encoding`,`Codificación de archivo`,ok,1,`Codificación de archivo` (1),
+`Decimal Number`,`Decimal (doble)`,check,1,`Decimal (doble)` (1),field type; label depends on QGIS version
+`Date`,`Fecha`,ok,1,`Fecha` (1),
+`Go to [Your coordinates] (EPSG 4326: WGS 84)`,`Ir a [sus coordenadas] (EPSG 4326: WGS 84)`,drop,1,`Ir a coordenada` (1),placeholder text; published form is a different label
+`Georeferencer`,`Georreferenciador`,ok,1,`Georrefernciador` (1),published typo Georrefernciador
+`Add value from display`,`Añadir valores de la visualización`,check,1,`Añadir valores de la visualización` (1),
+`Extracted`,`Extraído`,check,1,`Extraído (ubicación)` (1),output layer name; published Extraído (ubicación)
+`Save to File...`,`Guardar a archivo...`,check,1,`Guardar a archivo` (1),ellipsis kept; see Save to File
+`Field and values`,`Campos y valores`,ok,1,`Campos y valores` (1),
+`Extract by attribute`,`Extraer por atributo`,ok,1,`Extraer por atributo` (1),
+`Selection attribute`,`Atributo de selección`,ok,1,`Atributo de seleccíon` (1),published typo seleccíon
+`Operator`,`Operador`,ok,1,`Operador` (1),
+`Extracted (attribute)`,`Extraído (atributo)`,ok,1,`Extraído (atributo)` (1),default output layer name
+`Text Data`,`Texto`,check,1,`Texto (cadena)` (1),"published Texto (cadena); English ""Text Data"" ambiguous"
+` Borno_affected_communities_point Feature Attribute`,`Borno_affected_communities_point Feature Attribute`,drop,1,`Borno_affected_communities_point Feature Attribute` (1),layer name in dialog title
+`Duplicate Layer`,`Duplicar capa`,ok,1,`Duplicar capa` (1),
+`simple fill`,`Relleno simple`,ok,1,`Relleno simple` (1),
+`Fill style`,`Estilo de relleno`,ok,1,`Estilo de relleno` (1),
+`No Brusch`,`Sin pincel`,check,1,`Sin relleno` (1),"English typo ""Brusch""; published Sin relleno; QGIS es ""Sin pincel"""
+`Stroke Color`,`Color de trazo`,check,1,`Color de marca` (1),published Color de marca
+`Stroke width`,`Ancho de trazo`,check,1,`Anchura de marca` (1),published Anchura de marca
+`Clipped`,`Cortado`,ok,1,`Cortado` (1),default output layer name
+`Zoom Map to selected rows`,`Zoom del mapa a las filas seleccionadas`,check,1,`Acercar el mapa a las filas seleccionadas` (1),published Acercar el mapa a las filas seleccionadas
+`Intersect`,`Intersecan`,check,1,`Intersecan` (1),predicate vs algorithm Intersección
+`Extracted (location)`,`Extraído (ubicación)`,check,1,`Extraído (ubicación)` (1),output layer name; inconsistent with Extraído (localización)
+`Save to Geopackage`,`Guardar en GeoPackage`,ok,1,`Guardar en GeoPackage` (1),
+`Add Point Feature`,`Añadir punto`,check,1,`Añadir punto` (1),"QGIS es may be ""Añadir objeto espacial de punto"""
+`Favourites`,`Favoritos`,ok,1,`Favoritos` (1),
+`All Symbols`,`Todos los símbolos`,ok,1,`Todo los símbolos` (1),published grammar error Todo los
+`Results`,`Resultados`,check,1,`results` (1),probably a folder name
+`Calculate histogram`,`Calcular histograma`,check,1,`Cargar valores` (1),published form is noise
+`Classes`,`Clases`,ok,1,`Clases` (1),
+`Save Style…`,`Guardar estilo…`,ok,1,`Guardar estilo` (1),ellipsis added to match English
+`Refresh Table Data`,`Refrescar tabla de datos`,check,1,`Refrescar tabla de datos` (1),
+`Attributes…`,`Atributos…`,ok,1,`Atributos…` (1),
+`Clear`,`Limpiar`,ok,1,`Limpiar` (1),
+`Rule-based Labeling`,`Etiquetado basado en reglas`,ok,1,`Etiquetado basado en reglas` (1),
+`Filter`,`Filtro`,ok,1,`Filtro` (1),
+`Overview`,`Vista general`,check,1,`Vistas generales` (1),published Vistas generales
+`Add XYZ-Layer...`,`Añadir capa XYZ...`,ok,1,`Añadir capa XYZ...` (1),
+`Digitising Toolbar`,`Digitalización`,ok,1,`Digitalización` (1),
+`Styling Panel`,`Estilo de capas`,check,1,`Panel Estilo de Capas ` (1),QGIS es panel title; published Panel Estilo de Capas
+`centroids`,`centroides`,check,1,`centroides` (1),lowercase prose
+`Single-Symbol`,`Símbolo único`,ok,1,`Símbolo Único` (1),
+`Singleband Pseudocolour`,`Pseudocolor monobanda`,ok,1,`Pseudocolor monobanda` (1),
+`Singleband Pseudocolor`,`Pseudocolor monobanda`,ok,1,`monobanda pseudocolor` (1),word order fixed
+`Create New Color Ramp`,`Crear nueva rampa de color`,ok,1,`Crear nueva rampa de color` (1),
+`Add map`,`Añadir mapa`,ok,1,`Añadir mapa` (1),
+`Add Label`,`Añadir etiqueta`,ok,1,`Añadir etiquetas` (1),singular as in English
+`Scale`,`Escala`,ok,1,`Escala` (1),
+`Add scale bar`,`Añadir barra de escala`,ok,1,`Añadir Barra de escala` (1),
+`Lock layers`,`Bloquear capas`,ok,1,`Bloquear capas` (1),
+`Map frame`,`Marco de mapa`,check,1,`Marco de mapa` (1),
+`Save as template`,`Guardar como plantilla`,ok,1,`Guardar como plantilla` (1),
+`Atlas Toolbar`,`Barra de herramientas Atlas`,check,1,`Panel Atlas` (1),published Panel Atlas
+`Atlas Settings`,`Configuración del atlas`,check,1,`Atlas` (1),published Atlas
+`Generate an Atlas`,`Generar un atlas`,ok,1,`Generar un atlas` (1),
+`Coverage Layer`,`Capa de cobertura`,ok,1,`Capa cobertura` (1),published Capa cobertura
+`Page Name`,`Nombre de página`,ok,1,`Nombre de página` (1),
+`Copy Style`,`Copiar estilo`,ok,1,`Copiar estilos` (1),singular
+`Paste Style`,`Pegar estilo`,ok,1,`Pegar estilo` (1),
+`Save Style`,`Guardar estilo`,ok,1,`Guardar estilo` (1),
+"`PROVINCE & DISTRICT, BURNT BRICKS, MUD`",`Data`,drop,1,`Data` (1),data value; published form misaligned
+`MATERIAL USED FOR WALLS`,`Ok`,drop,1,`Ok` (1),data value; published form misaligned
+`Province & District`,`ADM2_EN`,drop,1,`ADM2_EN` (1),data/field value; published form misaligned
+`Join Type`,`Tipo de unión`,ok,1,`Tipo de unión` (1),
+`Take attributes of the feature with largest overlap only (one-to-one)`,`Tomar atributos del objeto con el traslape más grande solamente (uno-a-uno)`,check,1,`Toma atributos del objeto con el traslape más grande solamente (uno-a-uno)` (1),published Toma; QGIS es wording uncertain
+`Save file as`,`Guardar archivo como`,ok,1,`Guardar archivo como` (1),
+`join type`,`Tipo de unión`,ok,1,`Tipo de unión` (1),
+`Take attributes of the first matching feature only (one-to-one)`,`Tomar solo los atributos del primer objeto coincidente (uno a uno)`,check,1,`Tomar solo los atributos del primer objeto coincidente (uno a uno)` (1),
+`Decimal Number(real)`,`Número decimal (real)`,ok,1,`Número decimal (real)` (1),
+`Joins`,`Uniones`,ok,1,`Uniones` (1),
+`Join Field`,`Campo de unión`,check,1,`Unir campo` (1),published Unir campo (verb)
+`Save feature as`,`Guardar objetos como`,check,1,`Guardar objetos como` (1),
+`Toggle editing mode `,`Conmutar edición`,ok,1,`Conmutar edición` (1),
+`Delete field`,`Borrar campo`,ok,1,`Borrar campo` (1),
+`Extract all`,`Extraer todo`,check,1,`Extraer Todo` (1),"Windows Explorer label, not QGIS"
+`Extract`,`Extraer`,check,1,`Extraer` (1),"Windows Explorer label, not QGIS"
+`Attribute Table”`,`Tabla de atributos`,check,1,`Abrir tabla de atributos` (1),stray quote in English; published Abrir tabla de atributos
+`Input Layer 2`,`Capa de entrada 2`,check,1,`Comparando con` (1),published form is noise
+`Field to summarise`,`Campos a resumir`,check,1,`Campos a resumir` (1),
+`Summaries to calculate`,`Resúmenes a calcular`,ok,1,`Resúmenes a calcular` (1),
+`Distance`,`Distancia`,ok,1,`Distancia` (1),
+`Merge vector layer`,`Unir capas vectoriales`,ok,1,`Unir capas vectoriales` (1),
+`Symmetrical difference`,`Diferencia simétrica`,ok,1,`Diferencia simétrica` (1),
+`Symmetrical Difference`,`Diferencia simétrica`,ok,1,`Diferencia simétrica` (1),
+`X Field`,`Campo X`,ok,1,`Campo X` (1),
+`Y Field`,`Campo Y`,ok,1,`Campo Y` (1),
+`Points from Table`,`Puntos a partir de tabla`,check,1,`Puntos a partir de tabla` (1),
+`Count points in polygon`,`Contar puntos en polígono`,ok,1,`Contar puntos en un polígono` (1),QGIS es algorithm name
+`Polygons`,`Polígonos`,ok,1,`Polígonos` (1),
+`Point Input`,`Puntos`,check,1,`Puntos` (1),published form shortened
+`File`,`Archivo`,check,1,`Archivo` (1),context-dependent
+`Save As.`,`Guardar como...`,check,1,`Guardar como...` (1),"English ""Save As."" truncated ellipsis"
+`Add Delimited Text`,`Añadir capa de texto delimitado`,check,1,`Añadir capa de texto delimitado` (1),English shortened label
+`File Fromat`,`Formato de archivo`,ok,1,`Formato de archivo` (1),English typo Fromat
+`Custom delimters`,`Delimitadores personalizados`,ok,1,`Delimitadores personalizados` (1),English typo delimters
+`Semicolon`,`Punto y coma`,ok,1,`Punto y coma` (1),
+`No geometry`,`Sin geometría`,check,1,`Ninguna geometría (tabla solo de atributos)` (1),published full label Ninguna geometría (tabla solo de atributos)
+`Input layer 2`,`Capa de entrada 2`,ok,1,`Capa de entrada 2` (1),
+`Graduate`,`Graduado`,ok,1,`Graduado` (1),
+`Pretty Breaks`,`Cortes bonitos`,check,1,`Aceptar` (1),published form is noise (Aceptar); QGIS es wording uncertain
+`Aggregate`,`Agregar`,ok,1,`Agregar` (1),algorithm name
+`Vector Geometry`,`Geometría vectorial`,check,1,`Geometría` (1),published Geometría
+`Group by Expression`,`Agrupar por expresión`,ok,1,`Agrupar por expresión` (1),
+`Add delimited text layer...`,`Añadir capa de texto delimitado...`,ok,1,`Añadir capa de texto delimitado...` (1),
+`Aggregated`,`Agregado`,ok,1,`Agregado` (1),default output layer name
+`Layer 2 fields to copy`,`Campos de la capa 2 a copiar`,check,1,`Campo de la capa 2 a copiar` (1),published singular Campo
+`Joined Layer`,`Capa unida`,ok,1,`Capa unida` (1),
+`Clip Raster by Mask Layer`,`Cortar ráster por capa de máscara`,ok,1,`Cortar ráster por capa de máscara` (1),
+`result`,`/results/`,drop,1,`/results/` (1),folder/file name
+`Quantile`,`Conteo igual (cuantil)`,ok,1,`Conteo igual (cuantil)` (1),QGIS es classification name
+`Natural Breaks`,`Rupturas naturales`,check,1,`Rupturas Naturales` (1),"QGIS es may be ""Cortes naturales (Jenks)"""
+`Region`,"`""Indirectly Affected"" / (""Total""/100)`",drop,1,"`""Indirectly Affected"" / (""Total""/100)` (1)",misaligned with an expression
+`Dissolve`,`Disolver`,ok,1,`Disolver` (1),
+`Discard records that could not be joined`,`Descartar registros que no se pudieron unir`,ok,1,`Descartar registros que no se pudieron unir` (1),
+`Save Selected Features As...`,`Guardar objetos seleccionados como...`,ok,1,`Guardar objetos seleccionados como...` (1),
+`Fix geometries`,`Corregir geometrías`,ok,1,`Corregir geometrías` (1),
+`within`,`están dentro`,check,1,`están dentro` (1),"English lacks ""are"""
+`Model Properties`,`Propiedades del modelo`,ok,1,`Propriedades del modelo` (1),published typo Propriedades
+`Cyclone Trigger Tools`,`Herramientas de Activación Ante Ciclones`,drop,1,`Herramientas de Activación Ante Ciclones` (1),"model group name, project-specific"
+`models`,`modelos`,drop,1,`modelos` (1),folder name
+`Reprojecter la couche de trajectoire du cyclone a EPSG : 29738`,`Reprojectar la capa de la trayectoria del ciclón a EPSG : 29738`,drop,1,`Reprojectar la capa de la trayectoria del ciclón a EPSG : 29738` (1),custom model step name (French source)
+`Mettre en mémoire tampon la couche Cyclone reprojetée`,`Generar un buffer de la capa de ciclón reproyectada`,drop,1,`Generar un buffer de la capa de ciclón reproyectada` (1),custom model step name (French source)
+`Reprojecter le tampon vers EPSG:4326`,`Reprojectar el buffer al SRC EPSG:4326`,drop,1,`Reprojectar el buffer al SRC EPSG:4326` (1),custom model step name (French source)
+`Découper la couche raster de population pour l'étendre au tampon Cyclon`,`Cortar la capa ráster de población para ajustarla al buffer del ciclón`,drop,1,`Cortar la capa ráster de población para ajustarla al buffer del ciclón` (1),custom model step name (French source)
+`Calcul de la population exposée aux cyclones par district`,`Cálculo de la población expuesta a los ciclones por distrito`,drop,1,`Cálculo de la población expuesta a los ciclones por distrito` (1),custom model step name (French source)
+`Save As…`,`Guardar Modelo Como`,drop,1,`Guardar Modelo Como` (1),custom model step name (French source)
+`Comptez le nombre d'établissements de santé dans chaque district.`,`Contar el número de centros de salud en cada distrito`,drop,1,`Contar el número de centros de salud en cada distrito` (1),custom model step name (French source)
+`Comptez le nombre d'établissements de education dans chaque district`,`Contar el número de establecimientos educativos en cada distrito`,drop,1,`Contar el número de establecimientos educativos en cada distrito` (1),custom model step name (French source)
+`Compter les établissements de santé touchés par district`,`Conteo de centros sanitarios afectados por Admin 2`,drop,1,`Conteo de centros sanitarios afectados por Admin 2` (1),custom model step name (French source)
+`Compter les établissements education touchés par district`,`Contar los establecimientos educativos afectados por distrito`,drop,1,`Contar los establecimientos educativos afectados por distrito` (1),custom model step name (French source)
+`Calculer le pourcentage d’établissements de santé touchés par district`,`Calcular el porcentaje de centros de salud afectados por distrito`,drop,1,`Calcular el porcentaje de centros de salud afectados por distrito` (1),custom model step name (French source)
+`Calculer le pourcentage d’établissements d’éducation touchés par district`,`Calcular el porcentaje de establecimientos educativos afectados por distrito`,drop,1,`Calcular el porcentaje de establecimientos educativos afectados por distrito` (1),custom model step name (French source)
+`Joindre santé et éducation dans une seule couche par ADM2`,`Unir datos de salud y educación en una sola capa por ADM2.`,drop,1,`Unir datos de salud y educación en una sola capa por ADM2.` (1),custom model step name (French source)
+`Joindre les données de population avec les indicateurs santé et éducation`,`Unir los datos de población con los indicadores de salud y educación`,drop,1,`Unir los datos de población con los indicadores de salud y educación` (1),custom model step name (French source)
+`Export to spreadsheet`,`Exportar a hoja de cálculo`,ok,1,`Exportar a hoja de cálculo` (1),
+"`Exporter les données de population, d'éducation et de santé dans un seul tableau`","`Exportar los datos de población, educación y salud en una sola tabla`",drop,1,"`Exportar los datos de población, educación y salud en una sola tabla` (1)",custom model step name (French source)
+`Vector Layer`,`Capa vectorial`,ok,1,`Capa vectorial` (1),
+`Model input`,`Entrada del modelo`,check,1,`Usando entrada del modelo` (1),published Usando entrada del modelo
+`Algorithm output`,`Salida del algoritmo`,ok,1,`Salida del algoritmo` (1),
+`Add Group Box`,`Añadir caja de grupo`,check,1,`Añadir capa de grupo` (1),published Añadir capa de grupo (wrong)
+`Save Features As…`,`Guardar objetos como…`,check,1,`Guardar elementos como…` (1),published elementos; course uses objetos
+`Load Style…`,`Cargar estilo…`,ok,1,`Cargar estilo…` (1),
+`Merge Vector Layers`,`Unir capas vectoriales`,ok,1,`Unir capas vectoriales (Merge Vector Layers)` (1),removed English gloss
+`Invert Feature Selection`,`Invertir selección de objetos espaciales`,check,1,`Invertir selección` (1),published Invertir selección
+`Invert Selection`,`Invertir selección`,ok,1,`Invertir selección` (1),
+`zip.`,`zip`,drop,1,`zip` (1),file extension
+`Mauritius`,` Mauritius`,drop,1,` Mauritius` (1),place name
+`Show all features`,`Mostrar todos los objetos espaciales`,ok,1,`Mostrar todos los objetos espaciales` (1),
+`Add Field`,`Añadir campo`,check,1,`Campo nuevo` (1),published Campo nuevo
+`Comment`,`Comentario`,check,1,`Tipo` (1),published form is noise (Tipo)
+`Save model as`,`Guardar modelo como`,ok,1,`Guardar modelo como` (1),
+`Open Model`,`Abrir modelo`,ok,1,`Abrir modelo` (1),
+`Algorithm Output`,`Salida del algoritmo`,ok,1,`Salida del algoritmo` (1),
+`Run model`,`Ejecutar modelo`,ok,1,`Ejecutar modelo` (1),
+`Browser Panel`,`Navegador`,check,1,`Navegador` (1),panel title is Navegador; English says Browser Panel
+`New Connection`,`Conexión nueva`,check,1,`Conexión nueva...` (1),"ellipsis removed; QGIS es ""Nueva conexión"" possible"
+`Zoom to Layer`,`Zoom a la capa`,check,1,`Zoom a la capa(s)` (1),published Zoom a la capa(s)
+`Layers`,`Capas`,check,1,`Panel Capas` (1),published Panel Capas
+`ok`,`Aceptar`,check,1,`Hacer permanente` (1),published form is noise (Hacer permanente)
+`Processing Tools`,`Herramientas de procesos`,check,1,`Processing` (1),published untranslated Processing
+`Manage and install Plugins`,`Administrar e instalar complementos`,ok,1,`Administrar e instalar complementos` (1),
+`Fix Geometries`,`Corregir geometrías`,ok,1,`Corregir geometrías` (1),
+`Vector General`,`Vectorial general`,check,1,`Vector general` (1),QGIS es toolbox group name uncertain
+`Options`,`Opciones`,ok,1,`Opciones` (1),
+`CRS Handling`,`Manejo de SRC`,ok,1,`Manejo de SRC` (1),
+`CRS for projects`,`SRC para proyectos`,ok,1,`SRC para proyectos` (1),
+`Use CRS from first layer added`,`Usar SRC de la primera capa añadida`,ok,1,`Usar SRC de la primera capa añadida` (1),
+`CRS for layers`,`SRC para capas`,ok,1,`SRC para capas` (1),
+`Prompt for CRS`,`Preguntar SRC`,ok,1,`Preguntar SRC` (1),
+`Digitisation Toolbar`,`Digitalización`,ok,1,`Digitalización` (1),
+`Decimal number`,`Número decimal`,check,1,`numero decimal` (1),field type; published numero decimal
+`Maximum Length`,`Longitud máxima`,check,1,`Longitud` (1),published Longitud
+`Advanced Digitisation Toolbar`,`Digitalización avanzada`,ok,1,`Digitalización avanzada` (1),
+`dissolve`,`Disolver`,check,1,`Disolver` (1),lowercase prose
+`intersection`,`Intersección`,check,1,`Intersección` (1),lowercase prose
+`Record and Fields Options`,`Opciones de registros y campos`,ok,1,`Opciones de registros y campos` (1),
+`Move To Top`,`Mover arriba del todo`,check,1,`Zoom a la capa(s)` (1),published form is noise
+`Rename Layer`,`Renombrar capa`,check,1,`Mover arriba` (1),published form is noise (Mover arriba)
+`map frame`,`Marco de mapa`,check,1,`Marco` (1),lowercase prose; published Marco
+`Manage and Install Plugins`,`Administrar e instalar complementos`,ok,1,`Administrar e instalar complementos` (1),
+`And`,`AND`,drop,1,`AND` (1),expression operator
+`Or`,`OR`,drop,1,`OR` (1),expression operator
+`Save selected features as..`,`Guardar objetos seleccionados como...`,check,1,`Guardar objetos seleccionados como...` (1),"English "".."" typo"
+"`""Value""`",`Valor`,drop,1,`Valor` (1),field name
+`Rule-based Labelling`,`Etiquetado basado en reglas`,ok,1,`Etiquetas basado en reglas` (1),published Etiquetas basado
+`label toolbar`,`Etiquetas`,check,1,`Etiqueta` (1),prose; published Etiqueta
+`styling panel`,`Estilo de capas`,check,1,`Estilo de capas` (1),prose
+`Singleband pseudocolour`,`Pseudocolor monobanda`,ok,1,`Pseudocolor monobanda` (1),
+`Render type`,`Tipo de renderizador`,check,1,`Gris monobanda` (1),published form is noise
+`Hillshade`,`Sombreado`,check,1,`Mapa de sombras (Hillshade)` (1),published Mapa de sombras (Hillshade)
+`import items`,`Importar elementos`,check,1,`Importar elementos` (1),lowercase prose
+`plugin`,`Complemento`,check,1,`Complementos` (1),lowercase prose
