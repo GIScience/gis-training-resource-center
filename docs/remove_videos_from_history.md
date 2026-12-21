@@ -31,9 +31,11 @@ git push --force --tags
 
 - [ ] Delete your old local clones and clone again. Don't push from an old clone.
 - [ ] Delete and recreate the open branches/PRs you saved before.
-- [ ] Jenkins: wipe the workspaces of the multibranch job once. The tags have new hashes, so the release tags may build once more.
+- [ ] Jenkins: the force push triggers one build of `main`. Tag builds are manual, so the old tags aren't rebuilt; build only the next release tag as usual.
+- [ ] Jenkins cleanup (IT): delete the workspaces of the multibranch job on the worker, the git caches on the controller (`$JENKINS_HOME/caches/git-*`), and the Docker build cache on the worker (`docker builder prune`). Jenkins clones again (about 0.5 GB) on the next build.
 - [ ] Check a fresh clone: `git clone https://github.com/GIScience/gis-training-resource-center.git` downloads about 0.5 GB.
-- [ ] The size GitHub shows may stay large for a while. If it doesn't go down, ask GitHub Support to remove unreachable objects.
+- [ ] The size GitHub shows may stay large, because old PRs keep their commits (`refs/pull/N`). Clones are small anyway, so this can be ignored. Asking GitHub Support to remove unreachable objects would shrink it, but can break old commit links and the diffs of old PRs.
+- Issues, PR discussions and releases are not affected (they aren't stored in git). Commit links in old comments point to the old hashes.
 - [ ] Contributors with a fork: delete the fork and fork again.
 
 ## Old clones and old forks
