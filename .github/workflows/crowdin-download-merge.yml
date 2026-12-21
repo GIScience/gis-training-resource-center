@@ -117,9 +117,41 @@ jobs:
         run: |
           set -euo pipefail
 
+          test -f scripts/localisation/okapi_myst.sh
           test -f scripts/localisation/okf_markdown@MyST.fprm
           test -f crowdin.yml
           test -d content/en
+
+      # The Crowdin CLI only downloads translations for source files that exist locally (the
+      # source pattern in crowdin.yml). Generate them the same way Crowdin Sync and Merge does,
+      # but don't upload or commit them.
+      - name: Generate local source XLIFF for the download
+        run: |
+          set -euo pipefail
+
+          rm -rf localisation/xliff/sources
+          mkdir -p localisation/xliff/sources
+
+          bash scripts/localisation/okapi_myst.sh \
+            pre \
+            ./content/en \
+            ./scripts/localisation/okf_markdown@MyST.fprm \
+            "${{ inputs.target_language }}"
+
+          find ./content/en -type f -name "*.xlf" -print0 \
+            | while IFS= read -r -d '' xlf_file; do
+                target_path="localisation/xliff/sources/${xlf_file#./content/en/}"
+                mkdir -p "$(dirname "$target_path")"
+                mv "$xlf_file" "$target_path"
+              done
+
+          count="$(find localisation/xliff/sources -type f -name "*.xlf" | wc -l)"
+          echo "Generated source XLIFF files: $count"
+
+          if [ "$count" -eq 0 ]; then
+            echo "No source XLIFF files were generated."
+            exit 1
+          fi
 
       - name: Prepare translated XLIFF working folders
         run: |
@@ -467,6 +499,7 @@ jobs:
           sudo rm -rf localisation/xliff/translations
           sudo rm -rf localisation/xliff/merge
           sudo rm -f localisation/xliff/failed-merges.txt
+          rm -rf localisation/xliff/sources
 
       # Preview: commit to l10n-preview-<lang> and force-push it, without a PR.
       - name: Push preview branch
