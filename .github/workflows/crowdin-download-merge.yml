@@ -27,6 +27,15 @@ on:
         default: "main"
         type: string
 
+      # Preview: take every translation, approved or not, and fill untranslated strings and pages
+      # with the English source. The result goes to the branch l10n-preview-<lang> (no PR), for a
+      # local preview build. The branch is overwritten on every preview run.
+      preview:
+        description: "Preview: include unapproved translations, use English for untranslated text, push to l10n-preview-<lang> without a PR"
+        required: false
+        default: false
+        type: boolean
+
 permissions:
   contents: write
   pull-requests: write
@@ -134,7 +143,10 @@ jobs:
           mkdir -p localisation/xliff/translations
           mkdir -p localisation/xliff/merge
 
-      - name: Download approved translated XLIFF from Crowdin
+      # The action passes the skip/approved flags only when an input is true. Otherwise the
+      # project defaults on Crowdin apply (approved only, skip untranslated strings and files).
+      # Preview mode overrides them with explicit --no-* flags.
+      - name: Download translated XLIFF from Crowdin
         uses: crowdin/github-action@v2
         with:
           config: crowdin.yml
@@ -147,8 +159,8 @@ jobs:
 
           skip_untranslated_strings: false
           skip_untranslated_files: false
-          export_only_approved: true
-          download_translations_args: "--verbose"
+          export_only_approved: ${{ !inputs.preview }}
+          download_translations_args: ${{ inputs.preview && '--verbose --no-export-only-approved --no-skip-untranslated-strings --no-skip-untranslated-files' || '--verbose' }}
 
           push_sources: false
           push_translations: false
@@ -191,6 +203,7 @@ jobs:
           set -euo pipefail
 
           LANG="${{ inputs.target_language }}"
+          PREVIEW="${{ inputs.preview }}"
           CONFIG="./scripts/localisation/okf_markdown@MyST.fprm"
           SOURCE_LANG="en"
 
@@ -310,6 +323,18 @@ jobs:
               target_path="$TARGET_ROOT/$relative_source_dir/$target_md_name"
             fi
 
+            # Preview downloads every file, also those with nothing translated on Crowdin. Don't
+            # replace a translated page in the repo with what is only the English source.
+            if [ "$PREVIEW" = "true" ] \
+              && [ -f "$target_path" ] \
+              && ! awk 'NR <= 20 && /translation_placeholder: true/ { found = 1; exit } END { exit !found }' "$target_path" \
+              && diff -q -w -B "$merged_md" "$source_md" > /dev/null; then
+              echo "Kept existing page (nothing translated on Crowdin):"
+              echo "  $target_path"
+              rm -f "$merged_md"
+              continue
+            fi
+
             mkdir -p "$(dirname "$target_path")"
             mv "$merged_md" "$target_path"
 
@@ -353,6 +378,24 @@ jobs:
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
+      # Inline code spans (`Layer`, `OK`) are locked in Crowdin, so merged pages keep the English
+      # QGIS labels. Swap them for the translated labels in localisation/terminology/ui_terms.csv.
+      - name: Translate UI labels in translated Markdown
+        run: |
+          set -euo pipefail
+
+          python3 scripts/localisation/apply_ui_terms.py \
+            --lang "${{ inputs.target_language }}" \
+            | tee "$RUNNER_TEMP/ui-terms.txt"
+
+          {
+            echo "## UI labels"
+            echo ""
+            echo '```'
+            cat "$RUNNER_TEMP/ui-terms.txt"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
       # Pages that aren't translated yet get a placeholder that links to the English page.
       # The merge above has already replaced the placeholders of newly translated pages.
       - name: Create placeholder pages
@@ -369,6 +412,24 @@ jobs:
             echo ""
             echo '```'
             cat "$RUNNER_TEMP/placeholders.txt"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # The translated menu follows the English one and lists only translated pages.
+      - name: Update table of contents
+        run: |
+          set -euo pipefail
+
+          python3 scripts/localisation/update-translated-toc.py \
+            --lang "${{ inputs.target_language }}" \
+            --content-root content \
+            | tee "$RUNNER_TEMP/toc.txt"
+
+          {
+            echo "## Table of contents"
+            echo ""
+            echo '```'
+            cat "$RUNNER_TEMP/toc.txt"
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
 
@@ -429,7 +490,37 @@ jobs:
           sudo rm -rf localisation/xliff/merge
           sudo rm -f localisation/xliff/failed-merges.txt
 
+      # Preview: commit to l10n-preview-<lang> and force-push it, without a PR.
+      - name: Push preview branch
+        if: ${{ inputs.preview }}
+        run: |
+          set -euo pipefail
+
+          LANG="${{ inputs.target_language }}"
+          BRANCH="l10n-preview-${LANG}"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout -B "$BRANCH"
+          git add -A "content/${LANG}"
+
+          if git diff --cached --quiet; then
+            echo "No changes compared to ${{ inputs.source_branch }}."
+          else
+            git commit -m "Preview of Crowdin translations for ${LANG} (unapproved included)"
+          fi
+
+          git push --force origin "$BRANCH"
+
+          {
+            echo "## Preview branch"
+            echo ""
+            echo "Pushed \`${BRANCH}\` (based on \`${{ inputs.source_branch }}\`). It includes unapproved translations and English text where nothing is translated. Don't merge it."
+          } >> "$GITHUB_STEP_SUMMARY"
+
       - name: Create pull request with translated Markdown
+        if: ${{ !inputs.preview }}
         uses: peter-evans/create-pull-request@v8
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -449,7 +540,9 @@ jobs:
             4. Merge the translated XLIFF back to Markdown using Okapi/Tikal.
             5. Write translated Markdown files into `content/${{ inputs.target_language }}/`.
             6. Rewrite links to English pages: to the translated page, including pages that aren't translated yet (listed in the run summary).
-            7. Create placeholder pages ("not translated yet", with a link to the English page) for pages that aren't translated yet.
+            7. Replace the English QGIS labels in inline code with the translated labels from `localisation/terminology/ui_terms.csv`.
+            8. Create placeholder pages ("not translated yet", with a link to the English page) for pages that aren't translated yet.
+            9. Update `content/${{ inputs.target_language }}/${{ inputs.target_language }}_toc.yml`: the English menu structure, with only translated pages.
 
             Target language: `${{ inputs.target_language }}`
 
