@@ -1,0 +1,395 @@
+﻿id,en,es,es_synonym,source,confidence,note
+1,accuracy,exactitud,precisión,esri,medium,"GIS usage (Esri/ISO): accuracy = exactitud, precision = precisión; TM/course use 'precisión' in running text"
+2,ACLED,ACLED,Proyecto de Datos sobre Ubicación y Eventos de Conflictos Armados,published,high,"Acronym kept. Expansion uses 'ubicación'; 'localización' also possible (open: feature/location wording, review planned)"
+3,active layer,capa activa,,qgis,high,
+4,Acute Food Insecurity,inseguridad alimentaria aguda,,published,high,IPC term; also used in published course.
+5,Add Feature,Añadir objeto espacial,Añadir entidad,published,medium,"QGIS UI label as in course/TM; open: feature/location wording, review planned"
+6,Add file,Añadir archivo,,own,medium,"No evidence; likely GitHub 'Add file' button, which is not localised in GitHub - keep English in UI references"
+7,Add Layer,Añadir capa,,ui_terms,high,
+8,Adjacency,adyacencia,contigüidad,clearglobal,high,Standard Spanish GIS term (Esri also uses adyacencia); French chose contiguïté.
+9,administrative boundaries,límites administrativos,,published,high,
+10,administrative unit,unidad administrativa,,published,high,
+11,affected population,población afectada,,published,high,
+12,Aim of the exercise,Objetivo del ejercicio,,published,high,
+13,alignment,alineación,,clearglobal,high,
+14,Analysis map,mapa de análisis,mapa analítico,own,medium,No evidence in QGIS/course; mirrors French 'carte analytique'
+15,anticipatory action,acción anticipatoria,AA,humanitarian,high,IFRC Spanish usage (Acción anticipatoria); course uses 'acciones anticipatorias' in running text.
+16,Are within,están dentro,Are within,ui_terms,medium,Spatial predicate in Select by location; function names stay English in QGIS expressions/code (as in French). Course uses `están dentro`; QGIS docs list 'está dentro'.
+17,area of interest,área de interés,AOI,own,high,matches TM running text
+18,"At the end of this chapter, you should:","Al terminar este capítulo, podrá:",,published,high,Used in 5 course pages and 25x in TM
+19,attribute,atributo,,qgis,high,
+20,attribute query,consulta de atributos,consulta no espacial,esri,medium,No fixed QGIS term (QGIS tools: Seleccionar por expresión / por atributo).
+21,attribute table,tabla de atributos,,qgis,high,
+22,attribution requirements,requisitos de atribución,,clearglobal,high,
+23,Balanced Setup,configuración intermedia,configuración equilibrada,own,medium,Mirrors French choice 'intermédiaire'; published course/TM use 'configuración equilibrada' (kept as synonym).
+24,basemap,mapa base,,published,high,
+25,betweenness centrality,centralidad de intermediación,,own,medium,standard network-analysis term
+26,British Red Cross,Cruz Roja Británica,,clearglobal,high,
+27,Buffer,zona de influencia,buffer,published,medium,Deviates from TM majority 'Buffer'/'Amortiguación'. QGIS algorithm keeps the name 'Buffer' in the es UI/docs (docs gloss it 'área de influencia (búfer)'); course uses 'zona de influencia' 39x. Use 'Buffer' when naming the QGIS tool.
+28,cartography,cartografía,,own,high,
+29,CartONG,CartONG,,own,high,
+30,catchment area,área de captación,área de servicio,own,medium,Time-based reachable area; QGIS network analysis tool is 'Área de servicio'
+31,categorial,categórico,,clearglobal,high,Fixes source typo 'categorial' -> categorical.
+32,Categorised,Categorizado,Categorised,published,high,QGIS renderer label; English name kept as synonym as in French.
+33,Categorised classification,clasificación por categorías,Categorizado,published,high,QGIS renderer label is 'Categorizado'
+34,centroid,centroide,,qgis,high,QGIS algorithm 'Centroides'
+35,Characteristics of the exercise,Características del ejercicio,,published,high,
+36,Check your knowledge,Compruebe sus conocimientos,Ponga a prueba sus conocimientos,own,medium,TM 'Compruebe lo que aprendió' is es-419 tense (es-ES: 'lo que ha aprendido'); course only has 'Ponga a prueba sus conocimientos' (= Test your knowledge).
+37,Choropleth maps,mapas coropléticos,mapas de coropletas,published,high,'mapa de coropletas' also common in Spain
+38,Clip,Cortar,recorte,qgis,high,QGIS algorithm name is 'Cortar' (UI list [ok]); TM 'Recorte' kept as synonym for the operation in running text
+39,clipped,Cortado,recortado,ui_terms,medium,QGIS Clip output layer label 'Cortado'; in running text the course/TM use 'recortado/recortada'.
+40,Closeness Centrality,centralidad de cercanía,centralidad de proximidad,own,medium,Standard network-analysis term in Spanish; not found in QGIS docs.
+41,Color ramp,Rampa de color,rampa de colores,qgis,high,
+42,colour gradient,degradado de color,gradiente de color,own,medium,Course uses both 'degradado' and 'gradiente'; es-ES prefers 'degradado'. QGIS widget is 'Rampa de color'
+43,colours scheme,esquema de colores,esquema de color,published,high,
+44,Comma separated range,rango separado por comas,,own,medium,Not found in Spanish QGIS sources; literal translation.
+45,Comma Separated Value,valores separados por comas,CSV,published,high,
+46,CommonMark Markdown,CommonMark Markdown,,clearglobal,high,
+47,Competences & Objectives,Competencias y objetivos,,published,high,
+48,Competences covered in this exercise,Competencias abordadas en este ejercicio,,published,high,
+49,Conduct the training,Impartir la capacitación,Impartir la formación,published,medium,"open: capacitación (course wording, es-419) vs formación (es-ES), review planned. course header; 'formación' is the usual Spain term, 'capacitación' Latin American"
+50,configuration window,ventana de configuración,,published,high,
+51,Connectivity,conectividad,,clearglobal,high,
+52,Contain,contiene,Contain,published,medium,Spatial predicate in Select by location; function names stay English in QGIS expressions/code (as in French). Course wiki and QGIS docs use 'contiene'; QGIS UI may show plural 'contienen'.
+53,Containment,contención,inclusión,clearglobal,medium,spatial-relationship concept; 'contiene/contienen' in QGIS operator list
+54,coordinate reference system,sistema de referencia de coordenadas,SRC,qgis,high,QGIS Spanish acronym is SRC (not CRS)
+55,Copernicus,Copernicus,,clearglobal,high,"Programme name, not translated."
+56,country code,código de país,,own,high,
+57,Cross,cruzan,Cross,qgis,high,QGIS Select by location operator label; keep English 'crosses' in expressions/code (as French)
+58,currentness,actualidad de los datos,vigencia,published,medium,Course uses 'vigencia/actualidad'
+59,curve geometry,geometría curva,geometría de curva,qgis,medium,"QGIS es docs: 'Convertir a geometrías curvadas', 'geometría de curva'."
+60,cyclone track,trayectoria del ciclón,trayectoria de ciclón,published,high,Course model input uses 'Trayectoria del ciclón'.
+61,Data capture date,fecha de captura de datos,fecha de recopilación de los datos,clearglobal,high,
+62,data cleaning,limpieza de datos,,published,high,
+63,Data format,formato de datos,,published,high,Course uses 'Formato de datos' most often; TM variant 'Formato de los datos'.
+64,data layer,capa de datos,,published,high,
+65,Data license,licencia de los datos,,clearglobal,high,
+66,data processing,procesamiento de datos,,clearglobal,high,
+67,Data size,tamaño de los datos,,clearglobal,high,
+68,Data source,Fuente de datos,,published,high,
+69,Data Source Manager,Administrador de fuentes de datos,,qgis,high,
+70,Data Steward,administrador de datos,data steward,published,medium,Course uses 'administrador de datos'; English 'data steward' also common in Spanish data governance
+71,Degree centrality,centralidad de grado,,own,medium,Standard network-analysis term in Spanish; not found in QGIS docs or course.
+72,delete,eliminar,borrar,qgis,high,
+73,Delete field,Borrar campo,,qgis,high,
+74,Delete selected features,Borrar objetos seleccionados,Borrar lo seleccionado,published,medium,"Course and TM agree; QGIS manual shows 'Borrar lo seleccionado' in the Edit menu. open: feature/location wording, review planned"
+75,delimited list,lista delimitada,texto delimitado,own,medium,QGIS uses 'texto delimitado' for delimited text layers; 'lista delimitada' is a literal rendering.
+76,Delimited Text,Texto delimitado,,qgis,high,QGIS 'Añadir capa de texto delimitado'; also in course.
+77,delimiter,delimitador,,own,high,matches TM running text
+78,Description,Descripción,Description,ui_terms,high,Spanish label; English kept as synonym to mirror French note
+79,descriptive map,mapa descriptivo,mapa de situación,published,medium,Course uses 'mapa de situación'; es mirrors French 'carte descriptive' with situation map as synonym.
+80,Dev-Branch,Dev-Branch,rama de desarrollo,own,high,"Git branch name kept, as in French."
+81,Different classifications,diferentes clasificaciones,,clearglobal,high,
+82,digitisation,digitalización,,qgis,high,QGIS Spanish uses 'digitalización' (barra de herramientas de digitalización)
+83,Direction,dirección,,clearglobal,high,
+84,Disjoint,no interseca,Disjoint,published,medium,"Spatial predicate in Select by location; function names stay English in QGIS expressions/code (as in French). Course and TM use 'no interseca'; Spanish QGIS docs show 'dividir', which is a mistranslation."
+85,Dissolve,Disolver,,qgis,high,QGIS tool name; TM also has noun 'Disolución' for the operation
+86,diverging,divergente,,clearglobal,high,
+87,DOI,DOI,identificador de objeto digital,clearglobal,high,
+88,drag-and-drop,arrastrar y soltar,,published,high,
+89,dropdown menu,menú desplegable,,own,high,matches TM running text
+90,Earth Observe,Earth Observe,,clearglobal,high,
+91,editor,editor,,own,high,Website user role; same word in Spanish.
+92,education facility,centro educativo,establecimiento educativo,own,high,
+93,Eigenvector Centrality,centralidad de vector propio,centralidad de autovector,own,medium,both forms used in Spanish network literature
+94,electromagnetic radiation,radiación electromagnética,,own,high,
+95,elevation data,datos de elevación,modelo digital de elevación (MDE),published,high,Course uses 'datos de elevación' and 'modelo digital de elevación'. In Spain 'datos de altitud/MDT' also common.
+96,Enhanced Vulnerability and Capacity Assessment,Análisis de vulnerabilidad y capacidad mejorado,AVC mejorado; EVCA,humanitarian,low,IFRC Spanish uses AVC (análisis de vulnerabilidad y capacidad) for VCA; no official Spanish EVCA name found.
+97,Equal,son iguales,Equal,qgis,medium,QGIS Select by location operator label; course table uses 'Igual'; keep English 'equals' in expressions/code (as French)
+98,Equal Count (Quantile),Recuento equitativo (cuantil),Equal Count (Quantile),qgis,high,QGIS manual mode name; matches course and TM. English kept as synonym to mirror French
+99,Equal Interval,Intervalo igual,Equal Interval; Intervalo equitativo,ui_terms,medium,Curated UI list and course use 'Intervalo igual'; QGIS es docs and TM use 'Intervalo equitativo'. French keeps the English name when pointing at the button - mirrored in synonym. Check against current QGIS es UI.
+100,Esri ASCII Grid,cuadrícula ASCII de Esri,Esri ASCII Grid,own,medium,Format name; GDAL/QGIS list it as 'Esri ASCII Grid' / 'Arc/Info ASCII Grid'.
+101,Estimated time,Duración estimada,,published,high,
+102,Estimated time demand for the exercise,Duración estimada del ejercicio,,published,high,Course heading uses a trailing colon
+103,euclidean distance,distancia euclidiana,distancia euclídea,esri,high,'euclidiana' is Esri/LatAm usage; 'euclídea' is more usual in Spain.
+104,European Environment Agency,Agencia Europea de Medio Ambiente,AEMA; EEA,own,high,Official Spanish EU name.
+105,European Petroleum Survey Group,European Petroleum Survey Group,EPSG,published,high,
+106,Example,Ejemplo,,published,high,
+107,Exercise Track,programa de ejercicios,serie de ejercicios,published,high,Course uses 'programa de ejercicios' 25x vs 'serie' 6x.
+108,Exercises for Module,Ejercicios para el módulo,Ejercicios del módulo,published,high,
+109,exposed district,distrito expuesto,zona afectada,own,medium,no evidence; follows definition and French
+110,exposed population,población expuesta,,clearglobal,high,
+111,facilitator,facilitador,persona facilitadora,published,high,Course uses 'facilitador'; gender-inclusive variant as synonym.
+112,Facilitator Notes,Notas para el facilitador,,published,high,
+113,feature,entidad,objeto espacial,published,medium,"course mostly uses 'entidad'; QGIS UI often 'objeto espacial'; open: feature/location wording, review planned"
+114,feature object,objeto espacial,entidad,published,medium,"open: feature/location wording, review planned"
+115,field,campo,,qgis,high,
+116,field name,nombre del campo,,published,high,
+117,field value,valor de campo,,qgis,high,as in QGIS tool 'Unir atributos por valor de campo'
+118,Fieldmaps.io,Fieldmaps.io,,clearglobal,high,
+119,Focus Group,Grupo focal,Grupo de discusión,published,medium,"Deviates from TM 'Grupo de discusión'; published course uses 'Grupo focal' 7x vs 1x. Note: here it means target group (GIS knowledge level), not a discussion group; 'Grupo destinatario' would be more accurate - review."
+120,follow-along exercise,ejercicio guiado,Guía paso a paso,published,high,Course headings use 'Guía paso a paso'; running text uses 'ejercicio guiado'.
+121,food insecurity,inseguridad alimentaria,,humanitarian,high,
+122,Forecast-based Financing,financiación basada en pronósticos,FbF,humanitarian,medium,IFRC/Climate Centre Spanish; es-419 'financiamiento basado en pronósticos' (TM); 'financiación basada en previsiones' also in course. Acronym FbF usually kept
+123,Further Resources,Recursos adicionales,,published,high,
+124,GDACS,GDACS,Sistema Mundial de Alerta y Coordinación de Desastres,own,high,
+125,General reference map,mapa de referencia general,,own,medium,OCHA/iMMAP Spanish use 'mapa de referencia'
+126,geodata,datos geográficos,datos geoespaciales,published,high,Both common in course
+127,Geodata Classification,clasificación de datos geoespaciales,,published,high,
+128,GeoDataFrame,GeoDataFrame,GDF,own,high,
+129,geographical coordinates,coordenadas geográficas,,qgis,high,
+130,Geoinformation System,sistema de información geográfica,SIG,qgis,high,Spanish acronym SIG
+131,GeoJSON,GeoJSON,,published,high,
+132,GeoJSON file,archivo GeoJSON,,own,high,
+133,geometric operator,operador geométrico,,published,high,
+134,geometry,geometría,,clearglobal,high,
+135,geometry object,objeto geométrico,,own,medium,"Literal, mirrors French 'objet géométrique'."
+136,geometry-less,sin geometría,,qgis,high,QGIS 'Añadir entidad sin geometría'.
+137,GeoMSF platform,plataforma GeoMSF,,own,high,
+138,GeoPackage,GeoPackage,,published,high,
+139,geoprocessing tools,herramientas de geoprocesamiento,,qgis,high,QGIS es menu Vectorial > Herramientas de geoproceso uses 'geoproceso'; course uses 'geoprocesamiento'.
+140,georeferencing,georreferenciación,,qgis,high,
+141,geospatial,geoespacial,,own,high,
+142,Geospatial Activities Catalogue,Catálogo de actividades geoespaciales,,published,high,
+143,GeoTIFF,GeoTIFF,,published,high,
+144,German Red Cross,Cruz Roja Alemana,Deutsches Rotes Kreuz; DRK,published,high,
+145,GHSL,GHSL,Global Human Settlement Layer,own,high,
+146,GIS Resource Center,Centro de Recursos SIG,,published,high,
+147,GIS Support Unit,Unidad de Apoyo en SIG,,published,high,ICRC unit; course wording.
+148,GIS Training Resource Center,Centro de Recursos de Formación GIS,Centro de Recursos de Formación SIG,published,medium,"site title as published (Centro de Recursos de Formación GIS); open: capacitación (course wording, es-419) vs formación (es-ES), review planned. Platform name as in published Spanish site title (keeps 'GIS'); Spanish acronym would be SIG"
+149,GIS Training Working Group,Grupo de Trabajo de Capacitación en SIG,,published,medium,"open: capacitación (course wording, es-419) vs formación (es-ES), review planned. name as used in course; 'formación' would be the Spain variant"
+150,GitHub,GitHub,,own,high,
+151,Global Forest Watch,Global Forest Watch,GFW,clearglobal,high,
+152,GlobCover,GlobCover,,own,high,
+153,Graduated,Graduado,Graduated,qgis,high,QGIS renderer label; English kept as synonym as in French
+154,Graduated classification,clasificación graduada,Graduado,qgis,high,QGIS renderer label is 'Graduado'
+155,Graduated Symbol maps,mapas de símbolos graduados,mapas con símbolos graduados,published,high,Course uses 'mapas con símbolos graduados'; either is fine.
+156,Graphical modeler,Diseñador de modelos,modelador gráfico,ui_terms,high,QGIS menu label; course also says 'Modelador'.
+157,GRASS,GRASS,,own,high,
+158,GRID3,GRID3,,clearglobal,high,
+159,Ground Control Point,punto de control terrestre,GCP,qgis,high,QGIS es georeferencer: 'puntos de control terrestre (GCP)'.
+160,hands-on exercise,ejercicio práctico,,published,high,
+161,hazardous substance,sustancia peligrosa,,own,high,
+162,health facility,centro de salud,establecimiento de salud,published,high,'centro(s) de salud' used throughout the course
+163,healthsite,centro de salud,establecimiento de salud,published,high,Course/TM render healthsite as 'centro de salud'.
+164,Heidelberg Institute for Geoinformation Technology,Heidelberg Institute for Geoinformation Technology,HeiGIT,own,high,Keep in English.
+165,Heidelberg University,Universidad de Heidelberg,,published,high,
+166,histogram,histograma,,qgis,high,QGIS tab 'Histograma'
+167,Historical Impact Assessment,evaluación del impacto histórico,HIA,published,high,
+168,HOT Export Tool,Herramienta de exportación HOT,HOT Export Tool,published,medium,Published course (28x) and TM use the Spanish form; French keeps the English tool name. English name kept as synonym.
+169,Hotkeys,atajos de teclado,,qgis,high,QGIS 'Atajos de teclado'; used in course
+170,HRSL,HRSL,,clearglobal,high,
+171,hue,tono,matiz,published,medium,Course uses 'tono' in this exact sentence; QGIS colour dialog uses 'Matiz' (HSV).
+172,humanitarian sector,sector humanitario,,published,high,
+173,humanitarian work,labor humanitaria,trabajo humanitario,published,high,
+174,HungerMap Live,HungerMap Live,,clearglobal,high,
+175,ICPAC,ICPAC,Centro de Predicción y Aplicaciones Climáticas de la IGAD,own,high,Acronym kept.
+176,ICRC GeoPortal,ICRC GeoPortal,GeoPortal del CICR,own,high,Product name kept in English as in French; CICR is the Spanish acronym of ICRC.
+177,IFRC GIS Training Platform,Plataforma de Capacitación en SIG de la IFRC,Plataforma de Capacitación en SIG de la FICR,published,medium,"open: capacitación (course wording, es-419) vs formación (es-ES), review planned. course keeps acronym IFRC; official Spanish acronym is FICR"
+178,IFRC GO platform,plataforma IFRC GO,,published,high,
+179,IFRC Network GIS Training Platform,Plataforma de capacitación en SIG de la red de la IFRC,,published,medium,"open: capacitación (course wording, es-419) vs formación (es-ES), review planned. Spain might prefer 'formación'; course consistently uses 'capacitación'"
+180,iMMAP,iMMAP,,own,high,
+181,Information Management,gestión de la información,GI / IM,published,high,
+182,Infrastructure map,mapa de infraestructuras,,own,medium,No evidence; standard Spanish
+183,input layer,capa de entrada,,ui_terms,high,French uses 'couche source'; QGIS es UI 'Capa de entrada'.
+184,Instructions for the trainers,Instrucciones para capacitadores,Instrucciones para los formadores,published,medium,"open: capacitación (course wording, es-419) vs formación (es-ES), review planned. 'capacitador' is Latin American usage, but it is the course standard (27x); es-ES would prefer 'formadores'"
+185,Intersect,intersecan,Intersect,qgis,high,QGIS Select by location operator label; keep English 'intersects' in expressions/code (as French)
+186,Intersection,Intersección,,qgis,high,
+187,IPC,IPC,CIF; Clasificación Integrada de las Fases de la Seguridad Alimentaria,published,medium,Course/TM keep the acronym IPC (e.g. 'Fase IPC'); official Spanish acronym is CIF - decide whether to switch.
+188,IPC class,clase IPC,fase de la CIF,published,medium,Course uses 'clase IPC'/'fase IPC'; official Spanish IPC name is Clasificación Integrada de las Fases de la Seguridad Alimentaria (CIF).
+189,IPC data,datos de la IPC,datos de la CIF,published,medium,course uses IPC; official Spanish name is Clasificación Integrada de la Seguridad Alimentaria en Fases (CIF); TM 'ICP' is a typo
+190,IPC Index,índice IPC,índice CIF,humanitarian,medium,IPC is 'Clasificación Integrada de las Fases de la Seguridad Alimentaria (CIF)' in Spanish; course keeps IPC (also in layer names)
+191,IPC phase,Fase IPC,fase de la CIF,published,high,Official Spanish acronym CIF given as synonym (see id 187).
+192,isochrone,isócrona,,published,high,
+193,isochrone layer,capa isócrona,capa de isócronas,published,high,
+194,JPEG2000,JPEG2000,,own,high,
+195,Jupyter Book,Jupyter Book,,own,high,Product name.
+196,Keyboard Shortcuts,Atajos de teclado,,qgis,high,QGIS Configuración → Atajos de teclado.
+197,Keyhole Markup Language,Lenguaje de marcado Keyhole,KML,published,medium,course/TM translate it; French keeps English name - could also keep 'Keyhole Markup Language'
+198,latitude,latitud,,clearglobal,high,
+199,layer,capa,,qgis,high,
+200,Layer Properties,Propiedades de la capa,,qgis,high,TM 'Propiedades de las capas' adjusted to QGIS dialog name.
+201,Learning Objectives,Objetivos de aprendizaje,,published,high,
+202,Legend,leyenda,,qgis,high,
+203,Legend Items,Elementos de la leyenda,,ui_terms,high,
+204,line,línea,,qgis,high,QGIS geometry type 'Línea'.
+205,line geometry object,objeto geométrico lineal,objeto de geometría lineal,own,medium,mirrors French
+206,linear transformation,transformación lineal,,qgis,high,Georeferencer transformation type 'Lineal'
+207,Logarithmic scale,escala logarítmica,,published,high,
+208,longitude,longitud,,clearglobal,high,
+209,Manual,manual,,clearglobal,high,
+210,map,mapa,,clearglobal,high,
+211,Map canvas,lienzo del mapa,vista del mapa,qgis,high,QGIS es docs and course (65x) use 'lienzo del mapa'.
+212,map layer,capa del mapa,capa de mapa,published,high,
+213,map layout,diseño de impresión,diseño de mapa,qgis,medium,QGIS calls Print Layout 'Diseño de impresión' (used throughout course); 'diseño de mapa' for the generic sense
+214,map pan,desplazar el mapa,Desplazar mapa,published,medium,TM 'Mapa panorámico' is a mistranslation. QGIS manual shows 'Mover mapa' in View menu; toolbar/course use 'Desplazar (el) mapa'
+215,map template,plantilla de mapa,,published,high,
+216,MapAction,MapAction,,own,high,
+217,Markdown,Markdown,,own,high,
+218,Médecins Sans Frontières,Médicos Sin Fronteras,MSF,clearglobal,high,
+219,menu bar,barra de menús,,clearglobal,high,
+220,metadata,metadatos,,qgis,high,
+221,metric scale,escala métrica,,published,high,
+222,Model input,entrada del modelo,,published,high,
+223,Model output,Salida del modelo,,published,high,
+224,Module,módulo,,published,high,
+225,multi-type geometry,geometría multitipo,geometría de tipo múltiple,own,low,no evidence found
+226,Multidimensional Poverty Index,Índice de Pobreza Multidimensional,IPM,humanitarian,high,UNDP Spanish; used in course
+227,MyST Markdown,MyST Markdown,,own,high,Product name.
+228,NASA DEM,NASA DEM,MDE de la NASA,own,high,Dataset name kept.
+229,NASA Shuttle Radar Topography Mission,Misión de topografía por radar del transbordador espacial de la NASA,SRTM,published,high,
+230,Natural Breaks,Rupturas naturales (Jenks),Natural Breaks,qgis,medium,QGIS manual mode name; course mostly 'Cortes naturales' and TM too - align with QGIS. English kept as synonym to mirror French
+231,Netherlands Red Cross,Cruz Roja Neerlandesa,Rode Kruis,clearglobal,high,Official Movement name 'Cruz Roja Neerlandesa' (Spain also 'Cruz Roja de los Países Bajos').
+232,Network centrality,centralidad de red,,own,medium,Standard network-analysis term; not in QGIS docs.
+233,New GeoPackage layer,Nueva capa GeoPackage,,qgis,high,
+234,New print layout,Nueva composición de impresión,,published,high,Course + UI list [ok]; QGIS manual leaves 'New Print Layout' untranslated
+235,New Project,Nuevo proyecto,,ui_terms,high,
+236,Next exercise,Siguiente ejercicio,,published,high,
+237,Nexus Data Repository,repositorio de datos Nexus,Nexus Data Repository,published,high,
+238,nominal scale,escala nominal,,published,high,
+239,non-linear transformation,transformación no lineal,,own,medium,QGIS georeferencer names the methods 'Polinomial 2/3'; generic term translated literally
+240,Non-spatial data processing,procesamiento de datos no espaciales,procesamiento no espacial,clearglobal,high,
+241,Non-spatial join,unión no espacial,,published,high,
+242,non-spatial query,consulta no espacial,,published,high,
+243,Normalized Difference Vegetation Index,índice de vegetación de diferencia normalizada,NDVI,esri,high,Acronym NDVI kept in Spanish.
+244,Now it's your turn!,¡Ahora es su turno!,,published,high,
+245,NULL value,valor NULL,,qgis,high,QGIS shows NULL untranslated
+246,numeric value,valor numérico,,published,high,
+247,Open Attribute table,Abrir tabla de atributos,,ui_terms,high,
+248,Open Attribute table with selected features only,Abrir tabla de atributos (objetos seleccionados),Abrir tabla de atributos (entidades seleccionadas),published,medium,"QGIS label as in course. open: feature/location wording, review planned"
+249,Open Attribute table with visible features only,Abrir tabla de atributos (objetos visibles),Abrir tabla de atributos (entidades visibles),published,medium,"course/TM label; open: feature/location wording, review planned"
+250,Open Delimited Text Layer,Abrir capa de texto delimitado,Añadir capa de texto delimitado,published,medium,Course heading; the actual QGIS menu item is 'Capa > Añadir capa > Añadir capa de texto delimitado' (used in course steps)
+251,OpenAerialMap,OpenAerialMap,,clearglobal,high,
+252,Openrouteservice,Openrouteservice,ORS,own,high,
+253,OpenStreetMap,OpenStreetMap,OSM,published,high,
+254,Operation,operación,,clearglobal,high,
+255,operator,operador,,ui_terms,high,
+256,ordinal scale,escala ordinal,,published,high,
+257,output layer,capa de salida,,qgis,high,
+258,Overlap,superpone,overlaps,qgis,medium,QGIS select/extract by location predicate 'superpone'; course table uses 'Superpuesta'. Expression function overlaps() stays English
+259,overlay,superposición,,qgis,high,QGIS es: 'capa de superposición' (Overlay layer).
+260,Overlay layer,Capa de superposición,,ui_terms,high,QGIS overlay-tool parameter.
+261,overpassturbo,overpass turbo,,clearglobal,high,
+262,owner,propietario,,clearglobal,high,
+263,Pakistan Bureau of Statistics,Oficina de Estadísticas de Pakistán,PBS,published,high,
+264,Pan map to selection,Desplazar mapa a la selección,,published,high,
+265,Pangea,Pangea,,own,high,
+266,participant,participante,,own,high,
+267,participatory mapping,cartografía participativa,mapeo comunitario,humanitarian,medium,'mapeo participativo' is common in Latin America.
+268,Plugins,Complementos,,ui_terms,high,
+269,point data,datos de punto,Punto,published,high,QGIS geometry type label 'Punto'
+270,point dataset,conjunto de datos de puntos,,published,high,
+271,point geometry,geometría de punto,geometría puntual,qgis,medium,QGIS es uses 'Punto' as geometry type.
+272,point geometry object,objeto geométrico de tipo punto,geometría de punto,own,medium,No fixed QGIS term.
+273,point geometry parameter,parámetro de geometría de punto,,own,medium,mirrors French
+274,point layer,capa de puntos,,published,high,
+275,polygon,polígono,,ui_terms,high,
+276,polygon geometry,geometría de polígono,geometría poligonal,qgis,high,
+277,polygon layer,capa de polígonos,,qgis,high,
+278,polynomial transformation,transformación polinómica,,qgis,high,QGIS georeferencer 'Polinómica'; course mostly 'polinómica'
+279,population data,datos de población,,clearglobal,high,
+280,population density,densidad de población,,published,high,
+281,population raster,ráster de población,,clearglobal,high,
+282,powerbank,batería externa,power bank,own,medium,es-ES; 'cargador portátil' in es-419
+283,precipitation,precipitaciones,precipitación,published,high,
+284,Prepare the training,Preparar la capacitación,Preparar la formación,published,medium,"open: capacitación (course wording, es-419) vs formación (es-ES), review planned. 'capacitación' is the course standard (Latin American usage); es-ES would prefer 'formación'"
+285,Pretty Breaks,Rupturas agraciadas,Pretty Breaks,qgis,low,"label in QGIS Spanish docs ('Rupturas Agraciadas'); course/TM use 'Cortes redondeados', UI list had 'Cortes bonitos [check]' - verify in the Spanish QGIS UI; English kept as synonym as in French"
+286,Previous exercise,Ejercicio anterior,,published,high,
+287,print layout parameter,parámetro del diseño de impresión,,own,medium,Built on QGIS es 'Diseño de impresión' (Print Layout).
+288,Processing models,modelos de procesamiento,,qgis,high,
+289,processing toolbox,Caja de herramientas de Procesos,,qgis,high,
+290,projection,proyección,proyección cartográfica,qgis,high,
+291,properties,Propiedades,,ui_terms,high,
+292,Proximity,Proximidad,,qgis,high,QGIS raster tool 'Proximidad (distancia ráster)'.
+293,QGIS,QGIS,,own,high,
+294,quality analysis,análisis de calidad,,own,medium,No evidence
+295,ramp,rampa,rampa de color,published,high,Course 'rampa de color'; QGIS es docs 'rampa de colores'.
+296,raster cell,celda ráster,celda del ráster,qgis,high,
+297,raster data,datos ráster,,published,high,
+298,raster layer parameter,parámetro de capa ráster,,own,medium,Modeler input type is 'Capa ráster'
+299,rasterization,rasterización,,qgis,medium,QGIS es algorithm 'Rasterizar (vectorial a ráster)'.
+300,rasterize,rasterizar,,qgis,high,QGIS tool 'Rasterizar (vectorial a ráster)'.
+301,REACH Initiative,Iniciativa REACH,,clearglobal,high,
+302,REACH Resource Centre,Centro de recursos de REACH,,clearglobal,high,
+303,Red Crescent,Media Luna Roja,,humanitarian,high,Official Movement name.
+304,Red Cross,Cruz Roja,CR,humanitarian,high,
+305,Red Cross and Red Crescent Movement,Movimiento de la Cruz Roja y de la Media Luna Roja,Movimiento Internacional de la Cruz Roja y de la Media Luna Roja,humanitarian,high,
+306,Red Cross Societies,Sociedades de la Cruz Roja,,published,high,
+307,Relevant Wiki Articles,Artículos relevantes en Wiki,,published,high,
+308,Relevant wiki articles and module chapters,Artículos relevantes en Wiki y capítulos del módulo,,published,high,
+309,ReliefWeb,ReliefWeb,,own,high,
+310,remove,quitar,eliminar,own,medium,QGIS uses 'Eliminar capa/grupo' for removing layers; 'quitar' used in course for unticking
+311,Remove Connection,Eliminar conexión,,own,medium,Likely QGIS es context-menu label; not verified in es docs.
+312,Remove layer,Eliminar capa,,ui_terms,high,QGIS 'Eliminar capa/grupo'.
+313,Remove selected layer,Eliminar la capa seleccionada,,published,high,
+314,reproject,reproyectar,,qgis,high,
+315,reprojected layer,capa reproyectada,,published,high,
+316,Risk Assessment,Evaluación de riesgos,,published,high,
+317,road network,red vial,red de carreteras,published,high,'red vial' is mostly Latin American; Spain prefers 'red viaria'/'red de carreteras'
+318,rotation,rotación,,published,high,
+319,rural population,población rural,,own,high,
+320,SAGA,SAGA,,own,high,
+321,satellite imagery,imágenes satelitales,imágenes de satélite,published,high,Spain prefers 'imágenes de satélite'
+322,saturation,saturación,,own,high,
+323,Self-Assessment Questions,Preguntas de autoevaluación,,published,high,
+324,sequential,Secuencial,,clearglobal,high,
+325,settlement,asentamiento,,own,high,used in course
+326,shapefile,shapefile,archivo shape,published,high,
+327,Sharepoint,SharePoint,,clearglobal,high,Product name; fixes casing.
+328,shortcut,atajo,,published,high,
+329,Single Symbol classification,clasificación por símbolo único,Símbolo único,published,high,QGIS renderer label 'Símbolo único'
+330,Somalia Red Cresent Society,Sociedad de la Media Luna Roja Somalí,SRCS,humanitarian,medium,Not verified against IFRC Spanish; 'Media Luna Roja de Somalia' also seen
+331,source layer,capa de origen,,published,high,French merges with input layer ('couche source'); Spanish keeps 'capa de origen' (vs 'capa de entrada' for input layer).
+332,spatial analysis,análisis espacial,,qgis,high,
+333,spatial join,unión espacial,,published,high,
+334,spatial network,red espacial,,own,medium,No evidence
+335,spatial query,consulta espacial,,qgis,high,
+336,spatial relationship,relación espacial,,published,high,
+337,spatial resolution,resolución espacial,,qgis,high,
+338,Standard Deviation,Desviación estándar,Standard Deviation,qgis,high,QGIS mode name; English kept as synonym to mirror French
+339,Standard Precipitation Index,índice de precipitación estandarizado,SPI,humanitarian,high,WMO Spanish name; acronym SPI kept. English term is actually 'Standardized Precipitation Index'.
+340,string,cadena de texto,cadena,qgis,high,QGIS field type 'Texto (cadena)'.
+341,string value,valor de cadena,,published,high,
+342,symbology,simbología,,qgis,high,
+343,template string,cadena de plantilla,plantilla de cadena,own,low,No QGIS/course reference found; meaning unclear without context - review.
+344,Test your knowledge,Ponga a prueba sus conocimientos,,published,high,
+345,The International Committee of the Red Cross,Comité Internacional de la Cruz Roja,CICR,humanitarian,high,
+346,The International Federation of Red Cross and Red Crescent Societies,Federación Internacional de Sociedades de la Cruz Roja y de la Media Luna Roja,IFRC,published,high,Course keeps acronym IFRC (official Spanish acronym FICR also exists)
+347,Thematic map,mapa temático,,published,high,
+348,These skills are relevant for,Estas habilidades son relevantes para,,published,high,
+349,toolbar,barra de herramientas,,qgis,high,
+350,toolbox,caja de herramientas,Caja de herramientas de procesos,published,high,QGIS panel is 'Caja de herramientas de procesos'
+351,topographic map,mapa topográfico,,published,high,
+352,Touch,toca,Touch,published,medium,Spatial predicate in Select by location; function names stay English in QGIS expressions/code (as in French). Course wiki and QGIS docs use 'toca'; QGIS UI may show plural 'tocan'.
+353,trainee,participante,,own,high,"neutral, widely used in course"
+354,trainer,capacitador,formador; instructor,published,medium,"open: capacitación (course wording, es-419) vs formación (es-ES), review planned. es-ES 'formador'; course mostly uses 'capacitador'/'instructor' (Latin American usage) - decide project-wide"
+355,Trainers Corner,Rincón del instructor,,published,high,Course uses it 27x; mismatch with 'facilitador' elsewhere is accepted usage.
+356,training day,día de capacitación,jornada de formación,published,medium,"open: capacitación (course wording, es-419) vs formación (es-ES), review planned. Course uses 'día de capacitación' (Latin American); es-ES would say 'jornada de formación'"
+357,training platform,plataforma de capacitación,plataforma de formación,published,medium,"open: capacitación (course wording, es-419) vs formación (es-ES), review planned. 'formación' is the Spain variant"
+358,Training Resource Platform,Plataforma de Recursos de Capacitación,Plataforma de Recursos de Formación,published,medium,"open: capacitación (course wording, es-419) vs formación (es-ES), review planned. Course uses both 'Formación' (site title) and 'Capacitación' (TM); 'Formación' is es-ES"
+359,training session,sesión de capacitación,sesión de formación,published,medium,"open: capacitación (course wording, es-419) vs formación (es-ES), review planned. No French term in input; course uses 'sesión de capacitación'. Spain usually 'sesión de formación'"
+360,transparency,transparencia,,qgis,high,
+361,trigger,disparador,activador,humanitarian,medium,IFRC/RCRC AA Spanish uses 'disparador' and 'activador'; course uses 'disparador' once and 'umbral de activación'
+362,Trigger activation,activación del desencadenante,,clearglobal,medium,Used in course/TM; 'activación del disparador' also seen in FbF Spanish
+363,trigger mechanism,mecanismo de activación,mecanismo de disparo,published,high,Course/TM 'mecanismo de activación' (IFRC Spanish for trigger).
+364,uMap,uMap,,own,high,
+365,Uncheck All,Desmarcar todo,Deseleccionar todo,own,medium,exact QGIS Spanish label depends on dialog; course uses 'Deseleccionar todo' for Deselect All (different command)
+366,unicode code number,número de código Unicode,punto de código Unicode,own,medium,Technical term is 'punto de código'
+367,United Nations Office for the Coordination of Humanitarian Affairs,Oficina de Coordinación de Asuntos Humanitarios de las Naciones Unidas,OCHA,humanitarian,high,Official UN Spanish name; acronym OCHA kept.
+368,United Nations Population Fund,Fondo de Población de las Naciones Unidas,UNFPA,humanitarian,high,
+369,Universal Transverse Mercator,Universal Transversal de Mercator,UTM,own,medium,standard Spanish form; course leaves the English expansion
+370,user interface,interfaz de usuario,,clearglobal,high,
+371,USGS Earth Explorer,USGS Earth Explorer,Earth Explorer del USGS,clearglobal,high,Platform name kept; TM wording as synonym.
+372,vaccination point,punto de vacunación,,own,high,
+373,value,valor,luminosidad,ui_terms,medium,"colour sense (lightness), not data value"
+374,variable name,nombre de variable,,own,high,
+375,vector data,datos vectoriales,,published,high,
+376,vector file,archivo vectorial,,clearglobal,high,
+377,vector layer,capa vectorial,,qgis,high,
+378,vertex,vértice,,qgis,high,QGIS 'Herramienta de vértices'
+379,vertices,vértices,,qgis,high,
+380,VIDA,VIDA,,own,high,"Dataset/organisation name kept; TM 'Superficies de construcción' is a context translation, not a term."
+381,Visual variables,variables visuales,,published,high,
+382,visualisation,visualización,,published,high,
+383,Vulnerability Analysis and Mapping,Análisis y Cartografía de la Vulnerabilidad,VAM,humanitarian,medium,WFP Spanish name; deviates from TM 'Análisis y mapeo de vulnerabilidades' (LatAm wording).
+384,waterpoint,punto de agua,,humanitarian,high,TM left it in English.
+385,Well Known Text,Well Known Text,WKT,own,high,QGIS keeps WKT
+386,WFP Geonode,WFP Geonode,GeoNode del PMA,own,medium,Platform name kept; WFP = PMA in Spanish
+387,Wiki,Wiki,,clearglobal,high,
+388,Wiki_Page,página Wiki,,own,high,
+389,World Food Programme,Programa Mundial de Alimentos,PMA,humanitarian,high,
+390,World Settlement Footprint,World Settlement Footprint,WSF,clearglobal,high,
+391,WorldPop,WorldPop,,clearglobal,high,
+392,wrap-up,cierre de la sesión,cierre,published,high,Course heading 'Cierre de la sesión'.
+393,ZKI/DLR,ZKI/DLR,,own,high,
+394,zonal statistics,Estadísticas de zona,estadísticas zonales,qgis,medium,QGIS algorithm name 'Estadísticas de zona'; course text mostly says 'estadísticas zonales' (TM too)

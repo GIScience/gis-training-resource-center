@@ -1,0 +1,395 @@
+﻿id,en,de,de_synonym,source,confidence,note
+1,accuracy,Genauigkeit,Präzision,own,medium,"GIS/ISO usage: accuracy = Genauigkeit (Richtigkeit), precision = Präzision"
+2,ACLED,ACLED,Armed Conflict Location & Event Data Project,own,high,Acronym and English name kept
+3,active layer,aktiver Layer,,qgis,high,
+4,Acute Food Insecurity,akute Ernährungsunsicherheit,,ipc,high,IPC term
+5,Add Feature,Objekt hinzufügen,,qgis,high,QGIS digitising toolbar label
+6,Add file,Datei hinzufügen,,own,high,
+7,Add Layer,Layer hinzufügen,,qgis,high,QGIS menu Layer → Layer hinzufügen
+8,Adjacency,Nachbarschaft,Adjazenz,own,medium,
+9,administrative boundaries,Verwaltungsgrenzen,,own,high,
+10,administrative unit,Verwaltungseinheit,,own,high,
+11,affected population,betroffene Bevölkerung,,humanitarian,high,
+12,Aim of the exercise,Ziel der Übung,,own,high,section title
+13,alignment,Ausrichtung,,own,medium,
+14,Analysis map,Analysekarte,,own,high,
+15,anticipatory action,vorausschauende humanitäre Hilfe,Anticipatory Action; AA,humanitarian,high,"Term used by DRK and the German Federal Foreign Office; ""Anticipatory Action"" common in German texts too"
+16,Are within,sind innerhalb,,qgis,medium,"Geometric predicate in QGIS ""Nach Position extrahieren/selektieren""; check label in the QGIS version used"
+17,area of interest,Untersuchungsgebiet,Area of Interest; AOI,own,high,
+18,"At the end of this chapter, you should:",Am Ende dieses Kapitels sollten Sie:,,own,high,section title
+19,attribute,Attribut,,qgis,high,
+20,attribute query,Attributabfrage,nicht-räumliche Abfrage,own,high,
+21,attribute table,Attributtabelle,,qgis,high,
+22,attribution requirements,Namensnennungspflichten,Attributionsanforderungen,own,medium,"Licence term (e.g. CC BY ""Namensnennung"")"
+23,Balanced Setup,ausgewogene Einrichtung,,own,low,Context unclear (setup option); check usage on the page
+24,basemap,Basiskarte,Hintergrundkarte,qgis,high,
+25,betweenness centrality,Betweenness-Zentralität,Zwischenzentralität,own,high,Network analysis term; English-based form most common in German
+26,British Red Cross,Britisches Rotes Kreuz,,rc,high,
+27,Buffer,Puffer,,qgis,high,"QGIS tool ""Puffer"""
+28,cartography,Kartografie,,own,high,
+29,CartONG,CartONG,,own,high,Name kept
+30,catchment area,Einzugsgebiet,,own,high,
+31,categorial,kategorisch,,own,high,Colour scheme type
+32,Categorised,Kategorisiert,,qgis,high,QGIS symbology renderer
+33,Categorised classification,kategorisierte Klassifizierung,,own,high,
+34,centroid,Zentroid,Schwerpunkt,qgis,high,"QGIS tool ""Zentroide"""
+35,Characteristics of the exercise,Merkmale der Übung,,own,high,
+36,Check your knowledge,Überprüfen Sie Ihr Wissen,,own,high,section title
+37,Choropleth maps,Choroplethenkarten,,own,high,
+38,Clip,Zuschneiden,,qgis,high,"QGIS tool ""Zuschneiden"" (Clip)"
+39,clipped,zugeschnitten,,qgis,high,
+40,Closeness Centrality,Closeness-Zentralität,Nähezentralität,own,high,
+41,Color ramp,Farbverlauf,,qgis,high,"QGIS ""Farbverlauf"""
+42,colour gradient,Farbverlauf,,own,high,
+43,colours scheme,Farbschema,,own,high,
+44,Comma separated range,kommagetrennter Bereich,,own,medium,
+45,Comma Separated Value,kommagetrennte Werte,CSV,own,high,
+46,CommonMark Markdown,CommonMark Markdown,,own,high,Name kept
+47,Competences & Objectives,Kompetenzen und Ziele,,own,high,section title
+48,Competences covered in this exercise,In dieser Übung behandelte Kompetenzen,,own,high,
+49,Conduct the training,Die Schulung durchführen,,own,high,
+50,configuration window,Konfigurationsfenster,,own,high,
+51,Connectivity,Konnektivität,,own,high,
+52,Contain,enthalten,,qgis,medium,Geometric predicate in QGIS; check label in the QGIS version used
+53,Containment,Enthaltensein,,own,medium,
+54,coordinate reference system,Koordinatenbezugssystem,KBS; CRS,qgis,high,"QGIS uses ""KBS"""
+55,Copernicus,Copernicus,,own,high,Name kept
+56,country code,Ländercode,,own,high,
+57,Cross,kreuzen,,qgis,medium,Geometric predicate in QGIS; check label in the QGIS version used
+58,currentness,Aktualität,,own,high,
+59,curve geometry,Kurvengeometrie,,qgis,high,
+60,cyclone track,Zyklonzugbahn,Zugbahn des Zyklons,own,high,
+61,Data capture date,Datum der Datenerfassung,,own,high,
+62,data cleaning,Datenbereinigung,,own,high,
+63,Data format,Datenformat,,own,high,
+64,data layer,Datenlayer,,own,high,
+65,Data license,Datenlizenz,,own,high,
+66,data processing,Datenverarbeitung,,own,high,
+67,Data size,Datengröße,,own,high,
+68,Data source,Datenquelle,,own,high,
+69,Data Source Manager,Datenquellenverwaltung,,qgis,high,QGIS dialog name
+70,Data Steward,Datenverantwortliche Person,Data Steward,own,medium,"""Data Steward"" also common in German"
+71,Degree centrality,Grad-Zentralität,Degree-Zentralität,own,high,
+72,delete,löschen,,own,high,
+73,Delete field,Feld löschen,,qgis,high,
+74,Delete selected features,Gewählte Objekte löschen,,qgis,high,QGIS label
+75,delimited list,getrennte Liste,,own,medium,
+76,Delimited Text,Getrennte Texte,,qgis,high,"QGIS data source ""Getrennte Texte"" (delimited text)"
+77,delimiter,Trennzeichen,,own,high,
+78,Description,Beschreibung,,own,high,
+79,descriptive map,Lagekarte,beschreibende Karte,own,high,"""Lagekarte"" is the usual German term for a situation map"
+80,Dev-Branch,Dev-Branch,,own,high,Kept
+81,Different classifications,verschiedene Klassifizierungen,,own,high,
+82,digitisation,Digitalisierung,,own,high,
+83,Direction,Richtung,,own,high,
+84,Disjoint,sind disjunkt,,qgis,medium,Geometric predicate in QGIS; check label in the QGIS version used
+85,Dissolve,Auflösen,,qgis,high,"QGIS tool ""Auflösen"" (Dissolve)"
+86,diverging,divergierend,,own,high,
+87,DOI,DOI,,own,high,
+88,drag-and-drop,Drag-and-drop,Ziehen und Ablegen,own,high,
+89,dropdown menu,Dropdown-Menü,,own,high,
+90,Earth Observe,Earth Observe,,own,high,Name kept
+91,editor,Redakteur:in,Editor,own,medium,Website user role
+92,education facility,Bildungseinrichtung,,own,high,
+93,Eigenvector Centrality,Eigenvektor-Zentralität,,own,high,
+94,electromagnetic radiation,elektromagnetische Strahlung,,own,high,
+95,elevation data,Höhendaten,digitales Höhenmodell; DHM,own,high,
+96,Enhanced Vulnerability and Capacity Assessment,Erweiterte Verwundbarkeits- und Kapazitätsanalyse,EVCA,rc,medium,No official German name found; English acronym kept
+97,Equal,sind gleich,,qgis,medium,Geometric predicate in QGIS; check label in the QGIS version used
+98,Equal Count (Quantile),Gleiche Anzahl (Quantil),,qgis,high,QGIS classification mode
+99,Equal Interval,Gleiches Intervall,,qgis,high,QGIS classification mode
+100,Esri ASCII Grid,Esri ASCII Grid,,own,high,Format name kept
+101,Estimated time,Geschätzte Dauer,,own,high,
+102,Estimated time demand for the exercise,Geschätzter Zeitaufwand für die Übung,,own,high,
+103,euclidean distance,euklidische Distanz,,own,high,
+104,European Environment Agency,Europäische Umweltagentur,EUA; EEA,own,high,
+105,European Petroleum Survey Group,European Petroleum Survey Group,EPSG,own,high,Name kept
+106,Example,Beispiel,,own,high,
+107,Exercise Track,Übungspfad,Übungsreihe,own,medium,Section title; check against the page usage
+108,Exercises for Module,Übungen zum Modul,,own,high,
+109,exposed district,exponierter Distrikt,betroffener Bezirk,own,medium,Administrative level name depends on the country
+110,exposed population,exponierte Bevölkerung,,humanitarian,high,
+111,facilitator,Moderator:in,Facilitator,own,medium,Gender-inclusive form; open: inclusive writing style for German (review planned)
+112,Facilitator Notes,Hinweise für Moderierende,,own,medium,
+113,feature,Objekt,Feature,qgis,high,"QGIS uses ""Objekt"" (feature)"
+114,feature object,Objekt,,qgis,high,
+115,field,Feld,,qgis,high,
+116,field name,Feldname,,qgis,high,
+117,field value,Feldwert,,own,high,
+118,Fieldmaps.io,Fieldmaps.io,,own,high,Name kept
+119,Focus Group,Zielgruppe,,own,medium,"Section header means the target audience, not a discussion group"
+120,follow-along exercise,geführte Übung,Schritt-für-Schritt-Übung,own,high,
+121,food insecurity,Ernährungsunsicherheit,,ipc,high,
+122,Forecast-based Financing,vorhersagebasierte Finanzierung,Forecast-based Financing; FbF,rc,high,"DRK uses the English term and ""vorhersagebasierte Finanzierung"""
+123,Further Resources,Weiterführende Ressourcen,,own,high,
+124,GDACS,GDACS,,own,high,
+125,General reference map,allgemeine Übersichtskarte,,own,high,
+126,geodata,Geodaten,raumbezogene Daten,own,high,
+127,Geodata Classification,Klassifizierung von Geodaten,,own,high,
+128,GeoDataFrame,GeoDataFrame,GDF,own,high,Name kept
+129,geographical coordinates,geografische Koordinaten,,own,high,
+130,Geoinformation System,Geoinformationssystem,GIS,own,high,
+131,GeoJSON,GeoJSON,,own,high,
+132,GeoJSON file,GeoJSON-Datei,,own,high,
+133,geometric operator,geometrischer Operator,,own,high,
+134,geometry,Geometrie,,qgis,high,
+135,geometry object,Geometrieobjekt,,own,high,
+136,geometry-less,ohne Geometrie,,qgis,high,
+137,GeoMSF platform,GeoMSF-Plattform,,own,high,
+138,GeoPackage,GeoPackage,,own,high,
+139,geoprocessing tools,Geoverarbeitungswerkzeuge,,qgis,high,
+140,georeferencing,Georeferenzierung,,qgis,high,
+141,geospatial,georäumlich,raumbezogen,own,high,
+142,Geospatial Activities Catalogue,Katalog georäumlicher Aktivitäten,,own,medium,
+143,GeoTIFF,GeoTIFF,,own,high,
+144,German Red Cross,Deutsches Rotes Kreuz,DRK,rc,high,
+145,GHSL,GHSL,,own,high,
+146,GIS Resource Center,GIS-Ressourcenzentrum,,own,high,
+147,GIS Support Unit,GIS-Unterstützungseinheit,,own,medium,
+148,GIS Training Resource Center,GIS Training Resource Center,,own,medium,Platform name; kept in English like other product names? Open (review planned)
+149,GIS Training Working Group,Arbeitsgruppe GIS-Schulungen,,own,medium,
+150,GitHub,GitHub,,own,high,
+151,Global Forest Watch,Global Forest Watch,,own,high,
+152,GlobCover,GlobCover,,own,high,
+153,Graduated,Abgestuft,,qgis,high,"QGIS symbology renderer ""Abgestuft"" (Graduated)"
+154,Graduated classification,abgestufte Klassifizierung,,qgis,high,
+155,Graduated Symbol maps,Karten mit abgestuften Symbolen,,own,high,
+156,Graphical modeler,Grafische Modellierung,,qgis,high,"QGIS ""Grafische Modellierung…"""
+157,GRASS,GRASS,,own,high,
+158,GRID3,GRID3,,own,high,
+159,Ground Control Point,Passpunkt,GCP,qgis,high,"QGIS georeferencer ""Passpunkt"""
+160,hands-on exercise,praktische Übung,,own,high,
+161,hazardous substance,Gefahrstoff,,own,high,
+162,health facility,Gesundheitseinrichtung,,own,high,
+163,healthsite,Gesundheitseinrichtung,,own,medium,General term for any health site
+164,Heidelberg Institute for Geoinformation Technology,Heidelberg Institute for Geoinformation Technology,HeiGIT,own,high,Name kept
+165,Heidelberg University,Universität Heidelberg,,own,high,
+166,histogram,Histogramm,,own,high,
+167,Historical Impact Assessment,historische Auswirkungsanalyse,HIA,own,medium,
+168,HOT Export Tool,HOT Export Tool,,own,high,Tool name kept
+169,Hotkeys,Tastenkürzel,,own,high,
+170,HRSL,HRSL,,own,high,
+171,hue,Farbton,,own,high,
+172,humanitarian sector,humanitärer Sektor,,humanitarian,high,
+173,humanitarian work,humanitäre Arbeit,,humanitarian,high,
+174,HungerMap Live,HungerMap Live,,own,high,
+175,ICPAC,ICPAC,,own,high,
+176,ICRC GeoPortal,ICRC GeoPortal,,own,high,Kept in English as noted in the term sheet
+177,IFRC GIS Training Platform,IFRC GIS-Schulungsplattform,,own,medium,
+178,IFRC GO platform,IFRC-GO-Plattform,,own,high,
+179,IFRC Network GIS Training Platform,GIS-Schulungsplattform des IFRC-Netzwerks,,own,medium,
+180,iMMAP,iMMAP,,own,high,
+181,Information Management,Informationsmanagement,IM,own,high,
+182,Infrastructure map,Infrastrukturkarte,,own,high,
+183,input layer,Eingabelayer,,qgis,high,"QGIS processing parameter ""Eingabelayer"""
+184,Instructions for the trainers,Hinweise für Trainer:innen,,own,medium,Open: inclusive writing style for German
+185,Intersect,schneiden,,qgis,medium,"Geometric predicate in QGIS (""schneiden""); check label in the QGIS version used"
+186,Intersection,Verschneidung,,qgis,high,"QGIS tool ""Verschneidung"" (Intersection)"
+187,IPC,IPC,,ipc,high,Integrated Food Security Phase Classification; acronym kept
+188,IPC class,IPC-Klasse,,ipc,high,
+189,IPC data,IPC-Daten,,ipc,high,
+190,IPC Index,IPC-Index,,ipc,high,
+191,IPC phase,IPC-Phase,,ipc,high,
+192,isochrone,Isochrone,,own,high,
+193,isochrone layer,Isochronen-Layer,,own,high,
+194,JPEG2000,JPEG2000,,own,high,
+195,Jupyter Book,Jupyter Book,,own,high,
+196,Keyboard Shortcuts,Tastenkürzel,,qgis,high,
+197,Keyhole Markup Language,Keyhole Markup Language,KML,own,high,Name kept
+198,latitude,Breitengrad,geografische Breite,own,high,
+199,layer,Layer,Ebene,qgis,high,"QGIS uses ""Layer"" (der Layer)"
+200,Layer Properties,Layereigenschaften,,qgis,high,
+201,Learning Objectives,Lernziele,,own,high,
+202,Legend,Legende,,qgis,high,
+203,Legend Items,Legendeneinträge,,qgis,high,
+204,line,Linie,,qgis,high,
+205,line geometry object,Liniengeometrieobjekt,,own,high,
+206,linear transformation,lineare Transformation,,qgis,high,
+207,Logarithmic scale,logarithmische Skala,,qgis,high,
+208,longitude,Längengrad,geografische Länge,own,high,
+209,Manual,Manuell,,qgis,high,Classification mode
+210,map,Karte,,own,high,
+211,Map canvas,Kartenansicht,Kartenfenster,qgis,high,"QGIS ""Kartenansicht"" (map canvas)"
+212,map layer,Kartenlayer,,own,high,
+213,map layout,Drucklayout,Kartenlayout,qgis,high,"QGIS ""Drucklayout"""
+214,map pan,Karte verschieben,,qgis,high,
+215,map template,Kartenvorlage,,own,high,
+216,MapAction,MapAction,,own,high,
+217,Markdown,Markdown,,own,high,
+218,Médecins Sans Frontières,Ärzte ohne Grenzen,MSF; Médecins Sans Frontières,own,high,
+219,menu bar,Menüleiste,,own,high,
+220,metadata,Metadaten,,own,high,
+221,metric scale,metrische Skala,Kardinalskala,own,high,Measurement scale (statistics)
+222,Model input,Modelleingabe,,qgis,high,
+223,Model output,Modellausgabe,,qgis,high,
+224,Module,Modul,,own,high,
+225,multi-type geometry,Multityp-Geometrie,,own,low,No fixed German term found
+226,Multidimensional Poverty Index,Mehrdimensionaler Armutsindex,MPI,own,high,
+227,MyST Markdown,MyST Markdown,,own,high,
+228,NASA DEM,NASA DEM,,own,high,
+229,NASA Shuttle Radar Topography Mission,NASA Shuttle Radar Topography Mission,SRTM,own,high,Name kept
+230,Natural Breaks,Natürliche Unterbrechungen (Jenks),,qgis,high,QGIS classification mode
+231,Netherlands Red Cross,Niederländisches Rotes Kreuz,Rode Kruis,rc,high,
+232,Network centrality,Netzwerkzentralität,,own,high,
+233,New GeoPackage layer,Neuer GeoPackage-Layer,,qgis,high,
+234,New print layout,Neues Drucklayout,,qgis,high,
+235,New Project,Neues Projekt,,qgis,high,
+236,Next exercise,Nächste Übung,,own,high,
+237,Nexus Data Repository,Nexus-Datenrepositorium,,own,medium,
+238,nominal scale,Nominalskala,,own,high,
+239,non-linear transformation,nichtlineare Transformation,,own,high,
+240,Non-spatial data processing,nicht-räumliche Datenverarbeitung,,own,high,
+241,Non-spatial join,nicht-räumliche Verknüpfung,,qgis,high,"QGIS ""Verknüpfung"" (join)"
+242,non-spatial query,nicht-räumliche Abfrage,,own,high,
+243,Normalized Difference Vegetation Index,Normalisierter differenzierter Vegetationsindex,NDVI,own,high,
+244,Now it's your turn!,Jetzt sind Sie dran!,,own,high,
+245,NULL value,NULL-Wert,,qgis,high,
+246,numeric value,numerischer Wert,,own,high,
+247,Open Attribute table,Attributtabelle öffnen,,qgis,high,
+248,Open Attribute table with selected features only,Attributtabelle öffnen (nur gewählte Objekte),,qgis,medium,Check label in the QGIS version used
+249,Open Attribute table with visible features only,Attributtabelle öffnen (nur sichtbare Objekte),,qgis,medium,Check label in the QGIS version used
+250,Open Delimited Text Layer,Layer aus Textdatei hinzufügen,,qgis,medium,"QGIS ""Getrennte Texte"" layer; check label in the QGIS version used"
+251,OpenAerialMap,OpenAerialMap,,own,high,
+252,Openrouteservice,openrouteservice,ORS,own,high,
+253,OpenStreetMap,OpenStreetMap,OSM,own,high,
+254,Operation,Operation,,own,high,
+255,operator,Operator,,own,high,
+256,ordinal scale,Ordinalskala,,own,high,
+257,output layer,Ausgabelayer,,qgis,high,
+258,Overlap,überlappen,,qgis,medium,Geometric predicate in QGIS; check label in the QGIS version used
+259,overlay,Überlagerung,Overlay,qgis,high,"QGIS ""Vektorüberlagerung"""
+260,Overlay layer,Überlagerungslayer,,qgis,high,"QGIS Clip parameter ""Überlagerungslayer"""
+261,overpassturbo,overpass turbo,,own,high,
+262,owner,Eigentümer:in,Owner,own,medium,Website user role
+263,Pakistan Bureau of Statistics,Pakistanisches Statistikamt,Pakistan Bureau of Statistics,own,medium,
+264,Pan map to selection,Karte zur Auswahl verschieben,,qgis,high,
+265,Pangea,Pangea,,own,high,
+266,participant,Teilnehmende Person,Teilnehmer:in,own,medium,Open: inclusive writing style for German
+267,participatory mapping,partizipative Kartierung,Community Mapping,own,high,
+268,Plugins,Erweiterungen,Plugins,qgis,high,"QGIS menu ""Erweiterungen"""
+269,point data,Punktdaten,,own,high,
+270,point dataset,Punktdatensatz,,own,high,
+271,point geometry,Punktgeometrie,,own,high,
+272,point geometry object,Punktgeometrieobjekt,,own,high,
+273,point geometry parameter,Punktgeometrieparameter,,own,medium,
+274,point layer,Punktlayer,,qgis,high,
+275,polygon,Polygon,,qgis,high,
+276,polygon geometry,Polygongeometrie,,own,high,
+277,polygon layer,Polygonlayer,,qgis,high,
+278,polynomial transformation,polynomische Transformation,,qgis,high,
+279,population data,Bevölkerungsdaten,,own,high,
+280,population density,Bevölkerungsdichte,,own,high,
+281,population raster,Bevölkerungsraster,,own,high,
+282,powerbank,Powerbank,,own,high,
+283,precipitation,Niederschlag,,own,high,
+284,Prepare the training,Die Schulung vorbereiten,,own,high,
+285,Pretty Breaks,Hübsche Unterteilung,,qgis,medium,"QGIS label ""Hübsche Unterteilung""; check in the QGIS version used"
+286,Previous exercise,Vorherige Übung,,own,high,
+287,print layout parameter,Drucklayout-Parameter,,own,medium,
+288,Processing models,Verarbeitungsmodelle,,qgis,high,
+289,processing toolbox,Verarbeitungswerkzeuge,,qgis,high,"QGIS panel ""Verarbeitungswerkzeuge"""
+290,projection,Projektion,,own,high,
+291,properties,Eigenschaften,,qgis,high,
+292,Proximity,Nähe,,own,high,
+293,QGIS,QGIS,,own,high,
+294,quality analysis,Qualitätsanalyse,,own,high,
+295,ramp,Farbverlauf,,own,medium,
+296,raster cell,Rasterzelle,,own,high,
+297,raster data,Rasterdaten,,own,high,
+298,raster layer parameter,Rasterlayerparameter,,own,medium,
+299,rasterization,Rasterisierung,,own,high,
+300,rasterize,rastern,rasterisieren,qgis,high,"QGIS ""Rastern (Vektor zu Raster)"""
+301,REACH Initiative,REACH Initiative,,own,high,
+302,REACH Resource Centre,REACH Resource Centre,,own,high,Name kept
+303,Red Crescent,Roter Halbmond,,rc,high,
+304,Red Cross,Rotes Kreuz,RK,rc,high,
+305,Red Cross and Red Crescent Movement,Internationale Rotkreuz- und Rothalbmondbewegung,,rc,high,Official German name
+306,Red Cross Societies,Rotkreuzgesellschaften,,rc,high,
+307,Relevant Wiki Articles,Relevante Wiki-Artikel,,own,high,
+308,Relevant wiki articles and module chapters,Relevante Wiki-Artikel und Modulkapitel,,own,high,
+309,ReliefWeb,ReliefWeb,,own,high,
+310,remove,entfernen,,own,high,
+311,Remove Connection,Verbindung entfernen,,qgis,high,
+312,Remove layer,Layer entfernen,,qgis,high,
+313,Remove selected layer,Gewählten Layer entfernen,,qgis,medium,
+314,reproject,reprojizieren,umprojizieren,qgis,high,"QGIS ""Layer reprojizieren"""
+315,reprojected layer,reprojizierter Layer,,own,high,
+316,Risk Assessment,Risikobewertung,Risikoanalyse,own,high,
+317,road network,Straßennetz,,own,high,
+318,rotation,Rotation,Drehung,own,high,
+319,rural population,ländliche Bevölkerung,,own,high,
+320,SAGA,SAGA,,own,high,
+321,satellite imagery,Satellitenbilder,,own,high,
+322,saturation,Sättigung,,own,high,
+323,Self-Assessment Questions,Fragen zur Selbsteinschätzung,,own,high,
+324,sequential,sequenziell,,own,high,
+325,settlement,Siedlung,,own,high,
+326,shapefile,Shapefile,,own,high,
+327,Sharepoint,SharePoint,,own,high,
+328,shortcut,Tastenkürzel,Verknüpfung,own,medium,"Keyboard shortcut; ""Verknüpfung"" for a desktop shortcut"
+329,Single Symbol classification,Einzelsymbol-Klassifizierung,,qgis,high,"QGIS renderer ""Einzelsymbol"""
+330,Somalia Red Cresent Society,Somalischer Roter Halbmond,SRCS,rc,medium,
+331,source layer,Quelllayer,,own,high,
+332,spatial analysis,räumliche Analyse,,own,high,
+333,spatial join,räumliche Verknüpfung,,qgis,high,"QGIS ""Attribute nach Position verknüpfen"""
+334,spatial network,räumliches Netzwerk,,own,high,
+335,spatial query,räumliche Abfrage,,own,high,
+336,spatial relationship,räumliche Beziehung,,own,high,
+337,spatial resolution,räumliche Auflösung,,own,high,
+338,Standard Deviation,Standardabweichung,,qgis,high,
+339,Standard Precipitation Index,Standardisierter Niederschlagsindex,SPI,own,high,
+340,string,Zeichenkette,String,qgis,high,
+341,string value,Zeichenkettenwert,,own,high,
+342,symbology,Symbolisierung,,qgis,high,"QGIS layer properties tab ""Symbolisierung"""
+343,template string,Vorlagenzeichenkette,,own,low,No fixed German term found
+344,Test your knowledge,Testen Sie Ihr Wissen,,own,high,
+345,The International Committee of the Red Cross,Internationales Komitee vom Roten Kreuz,IKRK; ICRC,rc,high,Official German name
+346,The International Federation of Red Cross and Red Crescent Societies,Internationale Föderation der Rotkreuz- und Rothalbmondgesellschaften,IFRC; IFRK,rc,high,"Official German name; ""IFRC"" is common in German text too"
+347,Thematic map,thematische Karte,,own,high,
+348,These skills are relevant for,Diese Kompetenzen sind relevant für,,own,high,
+349,toolbar,Werkzeugleiste,,qgis,high,
+350,toolbox,Werkzeugkasten,,own,high,
+351,topographic map,topografische Karte,,own,high,
+352,Touch,berühren,,qgis,medium,Geometric predicate in QGIS; check label in the QGIS version used
+353,trainee,Teilnehmende Person,Teilnehmer:in,own,medium,Open: inclusive writing style for German
+354,trainer,Trainer:in,Trainer,own,medium,Open: inclusive writing style for German (review planned)
+355,Trainers Corner,Trainers Corner,Ecke für Trainer:innen,own,medium,Section name; may stay English like other platform names
+356,training day,Schulungstag,,own,high,
+357,training platform,Schulungsplattform,,own,high,
+358,Training Resource Platform,Schulungsressourcen-Plattform,,own,medium,
+359,training session,Schulungseinheit,,own,high,
+360,transparency,Transparenz,,qgis,high,
+361,trigger,Auslöser,Trigger,rc,high,"""Trigger"" common in German FbF/AA texts"
+362,Trigger activation,Auslösung des Triggers,,rc,medium,
+363,trigger mechanism,Auslösemechanismus,,rc,high,
+364,uMap,uMap,,own,high,
+365,Uncheck All,Alle abwählen,,qgis,medium,
+366,unicode code number,Unicode-Codepunkt,,own,high,
+367,United Nations Office for the Coordination of Humanitarian Affairs,Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten,OCHA,own,high,Official German name
+368,United Nations Population Fund,Bevölkerungsfonds der Vereinten Nationen,UNFPA,own,high,Official German name
+369,Universal Transverse Mercator,Universale Transversale Mercator-Projektion,UTM,own,high,
+370,user interface,Benutzeroberfläche,,own,high,
+371,USGS Earth Explorer,USGS Earth Explorer,,own,high,
+372,vaccination point,Impfstelle,,own,high,
+373,value,Wert,,own,high,
+374,variable name,Variablenname,,own,high,
+375,vector data,Vektordaten,,own,high,
+376,vector file,Vektordatei,,own,high,
+377,vector layer,Vektorlayer,,qgis,high,
+378,vertex,Stützpunkt,Knoten; Vertex,qgis,high,"QGIS uses ""Stützpunkt"" (vertex tool: Stützpunktwerkzeug)"
+379,vertices,Stützpunkte,Knoten; Vertices,qgis,high,
+380,VIDA,VIDA,,own,high,
+381,Visual variables,visuelle Variablen,grafische Variablen,own,high,
+382,visualisation,Visualisierung,,own,high,
+383,Vulnerability Analysis and Mapping,Vulnerabilitätsanalyse und -kartierung,VAM,own,medium,WFP unit; English name often kept
+384,waterpoint,Wasserstelle,Wasserentnahmestelle,own,high,
+385,Well Known Text,Well-known Text,WKT,own,high,Name kept
+386,WFP Geonode,WFP GeoNode,,own,high,
+387,Wiki,Wiki,,own,high,
+388,Wiki_Page,Wiki-Seite,,own,high,
+389,World Food Programme,Welternährungsprogramm,WFP,own,high,Official German name
+390,World Settlement Footprint,World Settlement Footprint,,own,high,
+391,WorldPop,WorldPop,,own,high,
+392,wrap-up,Abschluss,Zusammenfassung,own,medium,End-of-session wrap-up
+393,ZKI/DLR,ZKI/DLR,Zentrum für satellitengestützte Kriseninformation,own,high,
+394,zonal statistics,Zonenstatistik,,qgis,high,"QGIS tool ""Zonenstatistik"""
